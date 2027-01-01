@@ -2,7 +2,7 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-2.0.1-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-2.0.2-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
@@ -20,11 +20,11 @@ The live Orca group chat below uses three different bot avatars and matching emo
 
 ### Live group chat in Orca
 
-<img src="docs/screenshots/live-demo-chat.jpg" alt="Real Orca group chat: Sol encourages, Claude reacts with surprise, and Astra shares an idea, each with a distinct anime avatar and emotion sticker" width="700">
+<img src="https://raw.githubusercontent.com/larosel/orca-anime-bot-emotes/v2.0.1/docs/screenshots/live-demo-chat.jpg" alt="Real Orca group chat: Sol encourages, Claude reacts with surprise, and Astra shares an idea, each with a distinct anime avatar and emotion sticker" width="700">
 
 ### Orca Mobile (Android)
 
-<img src="docs/screenshots/mobile-demo-chat.jpg" alt="Actual Orca Mobile dark-mode group chat showing Claude and Astra with their individual anime emotion stickers" width="340">
+<img src="https://raw.githubusercontent.com/larosel/orca-anime-bot-emotes/v2.0.1/docs/screenshots/mobile-demo-chat.jpg" alt="Actual Orca Mobile dark-mode group chat showing Claude and Astra with their individual anime emotion stickers" width="340">
 
 This is a real Android screenshot of the same demo conversation, confirming the stickers render in Orca Mobile.
 
@@ -36,14 +36,14 @@ This is a real Android screenshot of the same demo conversation, confirming the 
 <td align="center"><strong>18 emotion stickers</strong></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/character-picker.jpg" alt="English character gallery with 32 selectable portraits" width="400"></td>
-<td><img src="docs/screenshots/emotion-preview.jpg" alt="Cat Girl's 18 emotion stickers, with English labels" width="400"></td>
+<td><img src="https://raw.githubusercontent.com/larosel/orca-anime-bot-emotes/v2.0.1/docs/screenshots/character-picker.jpg" alt="English character gallery with 32 selectable portraits" width="400"></td>
+<td><img src="https://raw.githubusercontent.com/larosel/orca-anime-bot-emotes/v2.0.1/docs/screenshots/emotion-preview.jpg" alt="Cat Girl's 18 emotion stickers, with English labels" width="400"></td>
 </tr>
 </table>
 
 ### Apply a personality to a bot
 
-<img src="docs/screenshots/bot-setup.jpg" alt="English bot settings, profile preview and Copy agent request button" width="560">
+<img src="https://raw.githubusercontent.com/larosel/orca-anime-bot-emotes/v2.0.1/docs/screenshots/bot-setup.jpg" alt="English bot settings, profile preview and Copy agent request button" width="560">
 
 ## Installation
 
@@ -69,7 +69,7 @@ Choose different characters for different bots. Existing functional roles and us
 
 ### How it works
 
-Anime Bot Emotes uses ordinary Markdown image links to local PNG files, so it does not need a custom chat renderer. The configuration script copies the chosen character to a stable, versioned data directory, backs up existing bot instructions, and optionally updates its profile image. Previous chat image links are preserved.
+Anime Bot Emotes uses ordinary Markdown image links to local PNG files, so it does not need a custom chat renderer. The configuration script downloads only the chosen character’s image-only pack from [the pinned GitHub Release](https://github.com/larosel/orca-anime-bot-emotes/releases/tag/v2.0.2) when needed, verifies its SHA-256 checksum, exact filenames, PNG dimensions and individual image hashes, copies the verified images to a stable, versioned data directory, backs up existing bot instructions, and optionally updates its profile image. Previous chat image links are preserved. The downloaded PNGs are losslessly optimized with OxiPNG; all 608 decoded images were checked pixel-for-pixel, including alpha. Previously cached original bytes are accepted by their own hashes and never overwritten. Existing verified caches work offline. Only small WebP preview thumbnails/sheets ship with the plugin. The image packs are gzip-compressed JSON containing PNG data only (no executable code, archive paths or remote scripts). The panel itself does not access the network; the explicit setup command performs the download and uses no GitHub credentials.
 
 The shared English `GUIDELINES.md` defines style, debate, collaboration and individual personalities. Bots follow the user's preferred conversation language. Normal chat calls for one appropriate sticker at the end; code-only output, exact formats and sensitive conversations are exceptions.
 
@@ -90,11 +90,11 @@ orca plugin check .
 orca plugin test .
 ```
 
-Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Android group-chat sticker rendering was verified in the live demo shown above; other mobile platforms have not been verified.
+For offline tests, point ANIME_BOT_EMOTES_TEST_PACK_DIR at a directory containing the exact release image packs; the same hashes and validation are enforced. Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Android group-chat sticker rendering was verified in the live demo shown above; other mobile platforms have not been verified.
 
 ## License
 
-[MIT](LICENSE). The original plugin code, character artwork and stickers in this repository may be used, modified and redistributed under the MIT License. Orca and other third-party product names and marks remain the property of their respective owners; the screenshots depict the actual Orca interface.
+[MIT](LICENSE). The original plugin code, character artwork, previews and downloadable sticker packs may be used, modified and redistributed under the MIT License. Orca and other third-party product names and marks remain the property of their respective owners; the screenshots depict the actual Orca interface.
 
 ## Distribution
 

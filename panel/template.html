@@ -29,7 +29,7 @@ const catalog=__CATALOG__;
 const $=id=>document.getElementById(id);
 const translations={
  en:{
- languageLabel:'Language',auto:'Auto (Orca)',subtitle:'200×150 chat stickers · 512px avatars · Agent-assisted setup, no extra execution access',
+ languageLabel:'Language',auto:'Auto (Orca)',subtitle:'200×150 chat stickers · 512px avatars · Verified image download on first setup · No extra execution access',
  botLabel:'Bot name or folder ID',botPlaceholder:'e.g. astra, claude, sol',characterLabel:'Character',galleryLabel:'Choose a character',avatarLabel:'Profile image',
  modeLabel:'Apply to',both:'Profile image + emotion stickers',stickers:'Emotion stickers only',
  requestLabel:'Request for your agent',copyRequest:'📋 Copy agent request',copyHelp:'Paste the copied request into your agent’s chat and send it.',
@@ -40,10 +40,10 @@ const translations={
  requestBoth:'Apply its profile image, 200×150 emotion stickers, and conversation/discussion/collaboration guidelines.',
  requestStickers:'Apply only the 200×150 emotion stickers and guidelines; preserve the existing profile image.',
  requestScope:'Do not change other bots. Confirm the bot name or folder ID and back up its existing instructions and profile.',
- requestRun:'Use only the installed plugin bundle. Run the PowerShell command below and verify the result. Follow normal approval procedures if execution requires approval.'
+ requestRun:'Use the installed plugin setup script below. It downloads only the selected character’s image-only pack from this plugin’s GitHub Release if needed, verifies its hashes, and stores the PNGs locally. Run the command and verify the result. Follow normal approval procedures for execution or network access.'
  },
  ko:{
- languageLabel:'언어',auto:'자동 (Orca)',subtitle:'200×150px 채팅 표정 · 512px 프로필 · 추가 실행 권한 없이 에이전트에게 요청',
+ languageLabel:'언어',auto:'자동 (Orca)',subtitle:'200×150px 채팅 표정 · 512px 프로필 · 최초 적용 시 검증된 이미지 다운로드 · 추가 실행 권한 없음',
  botLabel:'적용할 봇 이름 또는 폴더 ID',botPlaceholder:'예: astra, claude, sol',characterLabel:'캐릭터',galleryLabel:'캐릭터 선택',avatarLabel:'프로필 이미지',
  modeLabel:'적용 범위',both:'프로필 이미지 + 감정 스티커',stickers:'감정 스티커만',
  requestLabel:'에이전트에게 보낼 요청',copyRequest:'📋 에이전트 요청 복사',copyHelp:'복사 후 원하는 에이전트 채팅에 붙여넣어 보내세요.',
@@ -54,7 +54,7 @@ const translations={
  requestBoth:'프로필 이미지와 200×150px 감정 스티커, 대화/토론/공동작업 지침을 함께 적용하세요.',
  requestStickers:'200×150px 감정 스티커와 지침만 적용하고 기존 프로필 이미지는 유지하세요.',
  requestScope:'다른 봇의 설정은 건드리지 말고, 봇 이름 또는 폴더 ID를 확인하세요. 기존 지침 및 프로필은 백업해야 합니다.',
- requestRun:'이미 설치된 플러그인 번들만 사용하세요. 아래 PowerShell 명령을 실행하고 결과를 검증하세요. 실행 승인이 필요한 경우 정상 승인 절차를 따르세요.'
+ requestRun:'설치된 플러그인의 설정 스크립트를 사용하세요. 선택한 캐릭터 이미지팩만 GitHub Release에서 필요할 때 받아 해시를 검증하고 로컬에 저장합니다. 아래 명령을 실행하고 결과를 검증하세요. 실행이나 네트워크 접근 승인이 필요하면 정상 승인 절차를 따르세요.'
  }
 };
 const staticIds=['languageLabel','subtitle','botLabel','characterLabel','galleryLabel','avatarLabel','modeLabel','requestLabel','copyRequest','copyHelp','commandLabel','copyCommand','assignmentsLabel','copyList','sheetLabel','sheetHelp'];
@@ -69,7 +69,7 @@ const entries=[];
 for(const c of catalog.themes){
  const opt=document.createElement('option');opt.value=c.id;$('character').append(opt);
  const b=document.createElement('button');b.className='character';b.type='button';b.dataset.id=c.id;b.setAttribute('aria-pressed','false');
- const pic=document.createElement('img');pic.src='../assets/'+c.id+'/avatar.png';pic.alt='';
+ const pic=document.createElement('img');pic.src='../assets/'+c.id+'/avatar.webp';pic.alt='';
  const label=document.createElement('span');b.append(pic,label);
  b.addEventListener('click',()=>{$('character').value=c.id;update()});$('gallery').append(b);
  entries.push({c,opt,b,label});
@@ -97,8 +97,8 @@ function update(){
  const both=$('mode').value==='both';
  const valid=/^[A-Za-z0-9_][A-Za-z0-9_-]*$/.test(id),t=ui();
  $('name').textContent=localized(c,'label')+' · '+localized(c,'personality');
- $('avatar').src='../assets/'+c.id+'/avatar.png';
- $('sheet').src='../assets/'+c.id+'/sheet.jpg';
+ $('avatar').src='../assets/'+c.id+'/avatar.webp';
+ $('sheet').src='../assets/'+c.id+'/sheet.webp';
  for(const {b} of entries)b.setAttribute('aria-pressed',String(b.dataset.id===c.id));
  const command=valid?init+'node $s --bot '+id+' --character '+c.id+(both?' --avatar':''):t.invalid;
  $('command').value=command;

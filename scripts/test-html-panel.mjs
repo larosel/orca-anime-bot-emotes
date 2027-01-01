@@ -21,8 +21,8 @@ assert.equal(copied,'')
 $('mode').value='both';$('bot').value='astra';$('bot').events.input()
 assert.equal($('copyRequest').disabled,false)
 $('character').value='cat-ear';$('character').events.change()
-assert.equal($('avatar').src,'../assets/cat-ear/avatar.png')
-assert.equal($('sheet').src,'../assets/cat-ear/sheet.jpg')
+assert.equal($('avatar').src,'../assets/cat-ear/avatar.webp')
+assert.equal($('sheet').src,'../assets/cat-ear/sheet.webp')
 $('copyRequest').events.click()
 assert.match(copied,/--bot astra --character cat-ear --avatar/)
 assert.match($('status').textContent,/복사했습니다/)
@@ -33,7 +33,7 @@ assert.match($('status').textContent,/Ctrl\+C/)
 console.log('PASS: 32 characters, bot alias, copy request, direct command and copy fallback.')
 
 
-for(const b of $('gallery').children){ $('character').value=b.dataset.id;$('character').events.change();assert.equal($('avatar').src,'../assets/'+b.dataset.id+'/avatar.png');assert.equal($('sheet').src,'../assets/'+b.dataset.id+'/sheet.jpg'); }
+for(const b of $('gallery').children){ $('character').value=b.dataset.id;$('character').events.change();assert.equal($('avatar').src,'../assets/'+b.dataset.id+'/avatar.webp');assert.equal($('sheet').src,'../assets/'+b.dataset.id+'/sheet.webp'); }
 assert.equal($('gallery').children.length*2,64);
 console.log('PASS: all 32 preview selections stay within 64-image path budget.');
 
@@ -50,5 +50,5 @@ $('copyRequest').events.click();assert.match($('status').textContent,/Ctrl\+C/);
 assert.equal(storage.get('anime-bot-emotes-language'),'en');
 $('language').value='auto';$('language').events.change();assert.equal(document.documentElement.lang,'ko');
 host.locale='en-US';tick();assert.equal(document.documentElement.lang,'en');
-assert.equal($('character').value,'cat-ear');assert.equal($('avatar').src,'../assets/cat-ear/avatar.png');
+assert.equal($('character').value,'cat-ear');assert.equal($('avatar').src,'../assets/cat-ear/avatar.webp');
 console.log('PASS: Orca locale autodetection, Korean/English manual switching, localized labels, unchanged selection and commands.');

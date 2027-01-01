@@ -2,20 +2,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { randomUUID,createHash } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 import { applyAvatar, pngInfo } from './set-avatar.mjs';
+import {prepareCharacter,installPrepared} from './image-packs.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const catalog = JSON.parse(fs.readFileSync(path.join(root,'emotes.json'),'utf8'));
+const index=JSON.parse(fs.readFileSync(path.join(root,'image-packs.json'),'utf8'));
+const imageNames=[...catalog.emotes.map(e=>e.id+'.png'),'avatar.png'];
 const BEGIN = '<!-- cute-emotes:begin -->';
 const END = '<!-- cute-emotes:end -->';
 const argv = process.argv.slice(2);
-const opt = {theme:null,dryRun:false,remove:false,list:false,assignments:false,all:false,avatar:false,bot:null,botsRoot:path.join(os.homedir(),'.orca','bots')};
+const opt = {theme:null,dryRun:false,remove:false,list:false,assignments:false,all:false,avatar:false,bot:null,packDir:null,botsRoot:path.join(os.homedir(),'.orca','bots')};
 for(let i=0;i<argv.length;i++) {
   const k=argv[i];
-  if(k==='--help'){ console.log('node scripts/configure-bot.mjs --list | --bot <id> [--character <character-id>] [--avatar] [--dry-run|--remove] | --all [--theme ...]');process.exit(0)}
+  if(k==='--help'){ console.log('node scripts/configure-bot.mjs --list | --bot <id> [--character <character-id>] [--avatar] [--pack-dir <folder>] [--dry-run|--remove] | --all [--theme ...]');process.exit(0)}
   if(['--list','--assignments','--all','--dry-run','--remove','--avatar'].includes(k)){ opt[{'--list':'list','--assignments':'assignments','--all':'all','--dry-run':'dryRun','--remove':'remove','--avatar':'avatar'}[k]]=true;continue}
-  if(['--bot','--theme','--character','--bots-root'].includes(k) && argv[i+1] && !argv[i+1].startsWith('--')){opt[{'--bot':'bot','--theme':'theme','--character':'theme','--bots-root':'botsRoot'}[k]]=argv[++i];continue}
+  if(['--bot','--theme','--character','--bots-root','--pack-dir'].includes(k) && argv[i+1] && !argv[i+1].startsWith('--')){opt[{'--bot':'bot','--theme':'theme','--character':'theme','--bots-root':'botsRoot','--pack-dir':'packDir'}[k]]=argv[++i];continue}
   throw Error('Unexpected argument: '+k);
 }
 if(opt.theme && !catalog.themes.some(t=>t.id===opt.theme)) throw Error('Unknown theme: '+opt.theme);
@@ -76,19 +79,16 @@ function stickerBase(theme){
  if(/[\r\n<>]/.test(base))throw Error('Unsupported sticker folder path.');
  return base;
 }
-function installCharacter(theme){
- const dst=path.join(stickerRoot(theme),'assets',theme);
- fs.mkdirSync(dst,{recursive:true});
- if(path.resolve(fs.realpathSync(dst))!==path.resolve(dst))throw Error('Unexpected sticker folder redirection.');
- for(const id of [...catalog.emotes.map(e=>e.id),'avatar']){
-  const source=path.join(root,'assets',theme,id+'.png'), target=path.join(dst,id+'.png');
-  const s=fs.lstatSync(source);if(!s.isFile()||s.isSymbolicLink())throw Error('Bundled sticker missing: '+id);
-  if(fs.existsSync(target)){
-   const t=fs.lstatSync(target);if(!t.isFile()||t.isSymbolicLink())throw Error('Unexpected sticker file.');
-   const hash=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');
-   if(hash(source)!==hash(target))throw Error('Existing sticker data differs; refusing to overwrite chat history.');
-  }else fs.copyFileSync(source,target,fs.constants.COPYFILE_EXCL);
+function characterDestination(theme){return path.join(stickerRoot(theme),'assets',theme);}
+function assetRevision(theme){return catalog.themes.find(t=>t.id===theme)?.assetRevision??2;}
+const preparedByTheme=new Map();
+async function prepare(theme){
+ if(!preparedByTheme.has(theme)){
+  const prepared=await prepareCharacter({index,character:theme,revision:assetRevision(theme),destination:characterDestination(theme),names:imageNames,packDir:opt.packDir});
+  preparedByTheme.set(theme,prepared);
+  console.log(theme+': '+(prepared.downloaded?'verified image pack':'verified existing image cache'));
  }
+ return preparedByTheme.get(theme);
 }
 function block(eol,theme) {
  const base=stickerBase(theme);
@@ -128,15 +128,17 @@ for(const id of targets){
  } else if(!opt.remove) {
   next=old+(old.endsWith(eol+eol)?'':old.endsWith(eol)?eol:eol+eol)+block(eol,theme)+eol;
  }
- if(!opt.remove){
-  for(const e of catalog.emotes) if(!fs.existsSync(path.join(root,'assets',theme,e.id+'.png')))throw Error('Sticker missing: '+e.id);
+ const prepared=opt.remove?null:await prepare(theme);
+ const avatarFile=path.join(characterDestination(theme),'avatar.png');
+ if(opt.avatar){
+  pngInfo(prepared.images.get('avatar.png'));
+  const botFile=path.join(path.dirname(real),'bot.json'),st=fs.lstatSync(botFile);
+  if(!st.isFile()||st.isSymbolicLink()||!(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(JSON.parse(fs.readFileSync(botFile,'utf8')).id)))throw Error('Expected an existing local bot manifest with valid UUID.');
  }
- const avatarFile=path.join(root,'assets',theme,'avatar.png');
- if(opt.avatar)pngInfo(fs.readFileSync(avatarFile));
- plans.push({id,file:real,old,next,theme,avatarFile});
+ plans.push({id,file:real,old,next,theme,avatarFile,prepared});
 }
 for(const p of plans){
- if(!opt.dryRun&&!opt.remove)installCharacter(p.theme);
+ if(!opt.dryRun&&!opt.remove)installPrepared(characterDestination(p.theme),p.prepared);
  if(p.old===p.next)console.log(p.id+': sticker instructions unchanged');
  else if(opt.dryRun)console.log(p.id+': would '+(opt.remove?'remove':'apply '+p.theme)+' Anime Bot Emotes');
  else {
@@ -150,7 +152,8 @@ for(const p of plans){
   fs.renameSync(temp,p.file);
   console.log(p.id+': '+(opt.remove?'removed':'applied '+p.theme)+'; backup '+backup);
  }
- if(opt.avatar){
+ if(opt.avatar&&opt.dryRun){console.log(p.id+': would set profile avatar '+p.theme);}
+ else if(opt.avatar){
   const result=await applyAvatar(path.dirname(p.file),p.avatarFile,{dryRun:opt.dryRun});
   console.log(p.id+': '+(result.dryRun?'would set':result.changed?'updated and verified':'already matches')+' profile avatar '+p.theme);
  }

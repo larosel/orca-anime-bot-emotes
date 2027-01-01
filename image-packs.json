@@ -1,0 +1,3910 @@
+{
+  "format": 1,
+  "release": "v2.0.2",
+  "packs": {
+    "anime-brown": {
+      "name": "anime-brown.json.gz",
+      "revision": 2,
+      "bytes": 1234571,
+      "sha256": "747485d1bf9e5444a8ddd676daaef78da5a124775796b146607284aad17e30c2",
+      "files": {
+        "happy.png": {
+          "bytes": 41910,
+          "sha256": "d80fc4107ef5ee970ac75e30283a24152d42d6a7f3a9d6e41caab6e664f403bc",
+          "legacyBytes": 42638,
+          "legacySha256": "e13ac297c70d8b477cee84917dc0b0c1c215a0364210cc49051444ac184b6939"
+        },
+        "agree.png": {
+          "bytes": 42535,
+          "sha256": "7d6bb8e07dd2d02ec11c1d72ab34773ecd2f7f70763179575c9aab97ccbdb1cc",
+          "legacyBytes": 43386,
+          "legacySha256": "4b5cdfefa85865e2fe58a7126e00bfc2e7ab92f950bf474116dafb1c2b956058"
+        },
+        "love.png": {
+          "bytes": 42342,
+          "sha256": "803af7a965826bff40e967616c81399ad1ae21fe04e2471d21e0bf7040b3c947",
+          "legacyBytes": 43093,
+          "legacySha256": "26db8eeb514a1a56843a95c82a1e6b28b362302507a1d89cb68cb43a9f663df4"
+        },
+        "think.png": {
+          "bytes": 42106,
+          "sha256": "d857195afbda4dc907e7e6cf88fa16bb57519c087129e62571d620ff90d3cad5",
+          "legacyBytes": 42990,
+          "legacySha256": "504730dfd80aed6626ee4f93795758e8999d4deb2ad06500b251a0869e4fca84"
+        },
+        "inspect.png": {
+          "bytes": 48649,
+          "sha256": "081bd934729a46515336352880ed2884663fda61bcadcece3f76cf98093c78fc",
+          "legacyBytes": 49525,
+          "legacySha256": "c144e2bbd31bd0a487f8eed8d1b4156c25d2ddea1bc1aada3f16b0317862dad8"
+        },
+        "working.png": {
+          "bytes": 43543,
+          "sha256": "5997af7120a97ea1807e965beb10a2e7d362c63bacde54d8837efa9465773da8",
+          "legacyBytes": 44253,
+          "legacySha256": "f145c84ecb909d750234e969a514e678512938408bc7893abacde96c4ba6648a"
+        },
+        "done.png": {
+          "bytes": 44215,
+          "sha256": "9c9d8e57d4f014875418e782294ee3ce7372f4875f43dcdc42fe62287bb70819",
+          "legacyBytes": 45010,
+          "legacySha256": "dc0de1d60447d8db353495ca82982e5bfa7b67e78c6f7e568916faf1ad654760"
+        },
+        "surprise.png": {
+          "bytes": 45985,
+          "sha256": "320532d8989fbc9185a12face27dbb07c8c3cee24bf9d7ecce431ab558e69871",
+          "legacyBytes": 46884,
+          "legacySha256": "0582e2b42c8baeda5e07ecdff8421e7e139e3e340f897a0b670e8f01ff7bd9d3"
+        },
+        "laugh.png": {
+          "bytes": 43979,
+          "sha256": "7cdcbdb2143b4f7c6193e89a85d60483a1012e1917b415a9b8bbb5d0b3a64af5",
+          "legacyBytes": 44653,
+          "legacySha256": "c534b2dd700fe1fb5d92232fca18b7eab69a6127b0ecbd5dedcd12c8c40d60af"
+        },
+        "cheer.png": {
+          "bytes": 45269,
+          "sha256": "630a84710e9de1edd33c5e1655a2929e31ec5d9d1232d50409152402a384d927",
+          "legacyBytes": 45964,
+          "legacySha256": "aec38cafb7e648637ef70a5c07396520d3f7a609fed37c9b6c1dff793b74110f"
+        },
+        "worry.png": {
+          "bytes": 42117,
+          "sha256": "d309e8749d9dae3a6cfaa0c0435cb8ea84acdb58f11c8d8d909d9a46155d755e",
+          "legacyBytes": 42675,
+          "legacySha256": "d6bc53da5b7d1f805d52cf3b7b8f6b4be5c0debac167283c10337538f9afa488"
+        },
+        "no.png": {
+          "bytes": 42267,
+          "sha256": "03a0ff4e4120db181db5ff643cdd56b9fa3e798aa4b1f90f8629f999eeba6252",
+          "legacyBytes": 43043,
+          "legacySha256": "b9a0eae04ae8fee79cf69795b938c49638fb223c6b6ded2239ec5eddd608d030"
+        },
+        "error.png": {
+          "bytes": 50690,
+          "sha256": "27c866793efabdf21b3203ba2458e69cb6240ee04bebf963035990f972105d6a",
+          "legacyBytes": 51913,
+          "legacySha256": "238d4d00e09cbc36fb9717b508b4e2f6306bd96eba57447fdd5b11e91b4fb3d8"
+        },
+        "sad.png": {
+          "bytes": 43491,
+          "sha256": "b475fe4c539a624c36a7edfd2055e19e3e9cacd300db87535c35fd57ffd495e5",
+          "legacyBytes": 44439,
+          "legacySha256": "4990685407c00e73d7e034daf994ede8bde292268372436273079df636c7894e"
+        },
+        "sorry.png": {
+          "bytes": 42068,
+          "sha256": "2f096c4a58bff95285cfbe64359bbb95fccb1a9b67abfed839c9ccfa5ba7eb64",
+          "legacyBytes": 42952,
+          "legacySha256": "9098844ac50acd10e1e0f8a7dee3f7f0ad747d428daba7b519a4a596169ee7b9"
+        },
+        "sleep.png": {
+          "bytes": 42861,
+          "sha256": "e07ead3f81626115bde2fbf3a00d0b43168a87e4cd425cdece9bce18cfb0310e",
+          "legacyBytes": 43813,
+          "legacySha256": "dbf310945680c79b81ee4bccb72af39b65d53a88755f9773bbfbcf7ec821ddab"
+        },
+        "idea.png": {
+          "bytes": 45911,
+          "sha256": "9cd4cca4e74456c1971afc98264b9bc60ece5f66410a6dadd41ccd2301a852c5",
+          "legacyBytes": 46713,
+          "legacySha256": "e839ce5ebcdc9b7ca105b5ed9f4c821991c466f2a01f138bc4d593a584ef91ae"
+        },
+        "wait.png": {
+          "bytes": 44196,
+          "sha256": "7d72d93c6e6f255e2900bbd4d3df965f5c571a9ece39cb507119ce9f055e63f4",
+          "legacyBytes": 45086,
+          "legacySha256": "4b579201e0a174cef5ea90ba2f66576ab1415429cc6bb00f1acd698f5a96b53d"
+        },
+        "avatar.png": {
+          "bytes": 404235,
+          "sha256": "c57c2c527bb2c47dfd3b3bb7858d3d1d5501c78ae63e175e12750965592e5fbf",
+          "legacyBytes": 461921,
+          "legacySha256": "be1922444f1f987c38091d5f6cfb2fb92740ae832b146483469d35bcf2eea8c3"
+        }
+      }
+    },
+    "anime-plum": {
+      "name": "anime-plum.json.gz",
+      "revision": 3,
+      "bytes": 1562870,
+      "sha256": "317d6c8fd6b641e0a4f78461c8f3f60c480625f99cc7e128f32aa16c93d0c169",
+      "files": {
+        "happy.png": {
+          "bytes": 57285,
+          "sha256": "68d05fbea14984a2c6d40d107e8ff2b290c0273d8e42e6536f9ef89f0c753cf9",
+          "legacyBytes": 57829,
+          "legacySha256": "e356e960252533abedd18adbcaae7f785912380f4cb3bcb1f134e40403039ba1"
+        },
+        "agree.png": {
+          "bytes": 60295,
+          "sha256": "b2a67feb2126c98e05645e6088c0bbd4e51197371e1b6a270333ae642d6e9705",
+          "legacyBytes": 61017,
+          "legacySha256": "ce49a76d159d528e52db53041480a1ef35021493b956033a7a61f4aeeebd6fdf"
+        },
+        "love.png": {
+          "bytes": 59652,
+          "sha256": "1d4742e4d21d467860a24818907b973e71cbdc067c4374506ad5c051222160f4",
+          "legacyBytes": 60141,
+          "legacySha256": "7af71805bb244bfe930ea22cdc3dd4cd2bbb4d14fdd835c6716362ef194c4e23"
+        },
+        "think.png": {
+          "bytes": 58910,
+          "sha256": "1fd74e3f83167debd1563742af2876b9623b07677a73022defc5537abf00d1ae",
+          "legacyBytes": 59635,
+          "legacySha256": "503570d13ec66a324f7eb80e37776ddf505a794ca71a762f4f424c8852ba61ee"
+        },
+        "inspect.png": {
+          "bytes": 58207,
+          "sha256": "19894249f45abfd9d78d0166e2fdd30c09e1871cc45dbd640121d34db9c475d1",
+          "legacyBytes": 58837,
+          "legacySha256": "0c439274821a93c32bd9ec9d0b50989dacede251f3bf8eb46794a6848b11f220"
+        },
+        "working.png": {
+          "bytes": 61449,
+          "sha256": "216447698bb6e4a79f7e0ad8e5a471fcbcd186812dece746d51390c6b64d02f2",
+          "legacyBytes": 62156,
+          "legacySha256": "5e9ba2f7c6acab782a12940b261ec6f6c35707de70b4848b80539eca99b2dd1a"
+        },
+        "done.png": {
+          "bytes": 60499,
+          "sha256": "4d164040f9877c800fb4d566db95fad9e5160ba914f523160939ef1fa89ac8f3",
+          "legacyBytes": 61028,
+          "legacySha256": "32c3e046a3c58c90e9293c0c0af856a0c32ec3c4ced99030fa851abe50039cde"
+        },
+        "surprise.png": {
+          "bytes": 61012,
+          "sha256": "16e9b276dd1ef4cbe7a6a4c8bf0592b352726374e8295d53652802f49e48b748",
+          "legacyBytes": 61742,
+          "legacySha256": "b18ba65e7fd07dd11939c4a819f4854e1d989728338aa61dfbe983939bcd448b"
+        },
+        "laugh.png": {
+          "bytes": 59328,
+          "sha256": "3086a1e32f0f42263c812ddb78dca81f576517c807199ebf3c0137a060b46cb3",
+          "legacyBytes": 59952,
+          "legacySha256": "e3bbce096aed72999bd002b29e998d35ac13fd21ebf1768a1204d04439f097b7"
+        },
+        "cheer.png": {
+          "bytes": 60656,
+          "sha256": "2b9af9d3c1bdce38f10976c1c7ca26a6c96b3f1e6d4df1ecbdffafd1cdddb786",
+          "legacyBytes": 61336,
+          "legacySha256": "4274eda4be60f783d37370547ac9c7242c52a92ea740a4a5f377a396cd4e6c8c"
+        },
+        "worry.png": {
+          "bytes": 60393,
+          "sha256": "1fcd38f34c9ce2a3f868baccf404bd3cb454c86395751647a3d1ce5d2acb64c8",
+          "legacyBytes": 61154,
+          "legacySha256": "0ebeb681663deffbad9b865e93eb3bc91e7b44cee2ab6f9ec91c782a9d1a2294"
+        },
+        "no.png": {
+          "bytes": 60443,
+          "sha256": "fb85b388f553abec1e6c2be11146890d67387e5c9c09057212095f6e196ec180",
+          "legacyBytes": 61066,
+          "legacySha256": "4981b02dd453fceb1bc9181a3dc4bcd6abb570fa6df8ab6a5e67d25e1a43581a"
+        },
+        "error.png": {
+          "bytes": 61841,
+          "sha256": "f85fb86751acb9206bbfb012427a5d06cb89581bfa8cf0b27e03110dc1f33fec",
+          "legacyBytes": 62434,
+          "legacySha256": "4753953692819a2a14649e0832daf6c49a1de302d1a32e0792ecc103372727ed"
+        },
+        "sad.png": {
+          "bytes": 59645,
+          "sha256": "d58ddd225b10358205e2c7a7404cbcbbdea858477c0c0b238a99718db30f6359",
+          "legacyBytes": 60391,
+          "legacySha256": "3f385f960428efdf11d877bbfaad0f52fe179a854bbf1c12bd9ca0a8b3e55178"
+        },
+        "sorry.png": {
+          "bytes": 59029,
+          "sha256": "00adea1d38b376488fc9eb3a18c18bd29232a234e9bc89a16d80291402977560",
+          "legacyBytes": 59815,
+          "legacySha256": "b4d924aa61ac8778abca4525b5cb603c5def2472c9428b0c24f724a412478ba9"
+        },
+        "sleep.png": {
+          "bytes": 61624,
+          "sha256": "1909f3e4e41ebefbdb09d33d795aeca0d34cac6b48cb10aeea91c20d5d40fa35",
+          "legacyBytes": 62388,
+          "legacySha256": "4145f3733697d11fb53c0ba2dbeb7543d48f7ebd33b8b1d44b0970d7563481bc"
+        },
+        "idea.png": {
+          "bytes": 59904,
+          "sha256": "bd510ba712c43c5f92ced0de954849a4e58b42a9fd63352dbcfe667fbfee1223",
+          "legacyBytes": 60465,
+          "legacySha256": "10813adc4579e47ef70fc6e28ecdb6c9a15bc1cd4f1f7b1e366344013a7fded8"
+        },
+        "wait.png": {
+          "bytes": 60189,
+          "sha256": "213e7fb737271359762c9e69eb9475c20e7437249f9025455a30af08adc5c13f",
+          "legacyBytes": 60751,
+          "legacySha256": "b250b22b4f4326897299f4dd4f01115acea80e56cc2122adccd73bafc9822e06"
+        },
+        "avatar.png": {
+          "bytes": 436792,
+          "sha256": "6c939b35e99ef64426296f845df9ea46376e7813f4e37302fad82c3e80c1cf1c",
+          "legacyBytes": 499451,
+          "legacySha256": "9be7c8adc9f7201eb1a4c5622d08888a19a840c6cc00dd566f0137e89bbe4d9d"
+        }
+      }
+    },
+    "anime-mint": {
+      "name": "anime-mint.json.gz",
+      "revision": 3,
+      "bytes": 1308755,
+      "sha256": "f19127172097f9f908c04fad74077b305a8c832162f14c89b485b7672c914418",
+      "files": {
+        "happy.png": {
+          "bytes": 45120,
+          "sha256": "dc2d35ded828aa82571be9fa4cde89970e6f09e7a816af9ab4aa07f9b47763ad",
+          "legacyBytes": 45782,
+          "legacySha256": "6e0682758da18df6ae318b60150ae95c9f832ad06f4bb14c1c808e062eccec6b"
+        },
+        "agree.png": {
+          "bytes": 45071,
+          "sha256": "8f9206a3d9abced7dcdb2a46238e40f6c08eabd82617cddb6d8c4b57cee82ea1",
+          "legacyBytes": 45695,
+          "legacySha256": "92424395ea3cc917fb94edc715927988bc093c42c72543de42f5643590fe6501"
+        },
+        "love.png": {
+          "bytes": 46135,
+          "sha256": "e8065a336ae2047bf39db069988ace44a979e2a3febf994a7129ab48cba09afc",
+          "legacyBytes": 46934,
+          "legacySha256": "12679dfa912854e6f2a6847f3da595195b22f1a2ae67243f6a4b7cfeb3dfb6d5"
+        },
+        "think.png": {
+          "bytes": 46584,
+          "sha256": "4c3d7454f7690ba0826bf4e57ea0d14087a611aac8fa45d69a816f9a48b9dd95",
+          "legacyBytes": 47451,
+          "legacySha256": "d3d20794d139e01c1f20a75178cd7d5975b7fa1f6ab1253eea2859725316a43e"
+        },
+        "inspect.png": {
+          "bytes": 46054,
+          "sha256": "192e694b839caf9eb95052f4021f7f3069bfaf58a76ad6e3268d05087341fb67",
+          "legacyBytes": 46742,
+          "legacySha256": "fe9b1463946b73c93384382e7146fc2ba94b3134a10bbd39060cec25e99055c1"
+        },
+        "working.png": {
+          "bytes": 49070,
+          "sha256": "5be1dff2a45b2d3469836eb41a47f2f15a52463aa5e6f4091111baee33ec1170",
+          "legacyBytes": 49980,
+          "legacySha256": "7072f630f6e5f5045896de7cc4363d050d17ed46f970da087f7a706b01047e3d"
+        },
+        "done.png": {
+          "bytes": 48822,
+          "sha256": "c17d145e47ed1d5109eba93c7da08be5fdb275cfeb9d356bd8729d0d2d3b72ef",
+          "legacyBytes": 49887,
+          "legacySha256": "2199ebd7db04552e6be8515408f6803d2c38ea8128bf9b2610a86ef4b216918b"
+        },
+        "surprise.png": {
+          "bytes": 48136,
+          "sha256": "b50635efb943ea123fefcfde8759a434ffcfcbbc0b89a83f041f4405a083b1dd",
+          "legacyBytes": 49012,
+          "legacySha256": "af5c78da0f0d1bfd77cbe4dcaed4e81ec382f318867cbc7d8d560016e3480405"
+        },
+        "laugh.png": {
+          "bytes": 45314,
+          "sha256": "9cfba275e338849fa7f61b9f8a96b4866a6b85306999cf1d46e0f8fa5da1b3a1",
+          "legacyBytes": 46063,
+          "legacySha256": "82966148851dcf53056c1891cbe700581aa05a958be887480969bdc98ea596f3"
+        },
+        "cheer.png": {
+          "bytes": 49474,
+          "sha256": "ee890046fdc2b706d7cdbe63e9906d5d4e802958ba5fded8c8c8d2ba8be85ae1",
+          "legacyBytes": 50145,
+          "legacySha256": "80fe01837e2af5fab67d899972f2329a85fb500192fccd1430f4853c86f09a8b"
+        },
+        "worry.png": {
+          "bytes": 46947,
+          "sha256": "544042257d66297ae14167b971d43f3aaafdb38a898c99aae4d69b5916dc676a",
+          "legacyBytes": 47776,
+          "legacySha256": "e6f75bdd236cb0c5f2ae5fe204e0b7495beba3af44abe045cb20ff5b789bf414"
+        },
+        "no.png": {
+          "bytes": 46459,
+          "sha256": "c4d51619561f3ba2e540409861edfbff3a553e272f9ec1cbc0a8a0e62dfad306",
+          "legacyBytes": 47207,
+          "legacySha256": "197603f52db5517a0fdc4ac935ceff5ff3f5fa2c0c1df860c3bd8938cad9bd90"
+        },
+        "error.png": {
+          "bytes": 55478,
+          "sha256": "226ef72170cf0461ab2e7024a8a7d581a3e52a8cc4eed6945108c8cc99ffb352",
+          "legacyBytes": 56627,
+          "legacySha256": "41d70bd6cf340a93ee6c21f184e3c62e569ac73096d5ec574d305a56df4f7928"
+        },
+        "sad.png": {
+          "bytes": 44679,
+          "sha256": "5a512fdecf6cece94d6eadbfb7f1e14ddacfdacc958a08fe9c4df11ca26b4f77",
+          "legacyBytes": 45190,
+          "legacySha256": "c0f62398b00d87d8d4a12f4079e2e7e8994b806ad4e1f11b72b404edfb29f4ff"
+        },
+        "sorry.png": {
+          "bytes": 42981,
+          "sha256": "15f5cd5f72f73dcdf0b48d92c482bb0552bc19f839bf0714bfebd99a8370b546",
+          "legacyBytes": 43608,
+          "legacySha256": "3a149efda643d8415242cd829f5fe73e33b32e2d42be0b13a9e9ddb74f886d76"
+        },
+        "sleep.png": {
+          "bytes": 55622,
+          "sha256": "db1badaed53e587329d520d93a43d8b53431d8868335fbcd0df3a1e0e83ca485",
+          "legacyBytes": 57189,
+          "legacySha256": "529bbae077bf892dbaaca5d506e791abb1df66f9ed1ef83dba2e53237ca59087"
+        },
+        "idea.png": {
+          "bytes": 48006,
+          "sha256": "a54a839a14ed1afd27e0455d0b84fce9102a64c4a7f5f611a88552380dcb59d7",
+          "legacyBytes": 48845,
+          "legacySha256": "b786a2d729d400d15c7ee602367583d1f0dfa3c0db664732080490de1667773f"
+        },
+        "wait.png": {
+          "bytes": 46400,
+          "sha256": "9ab2e430d09f2b8cc083a95660086a8994999b70cd9ac4461cb05bd7d9687cc6",
+          "legacyBytes": 47202,
+          "legacySha256": "876a86feec33b8d4ce12c7ab08394e4b6b23855d7a97d222be217533ff439e77"
+        },
+        "avatar.png": {
+          "bytes": 414342,
+          "sha256": "edf67ebc1799fba278c54ea2c4cf73b6b02c923ed89f8e30cce09c4a0eaa134b",
+          "legacyBytes": 478773,
+          "legacySha256": "c88554b413bd7d200484bc64ae19abbae2e89f4d29046827cf5b48d0ebdd63c5"
+        }
+      }
+    },
+    "silver-moon": {
+      "name": "silver-moon.json.gz",
+      "revision": 2,
+      "bytes": 1266139,
+      "sha256": "3ec3ac3d14af31308e21b3a02054419e663b9fd6b88a0fd3ce0ec58279c02d10",
+      "files": {
+        "happy.png": {
+          "bytes": 43958,
+          "sha256": "490630f4e2a27c4cb3bced0ea242304948f0b7750bd6d81e37788fa4ed8b427d",
+          "legacyBytes": 44822,
+          "legacySha256": "7162143f3c05203459f0dac991771c25f180f24c4229e0ed14e1f9019eba5cef"
+        },
+        "agree.png": {
+          "bytes": 43297,
+          "sha256": "869be0a0a31525b9094e140ec6510c7a4c647b52188a2fe9c6db1a92d3cf3e42",
+          "legacyBytes": 44303,
+          "legacySha256": "7ece528fe13c2ac9e07b8752773039daacbdfbcf6bf2a07e2f7f534db2def33c"
+        },
+        "love.png": {
+          "bytes": 43874,
+          "sha256": "aa1bd2222b86ba4a2b60f0be28fb18dd79d62ac61a70b89a1c297a8ed44903ef",
+          "legacyBytes": 44646,
+          "legacySha256": "f4cb873168a33e79edac79cacad67b51686281c0a447f8f0ef477ced2d2a14a0"
+        },
+        "think.png": {
+          "bytes": 44745,
+          "sha256": "6250d4c2b30b212088c10350620533d926b7aa5f1d27b0e82e860f4244364437",
+          "legacyBytes": 45882,
+          "legacySha256": "bd92ba96be21f309b371c3f9232e0282a39c99e814ccc0e24999bd592382d609"
+        },
+        "inspect.png": {
+          "bytes": 45378,
+          "sha256": "817d1f73837a4db3b8841a867794196cd138476f85ee6a20f830ee75d1f661b0",
+          "legacyBytes": 46465,
+          "legacySha256": "9fa118e90cb12c7cb5348c4c9e564c5c9610ba3425d7be65d8f860f709724d55"
+        },
+        "working.png": {
+          "bytes": 43827,
+          "sha256": "02e5f7f12f29b8936c236c7df4e7465b545e52cfe506bb843c9534bebc4e9fd3",
+          "legacyBytes": 44848,
+          "legacySha256": "667d22336a1e1c0720bbb6960984c00292b78c2c1709b16400dc9f65d73491c2"
+        },
+        "done.png": {
+          "bytes": 44004,
+          "sha256": "2bcf17fb6573fe3fa1f1faa3f2b2010d6634c17f1e597f5eb1d77a1b3f4f5e65",
+          "legacyBytes": 44908,
+          "legacySha256": "2047a40fc5a88ec1d698726a57d1779a820bc46a75a3a40a5190b1a68fd47ffe"
+        },
+        "surprise.png": {
+          "bytes": 46542,
+          "sha256": "65e496e1c79a7c2d3f339153fdd896088477c5877011796f33c6cdf77ed4894a",
+          "legacyBytes": 47555,
+          "legacySha256": "5fa6ace5f751a8a8de79cdc471b8eef06522a74a01f15503d0a89d602c88c0c7"
+        },
+        "laugh.png": {
+          "bytes": 46681,
+          "sha256": "b0ad0e3b17e2641e67bccf348bd7f763f78635913c170a97ae582580b8b497cc",
+          "legacyBytes": 47782,
+          "legacySha256": "56babd1910b3c0410a1075e6d7a23263fd5f0734757c006723a2b67691da538a"
+        },
+        "cheer.png": {
+          "bytes": 47281,
+          "sha256": "da7d5a4304caada479bdc64a263c75836deed27cf725c5f8cddb5b374ee504ec",
+          "legacyBytes": 48136,
+          "legacySha256": "ac4c6ba5f2160d9fc1c27683f457486298c4c1e8cc528653fdbdaf16b9e91631"
+        },
+        "worry.png": {
+          "bytes": 46097,
+          "sha256": "9e6bb996ccba6ca51f14de71ad1ad173aa7d115c6beb3d0354f74260057460d3",
+          "legacyBytes": 47307,
+          "legacySha256": "c0e1c3e9b78a115bb4d6e41d50011b172030d64fd68f4625f16ee5a727cb4eb6"
+        },
+        "no.png": {
+          "bytes": 42892,
+          "sha256": "0c0e20dea970d22f5af38f10243018e1967ada102e4efa2ef0738ddb2440337b",
+          "legacyBytes": 43948,
+          "legacySha256": "1897838991f7da238f6f98fd7cb951061023ba38328fce29e2a89ff09f88c37f"
+        },
+        "error.png": {
+          "bytes": 45789,
+          "sha256": "b63fba4944fdb4f8bce2f685b412d8f30fd9b0df6b3bb4ab74933081ed2fb9e5",
+          "legacyBytes": 46850,
+          "legacySha256": "f0d783c6c36d768b9b5408e27bc682a27d0cc399df8f2b571f0f9fe0787848b6"
+        },
+        "sad.png": {
+          "bytes": 45954,
+          "sha256": "fb4afa89cbd308061fe84966439ed587b4d4d3a27b610820bb880b6331f62a44",
+          "legacyBytes": 47226,
+          "legacySha256": "657a0f60f7c5d07611a753cf2bdd85d7f86e264cf82d314d9d0fdc9f214cfbf2"
+        },
+        "sorry.png": {
+          "bytes": 44794,
+          "sha256": "166cc17fec02467e41f4915520bd91730fce26cdc6db524939429888591ccc25",
+          "legacyBytes": 46126,
+          "legacySha256": "09d07a760467af2bc310c4e45fd945c6240b378724c33d7b785b79821efe5cbf"
+        },
+        "sleep.png": {
+          "bytes": 47345,
+          "sha256": "4652a927e62a6a4f81ef0359c10bdf61d805fbafbc4baab17c37abd02c1fba75",
+          "legacyBytes": 48646,
+          "legacySha256": "70e41c43e158363c93f800e399499fe53e5b9850655bdafb1fb6f2b44b608f43"
+        },
+        "idea.png": {
+          "bytes": 47865,
+          "sha256": "28a2222a5f6cef21d4f0414b3349bfb930998b577cc8dea1a45c3c9e45d57825",
+          "legacyBytes": 48734,
+          "legacySha256": "3d71c0ca09e5dc1b7a8d5f5e2172d2d097eb98018f65f0f924cf803e135ed5c6"
+        },
+        "wait.png": {
+          "bytes": 45869,
+          "sha256": "d854b1c833c56a8369835f9142a18ab62d5795c1822453d1ecce357a1b3935aa",
+          "legacyBytes": 46902,
+          "legacySha256": "aecc4f45f392ebb557539cab6ce0944c088e8a2162589782d73e8424abf644c8"
+        },
+        "avatar.png": {
+          "bytes": 412806,
+          "sha256": "4e4a8c2c564de04ac771d8f8b7426d6cbb8700f18766b30080023bc18e604b73",
+          "legacyBytes": 475656,
+          "legacySha256": "1024391d51e4bac8e1b533f8e27f74f6d5a1d1617ff1e3d74e6f5b0e2105ded4"
+        }
+      }
+    },
+    "pink-ribbon": {
+      "name": "pink-ribbon.json.gz",
+      "revision": 3,
+      "bytes": 1341715,
+      "sha256": "58a8dbdc6c28a211a36db73038990f23c40f0b577ee46bf8dcb8542ac6a12ab9",
+      "files": {
+        "happy.png": {
+          "bytes": 48370,
+          "sha256": "fbfb93d30a5810abb6a34c67da8b22db8ba0bb55b12aaa82c4766b30c9ce3f53",
+          "legacyBytes": 49209,
+          "legacySha256": "17fc86f055ecf75e0d72d2f1ed4fcd4325bd0e6e807204929cf5e99f4a1e8a1c"
+        },
+        "agree.png": {
+          "bytes": 49885,
+          "sha256": "5f1c70d42579cac6206075c5977950ce329653d3837cf81079e16eb24cb40911",
+          "legacyBytes": 50379,
+          "legacySha256": "9938ec959bf5ddd035bcf656a87188ff1104b0086f09bc25512db37232e256df"
+        },
+        "love.png": {
+          "bytes": 46140,
+          "sha256": "86bd7539d3741725d5b50efbb55072132e45888e2ee8f5d0eed364de6308b5f2",
+          "legacyBytes": 46850,
+          "legacySha256": "a58f627087e6aa3906b2d3bbf1c0f4db16da5b55dfecfa67fb6519556516e438"
+        },
+        "think.png": {
+          "bytes": 48115,
+          "sha256": "b547c81b19cd705e03c8c05403de90083a93b13088bc23c02e8c8b8ca8714702",
+          "legacyBytes": 48917,
+          "legacySha256": "797574efb01383198516cd6630aa1bed8611b839bc8026a88ce7a18c6663f191"
+        },
+        "inspect.png": {
+          "bytes": 51374,
+          "sha256": "a89f5d2fd3d08a0f7bb6f4e8b825e3ce2e738ae8d5b883ee52783ba81a722822",
+          "legacyBytes": 52160,
+          "legacySha256": "aeb94a6068e4bd45326bb0991946bb8549a61142fda0d39bd8d930d7b3b13185"
+        },
+        "working.png": {
+          "bytes": 48848,
+          "sha256": "e86becaebd002ded3dda4906d2c14a75823f5bb48d02c3285f473fdec8f89bfc",
+          "legacyBytes": 49496,
+          "legacySha256": "8bcf7239f5b1186252bf2267ee297a97ea5b4a118edc13ef622205064377381c"
+        },
+        "done.png": {
+          "bytes": 55791,
+          "sha256": "db8b7b496ba020a936ec82e205eb584f108d9f7283c9e6dc31d7f4fc6b62b6ce",
+          "legacyBytes": 56578,
+          "legacySha256": "8c6b9aa5c35691a4dc8ddb9b86f60d4154feeceec16ab7bff5a17561470c23b9"
+        },
+        "surprise.png": {
+          "bytes": 49688,
+          "sha256": "a64bc7d75917c2b5d4b8b86b251bca59cd2e779dda500af3dc979a7b14294a63",
+          "legacyBytes": 50381,
+          "legacySha256": "0fcbad01e3bbe2b70dbd5580cbe93b54c203e9341a2a457925578e6f7670f616"
+        },
+        "laugh.png": {
+          "bytes": 51718,
+          "sha256": "09846f74542de90baef5c4ef6996d3b579de007f0e80a4c878c39b8c01931d67",
+          "legacyBytes": 52212,
+          "legacySha256": "a985dfcdbae32e9bf2c62a35d5744f32e66101a09477e40b5d1ea602094226c7"
+        },
+        "cheer.png": {
+          "bytes": 55441,
+          "sha256": "9bc7ff3abdc6223505ad9f06e02dd57a61f615ee1ef073610ad4ce438d297efc",
+          "legacyBytes": 56350,
+          "legacySha256": "c35e709c834a4b409b3853fced78c21779c64f82a9fae98e67965ab5db987d2f"
+        },
+        "worry.png": {
+          "bytes": 48069,
+          "sha256": "964a027afc2cd1f8f49d946bc6285c892a2d4b7a12364c0182917fcc2c46b5ad",
+          "legacyBytes": 48540,
+          "legacySha256": "53490f4c20a922cb3accc4f0eae498891f221fc3658a5dcfce35191c8bb97548"
+        },
+        "no.png": {
+          "bytes": 49218,
+          "sha256": "266106e7c4453dc17601b54ef84425da1d60617bc65eb6b8c01bab49827d20ea",
+          "legacyBytes": 49996,
+          "legacySha256": "720cd6d8f812cdcd7c0277c244d8d7356004648d572c4148a62e10e1738579c0"
+        },
+        "error.png": {
+          "bytes": 62972,
+          "sha256": "0dff67e2736032a0aa4abb3359390c2a96cfabc392c75850e57b27ac632af5d3",
+          "legacyBytes": 64528,
+          "legacySha256": "486aee0b04bd02607eb8dda54ac3262f1138a81361eb6dbe0e3bfd17a3bd58fb"
+        },
+        "sad.png": {
+          "bytes": 51128,
+          "sha256": "0340cfc7e106eb9690675c32d2e4ab963515687610bbc0d71643058b97de57f5",
+          "legacyBytes": 51954,
+          "legacySha256": "5be91e2aa8b095792c6347b14b86989973fc34d3bd3e0bc5c9ee4e8ded8d6a29"
+        },
+        "sorry.png": {
+          "bytes": 45496,
+          "sha256": "59f6d029e063b8690688b49a58d6c749db08ac4ccc1f5611d1cf3bd0135dfe8a",
+          "legacyBytes": 46184,
+          "legacySha256": "3ad86df795e48ddfe925aa9760bf7600f7b920c5751181d9b46c35cc2d861fd7"
+        },
+        "sleep.png": {
+          "bytes": 50091,
+          "sha256": "ce6bd134636d87e92708a6b1ebed5b19d6f6d0ad59004468ca25cdfef5bbbaec",
+          "legacyBytes": 50790,
+          "legacySha256": "d6053b66eccbc6f49c89e6f5dd1acdb199959d777701fed8536048cd26ae2ed3"
+        },
+        "idea.png": {
+          "bytes": 53566,
+          "sha256": "90f1bbc85bddb7444fa0c0a7d6163a007646ac3b1c24d53cde8a9ac24caff307",
+          "legacyBytes": 54196,
+          "legacySha256": "3955dbae1f4d2653207cd8ac92f49f00b26be3740502686e8afa1c506a6222fd"
+        },
+        "wait.png": {
+          "bytes": 49250,
+          "sha256": "89be68f9e96debb20d91b843f31b332a1bb20440334ff884e4c8490fd4fb5341",
+          "legacyBytes": 49836,
+          "legacySha256": "7fda3ae83e5b33d52ad944866ac84bfa7366fc7f334f3c1849c2fb658a495143"
+        },
+        "avatar.png": {
+          "bytes": 387147,
+          "sha256": "c58f93ba6f8e30a92b165e5e350483d1bb5b5fd8032acfda5f1f83ba3ae3ff49",
+          "legacyBytes": 442353,
+          "legacySha256": "59fcac919f527a60f91cf5d153ca776350dc9dbbc6ea1d00353488561b65a21f"
+        }
+      }
+    },
+    "golden-bob": {
+      "name": "golden-bob.json.gz",
+      "revision": 3,
+      "bytes": 1449753,
+      "sha256": "3075bfc2dbf0eab318d8ecbee5d29125e88d415dc2abfb25f4eb85a1135656ea",
+      "files": {
+        "happy.png": {
+          "bytes": 58716,
+          "sha256": "f484bb78f95d74cf7232305c327f926605a3973c555bd5b759a1fae945202dc0",
+          "legacyBytes": 59147,
+          "legacySha256": "b6ba1b30739e0154ad8238df00a2c56a837368bbd51d130c9fc57844c745f5de"
+        },
+        "agree.png": {
+          "bytes": 52112,
+          "sha256": "04ff896ff930947dc38e29ba8cc4a67e683fb0c07cd18d671bd62aca427a8b6b",
+          "legacyBytes": 52672,
+          "legacySha256": "462f1311f940f4361c709022de4ed02a3447c0a070dd368102dc6ff35441fcfd"
+        },
+        "love.png": {
+          "bytes": 51306,
+          "sha256": "d1b9edd253e30a8869ee0a95f6658dbf62230f2342309c3a2101cb88ad90f1a5",
+          "legacyBytes": 51818,
+          "legacySha256": "c3cb8f7b43f9a63fabb3877236e2b2a14b83cfa6b26b0b38dbbcb0c0ace457a2"
+        },
+        "think.png": {
+          "bytes": 52736,
+          "sha256": "fb2aea529445d6d379bed3d68ebe33e355953db6c2cdb896124b11fd85085de1",
+          "legacyBytes": 53375,
+          "legacySha256": "8ce61f0a91d31ad8ecadbff9f9e688b1fd1b2c3150bf9880e08fc5c04c1f7982"
+        },
+        "inspect.png": {
+          "bytes": 52613,
+          "sha256": "bef2ed86782529ed1dda5be52a4aec1ea14bb02bb9631a11845a5c21790fe1af",
+          "legacyBytes": 53195,
+          "legacySha256": "ad63cc378a014ec091760772400022facc1282e0d39c25e3a55797ecd7c9de8e"
+        },
+        "working.png": {
+          "bytes": 52327,
+          "sha256": "2afeab26cde5d2c2a73a728b26d82964d7cfc0f313ac3277169224dae34e376f",
+          "legacyBytes": 52965,
+          "legacySha256": "f13e80d7fde412c6b4bf0eb0862efe27e1b277b87f1124d37418e4f767aa22d8"
+        },
+        "done.png": {
+          "bytes": 52555,
+          "sha256": "1b1220f43d39b2eaf91de00b27535844420fffa30f99d1889c91326e59b8df10",
+          "legacyBytes": 53242,
+          "legacySha256": "9f7ffba1fa2b037b46f7e2c8a39caadda38aa64279cc2d08bdcfea0cd773da18"
+        },
+        "surprise.png": {
+          "bytes": 56002,
+          "sha256": "9eca7e266a86daf59123b6c4ab825007aeec0b2365d903f0d94cd3b327aca7a6",
+          "legacyBytes": 56600,
+          "legacySha256": "5716695ab4f8701a1f0555c58ce2ac879fbd9f4075c2d09972165e5c23c53466"
+        },
+        "laugh.png": {
+          "bytes": 53516,
+          "sha256": "d0c2899c4a175aa81c60b065bb60262dbfe70e51053a3bcce16f201c9c026680",
+          "legacyBytes": 54216,
+          "legacySha256": "2ebea50e61f507898e18598dac9e583dbea7268f1bb2d7383b2808b015d52a84"
+        },
+        "cheer.png": {
+          "bytes": 55802,
+          "sha256": "e49496790a95f6ec1a3b23d6176d685d9d09f95638b341596be4f286733acdd3",
+          "legacyBytes": 56395,
+          "legacySha256": "1cea720b0ec0f6570640e2838960882c06471c186b7992cf292e7e8bde04e7c9"
+        },
+        "worry.png": {
+          "bytes": 52373,
+          "sha256": "62dfcc0e9739e3b2752e018546a87c6becb7fd78253f091f95375ebf0aab1065",
+          "legacyBytes": 52838,
+          "legacySha256": "c38fc1590d780fda0b8784934b757f910d09115988bac2d8ae15977ba95f7e98"
+        },
+        "no.png": {
+          "bytes": 54273,
+          "sha256": "7df84ecc77d0143e9a4c04124e403770ca23b500ffee2c8b8d8c63ec61cc3b41",
+          "legacyBytes": 54807,
+          "legacySha256": "ebf1aa8fc8d2d785623cdaba581e00cabb5d6b09de650d5fa762f205edd829c0"
+        },
+        "error.png": {
+          "bytes": 55853,
+          "sha256": "21b6ddbb1225f9124b610a08b18a8fc0aa3bd3698a224f1dc2fe1711397efe8a",
+          "legacyBytes": 56582,
+          "legacySha256": "5b2117c1865246dc400254c2c070a9c562f4b2188f4b43d055d9b49fe410e4e8"
+        },
+        "sad.png": {
+          "bytes": 50062,
+          "sha256": "18ef4e4ef8a0162d10cbb60de8c5a1dc4616154fa4551efb8586d2764744be3c",
+          "legacyBytes": 50590,
+          "legacySha256": "a9176b1df630090ef103ca88b6e3f53d9234d410785e020b4fecdd62528f3d30"
+        },
+        "sorry.png": {
+          "bytes": 48431,
+          "sha256": "7fdf054b62f296cb63949d48c85b60de7f9bf2604a8782435f3331277db3fa9c",
+          "legacyBytes": 49035,
+          "legacySha256": "1f2986dffe89c691993140a89932e85e774ab3b9f876f9f47ab57d1266defb47"
+        },
+        "sleep.png": {
+          "bytes": 57934,
+          "sha256": "cc19e56383b21d2ebfd20630a589f07080b60db3294d37e26afc466031103aac",
+          "legacyBytes": 58859,
+          "legacySha256": "53373f91513d9f4d5461b78180a2cb736fc4d11934701e1d05852980dbd65ae4"
+        },
+        "idea.png": {
+          "bytes": 56616,
+          "sha256": "247911b0fd213327e7afcf4c35cf5f308ced6c6ea26d07e22b9464f215960c92",
+          "legacyBytes": 57290,
+          "legacySha256": "838fa0df5ef2a71579781c757c0cf13ac23d637aa2bfb3656b8a0c61b1f4cede"
+        },
+        "wait.png": {
+          "bytes": 55587,
+          "sha256": "72a87f2dab39c597131a4caf2e7635cd110df62fdb2c5ca36ffbbfbdcd1b6499",
+          "legacyBytes": 56091,
+          "legacySha256": "c672b4e0c7262e39c1e23f640459c65da9bf341605a4a49f62c50f95da1136e3"
+        },
+        "avatar.png": {
+          "bytes": 438339,
+          "sha256": "8168bacad673978895806bbcb45a013c529afef3c6558e024e31f7fe59c47796",
+          "legacyBytes": 498588,
+          "legacySha256": "67988f552a53b191c2288efdcc8ca0125a20256bc22f40b4dc5acae84ab184e3"
+        }
+      }
+    },
+    "blue-fox": {
+      "name": "blue-fox.json.gz",
+      "revision": 3,
+      "bytes": 1442212,
+      "sha256": "d04d329228a7dd6f3b55f2c6a707d6fbb02bf2ab8c38eea3a7471372e02bfc6e",
+      "files": {
+        "happy.png": {
+          "bytes": 51174,
+          "sha256": "85e29e1d138080b617179427ad640412a1f83c36c61c7248491c3ae5ee06302d",
+          "legacyBytes": 51890,
+          "legacySha256": "e71946eb12113271b67b695a5213ba3c5390bfb6b1673fc6f2861370d3222dce"
+        },
+        "agree.png": {
+          "bytes": 54813,
+          "sha256": "e69e3964ff0ce86005a009ba7ab7d50d4a8ddad368570e1bbd8cd78e2a6e97f6",
+          "legacyBytes": 55831,
+          "legacySha256": "45b400209ea1ece701251feaa26f1ef698ce9c3d813836d4e7954b9be97d4efb"
+        },
+        "love.png": {
+          "bytes": 49854,
+          "sha256": "7d4b2c070430654e9d9be406d2c1a0a1e80a619f9210d3f978a321e7cf635f5f",
+          "legacyBytes": 50862,
+          "legacySha256": "7bd894409df0a944a9cf3a9635c0be5a7f0d2f377cda957bc68d8369fd796213"
+        },
+        "think.png": {
+          "bytes": 54262,
+          "sha256": "d3edb28ae7eec7295f157b67fb6b4a48ac2e763388a8b89455a6b2888a645c12",
+          "legacyBytes": 55248,
+          "legacySha256": "a4bd6c89f31f3dd4a7ea3129c55dd9db9126b611b80a7191f73a9d6cf6a85a2f"
+        },
+        "inspect.png": {
+          "bytes": 56758,
+          "sha256": "791e16112d181353789093c81e73e203baef1111e4883c3f215e21fc25eb4a6d",
+          "legacyBytes": 57728,
+          "legacySha256": "cafd634cedde75f850b85fd43b0bc20a79623d5c498064e3201ddeab4f05d4c5"
+        },
+        "working.png": {
+          "bytes": 56382,
+          "sha256": "34c212af43240780e5b6033b2f32e61d6d298c27e06bb47af7687687dc99c812",
+          "legacyBytes": 57297,
+          "legacySha256": "2e20e5c66c3efd9eff483d5e29d7f9928d4f4037f8aa52fccc2a4c6c262f0db4"
+        },
+        "done.png": {
+          "bytes": 55154,
+          "sha256": "db0879319bba2b2c9e9e0def160d504e58a442aacee59dc5139f1eab860f14b0",
+          "legacyBytes": 56072,
+          "legacySha256": "b0088a175e97745d7767983941896c9088d0c360267e3d041707211eb359fa5b"
+        },
+        "surprise.png": {
+          "bytes": 53265,
+          "sha256": "3818854dadfc7408d3543530f51a6f3f6106d367719e47c27e6a670ff75bb036",
+          "legacyBytes": 54168,
+          "legacySha256": "45bc50227ba4c38b742c727b734dbb36c57cfa575ea81c56cc2699f31292f744"
+        },
+        "laugh.png": {
+          "bytes": 48955,
+          "sha256": "c917b55c722b16f43234bf6ed3c982548c39eeb0c84ac9bd44e8cbe9ef36106f",
+          "legacyBytes": 49852,
+          "legacySha256": "d186ed53ab0d8bb84128fa525453d9bc3ac4d8c1b0a561b73a0804efa1ab79e9"
+        },
+        "cheer.png": {
+          "bytes": 58969,
+          "sha256": "e67b1a3ef55ce6937c3b4f51461a51dbcf5ea0b7f30e85d66b8aef33af9eab2d",
+          "legacyBytes": 60172,
+          "legacySha256": "8385200053ec943f0643485ca50ea62a6f3dc08ae334409aa980b527a28e1001"
+        },
+        "worry.png": {
+          "bytes": 56134,
+          "sha256": "f3908c6b287f412323df7364e66264a7fe4a9b5c3439f89bbeaa03f87b8974d4",
+          "legacyBytes": 57136,
+          "legacySha256": "76e6e32653dcae986cba20e7dc98f42608f43ff09234bb6bf03b40926cf8839b"
+        },
+        "no.png": {
+          "bytes": 53357,
+          "sha256": "54ff88b56cb7af9dce885dd4a2f73fe6a1ffad875ef13b3dee326b161e836348",
+          "legacyBytes": 54273,
+          "legacySha256": "a28956efebdfd2e30ce793935c2e94c00929b9adaa4357343d198bfd8bf7eb94"
+        },
+        "error.png": {
+          "bytes": 60680,
+          "sha256": "715c6882d0880056e17e47ba91a341d52021abaa486149b73256de0e3ef587b2",
+          "legacyBytes": 61793,
+          "legacySha256": "5fe476aa102a5ae3eaec5d99da55b1b68d05d772517f308e14fcb42a787650c2"
+        },
+        "sad.png": {
+          "bytes": 51598,
+          "sha256": "94d5053c4498eaf50e9f24ce66cbabb860690180ead6a00f718a2add80f800d9",
+          "legacyBytes": 52698,
+          "legacySha256": "602cba7046838d36882ae9c03892a4af511d67d0df7d41b286a1f0fa37ae29f4"
+        },
+        "sorry.png": {
+          "bytes": 51036,
+          "sha256": "ca85696cc72feecbfa84f8888e5d47e1e68ef94a4921877dc780e50ab1e7e4c7",
+          "legacyBytes": 51973,
+          "legacySha256": "e31020ea982d28d6c48a3ee3635f05640cf0a60e4fc9f0c531f8c13a187d055b"
+        },
+        "sleep.png": {
+          "bytes": 52306,
+          "sha256": "99521e68d002be0c5c33b2f58e458a46523ca4019b78d8f74c693d66e3aac1df",
+          "legacyBytes": 53146,
+          "legacySha256": "4620efd6a6d55079eecb61362c5a8498ceb05a803796cabf428f9240104f35c8"
+        },
+        "idea.png": {
+          "bytes": 60977,
+          "sha256": "9536242104fee8735b98ad5f05bf8aaaee095d40b02ba8c6a1cd519ad5df25b8",
+          "legacyBytes": 62345,
+          "legacySha256": "e2f37cb26205793f08a2aae2f887645d8a0ac4f2d15ff0af80532b34fdd6dbce"
+        },
+        "wait.png": {
+          "bytes": 52711,
+          "sha256": "35c2c4ed1c8d2baeb63d48c26691f62ce5d4ce5ec7bd95727f0085213c38ee2b",
+          "legacyBytes": 53635,
+          "legacySha256": "b03673564c3a889b0089f752671944f8555f5b0af9902bbcba9cced8f8dcd272"
+        },
+        "avatar.png": {
+          "bytes": 421402,
+          "sha256": "7452bfbfd5ed296ebe9ecdebc5696e77f95ce1690db28c9164fa0a9c30894ccb",
+          "legacyBytes": 480928,
+          "legacySha256": "ce0f07ef85ffbaee58c89c7b17191a4af29b352bfbc79ef94c698081c11b895f"
+        }
+      }
+    },
+    "red-beret": {
+      "name": "red-beret.json.gz",
+      "revision": 3,
+      "bytes": 1381074,
+      "sha256": "050cd3697757912e6f9a9ef2ae30ae14f972e17540e8bf6edb104f19dc54678f",
+      "files": {
+        "happy.png": {
+          "bytes": 52981,
+          "sha256": "badb0dfc6ea980f72000311a38622df50179e268709016a26aee23931ee5bd58",
+          "legacyBytes": 53413,
+          "legacySha256": "0bec6cbce069d5a248e1693c99cbd0e7368c2f405cb097d9adb986bdcae041fb"
+        },
+        "agree.png": {
+          "bytes": 50410,
+          "sha256": "0c872307e742088b698f1cf1e501d5642f141bb7035a8fe96a995051415a856e",
+          "legacyBytes": 50880,
+          "legacySha256": "7f6dabf8fa8de9f812401359b7c31b11481d81bd95131c4e594d1ad017238c3b"
+        },
+        "love.png": {
+          "bytes": 49946,
+          "sha256": "b019e478370df96a1813f6a301858534a001a4d05de0331fc188e04d6736536b",
+          "legacyBytes": 50523,
+          "legacySha256": "9dc71e849fe59bbcb3931bc4443c86d4737337d16ca0cdd5cdf9fbe9eeb6c620"
+        },
+        "think.png": {
+          "bytes": 48184,
+          "sha256": "81d2ba58542c1e12ad5bfea18639de9f90e1f71dfb6ff5b68a147566c674398a",
+          "legacyBytes": 48750,
+          "legacySha256": "8e5ce16c3ab5ca68c7a07607b47d3bcd0a81b4261e6713a38af2fc2c7acfc2f1"
+        },
+        "inspect.png": {
+          "bytes": 49570,
+          "sha256": "15073588f3bc5761cd6297a4a000671ed27f72d37e826adec9f0c1b3dd95c584",
+          "legacyBytes": 50064,
+          "legacySha256": "64b94901d43ed07c619b3d1adf59bc53c1ce7aafd320427f7c7729973442c3b3"
+        },
+        "working.png": {
+          "bytes": 54139,
+          "sha256": "67835ab551b32801a025d0a16edbf1a0b585915d221d6be73bc5cba25ed1ca8a",
+          "legacyBytes": 54738,
+          "legacySha256": "659d11c68627706311f2fd92cd69f4e217a3c4becf68e6f6a9845eb1b14020d2"
+        },
+        "done.png": {
+          "bytes": 48169,
+          "sha256": "f92a93a4bc4ab86d9ba67e479bd8e539a9bbee5ddff249342c373ebfb9de4a15",
+          "legacyBytes": 48466,
+          "legacySha256": "0c5a27b0b27be100e922023607fbedf9164988ab50cde05ccab44fa2d746d036"
+        },
+        "surprise.png": {
+          "bytes": 54613,
+          "sha256": "792066f7601ef18608ed79fce3e86579530af1389ddb46d12423d714836014e5",
+          "legacyBytes": 55122,
+          "legacySha256": "87e1f40c942508c33634ceee0f0dff07457f13e7a53875d2c6c78727b34e2d45"
+        },
+        "laugh.png": {
+          "bytes": 51989,
+          "sha256": "d093c6b8403f95e6ffb06430566e03186a7461ae0c65776d462496bbee6ab195",
+          "legacyBytes": 52564,
+          "legacySha256": "45239acea0b4c8f8269b56fa6c4f6d109ec731528e379bc72182644e5fbfd0cf"
+        },
+        "cheer.png": {
+          "bytes": 54235,
+          "sha256": "334d3842d80f8e1d625a991097b25b91202aae9f1276b00981546befdff17149",
+          "legacyBytes": 55105,
+          "legacySha256": "5471d2199c7df2805390b37ff92ad7493806fbe7d02cc2694bc2502f1bfafe03"
+        },
+        "worry.png": {
+          "bytes": 51496,
+          "sha256": "6fc27262e836596c02fc0e321643999795bc917fac0479867a83d4ea605df855",
+          "legacyBytes": 52119,
+          "legacySha256": "ffa553558ae30ffb843d532032a6d3b86af9f88130aa04cb65ffc3bbce82a84d"
+        },
+        "no.png": {
+          "bytes": 52932,
+          "sha256": "ff9347f604083b6804360a2063b0576287895df168d3bb3c89f4f2fe8b5840e3",
+          "legacyBytes": 53607,
+          "legacySha256": "fbc43659b23eb76fea23ce93fc246b9ed528289579999cb432467ec530bdf22b"
+        },
+        "error.png": {
+          "bytes": 56292,
+          "sha256": "5f8318aa19761e0c3897092993db3c398447f5019fab7c5d88d3463c955a52b1",
+          "legacyBytes": 56871,
+          "legacySha256": "b7260d3ea52720c77c2dd98bb81afeb1d72e163f7ab0acbb68cc5d004cb71131"
+        },
+        "sad.png": {
+          "bytes": 49553,
+          "sha256": "7dbe244e0658b35e7699f96dfa9e46e844f8da212040bcb50eddc5aff411ec54",
+          "legacyBytes": 50117,
+          "legacySha256": "b03749377cdc8f1d58db50e8c576ee1ba6c0a8d28028105906f06e174c7d0f31"
+        },
+        "sorry.png": {
+          "bytes": 49626,
+          "sha256": "43fc21541d32cc554c49e5908f53c85033af2d06ed37cd61188d04406b32182b",
+          "legacyBytes": 50096,
+          "legacySha256": "2ad4e74ba4cfbe94f75de8efb2cc67ac9d24fd19af5342a4e149c040f4fad9a5"
+        },
+        "sleep.png": {
+          "bytes": 55434,
+          "sha256": "b0e9e1b00fe8aa33eff11d407ce775f8d9dd9df8c9fcfdf91249f82fa75ec909",
+          "legacyBytes": 56155,
+          "legacySha256": "7ae8daf6d217f3b590ff0aa677bcac33f1d27d46c807c60d1aab7dd5904ad521"
+        },
+        "idea.png": {
+          "bytes": 50771,
+          "sha256": "f0c6d3015839592da30d6e1946a20661f7746107ada1d16f997bafddb6b28cd1",
+          "legacyBytes": 51446,
+          "legacySha256": "5796f81c1ae9af967ef2290a684958af1ea083732e9f0d0c22f08c417b9e687a"
+        },
+        "wait.png": {
+          "bytes": 54555,
+          "sha256": "0870c6f957862938d3adaf00a4aae187589ef3291fe974ee54df36a0437e71a4",
+          "legacyBytes": 55134,
+          "legacySha256": "cdc289e377dc9ecd213b87cef434cd1a054498cdad3f9d693bb29d89cc3db1eb"
+        },
+        "avatar.png": {
+          "bytes": 406290,
+          "sha256": "16ef5b2fcf1ffed023ce9b4480718f71291e8b52168055b3b8309aca595f230c",
+          "legacyBytes": 464935,
+          "legacySha256": "9ac9f1643b7d2825ab42d29f7f982bf9f0eb955d0edfbda44b5c2d0d8c9e3f90"
+        }
+      }
+    },
+    "black-glasses": {
+      "name": "black-glasses.json.gz",
+      "revision": 3,
+      "bytes": 1274150,
+      "sha256": "bd888591806de1c33400b14beea100d5bf579a8183ed52f0362e4dd62207d77e",
+      "files": {
+        "happy.png": {
+          "bytes": 45045,
+          "sha256": "bdc38814a6fcc3c5b90feef41b004d2fbc6fa58719e3238d7bc33cdb1cb8d962",
+          "legacyBytes": 45591,
+          "legacySha256": "dfbab8de0347a59c949ef1979dc7a87e2ed5b820a90947d5110f46889e2b9dfe"
+        },
+        "agree.png": {
+          "bytes": 44163,
+          "sha256": "09667ac53b0ac3df4d3ab86ec9bc1105f2f241522917e0bc0439b0425826746b",
+          "legacyBytes": 45088,
+          "legacySha256": "69c3eb63a71119ed0d29311b7502039c7d87ea70a5d4d10ec763a8245e20e500"
+        },
+        "love.png": {
+          "bytes": 45679,
+          "sha256": "4eefdedea4b3eec098479347a418f3482f0fb2337351478a2db6f145a811c682",
+          "legacyBytes": 46483,
+          "legacySha256": "da38cddd7e982bf6942435cab66cc6a40638d2829adadcde92567db66e421963"
+        },
+        "think.png": {
+          "bytes": 44699,
+          "sha256": "a96b1efd38928446e12b1a8eb95bdc8e2dae22193bb5c136d7a6a115a4f09f11",
+          "legacyBytes": 45315,
+          "legacySha256": "1fdd067917ddd91d52a50d32a594e8c9ea46ec698af3a8c4ccbb9570743b1904"
+        },
+        "inspect.png": {
+          "bytes": 46744,
+          "sha256": "91af614ca7f256a3756557bb6886794e5a06d38086933df2085190690882270a",
+          "legacyBytes": 47644,
+          "legacySha256": "198452a182fb0c5895e2af8f5f931a07c0c65c890db266dc8f32ed8e97e6b26d"
+        },
+        "working.png": {
+          "bytes": 43059,
+          "sha256": "f2f9003da9dae819a2ca12cad3a7038ac9d29d0f698ce908c7c82b3b79e37693",
+          "legacyBytes": 43820,
+          "legacySha256": "e3b1effc308fc2b2a26f9868eb35e5943fef8f96b6c26a1d3ccf7b236627e31b"
+        },
+        "done.png": {
+          "bytes": 48346,
+          "sha256": "789a4617d7d6a192c6fa17cc1f4daa593cb085c0b5dfb64b66c8b4720d8bd543",
+          "legacyBytes": 49351,
+          "legacySha256": "1b150ac5fddceac45a6c81109a1c45e3bd2567536548cdbb8c4a4859d8e4e7d0"
+        },
+        "surprise.png": {
+          "bytes": 51126,
+          "sha256": "2c3d1b1e67b6bcc76bc4dc89cd4228a872ae5fa2d35399b3a6ee5b0f1e4fd4d6",
+          "legacyBytes": 52192,
+          "legacySha256": "bb1a4818b3662e5a464fe70b2d05829bca7f5f1742894c3244494e1cfad28b7f"
+        },
+        "laugh.png": {
+          "bytes": 45657,
+          "sha256": "04af98d7ffbe5babe4615b0c580642a9c6825efce7f03d94e8ae3231a1613ab1",
+          "legacyBytes": 46501,
+          "legacySha256": "85390f4785d52cdc66d6ae39de2ffd0a18c3e55020e85ff1b343ce59c8ba6b47"
+        },
+        "cheer.png": {
+          "bytes": 47677,
+          "sha256": "ad5ebcb245135a13a64827f3b2ca764a813c8db8f2d6fbff94d0b10caaaec84c",
+          "legacyBytes": 48553,
+          "legacySha256": "ccb5745ce6c619fff3fc0b21339315fced4882e5a0675f79c56bf3cce19f4fac"
+        },
+        "worry.png": {
+          "bytes": 46473,
+          "sha256": "ae4ac02d291c0d23aeb7c0b45781a65e337d2b6888c146b0d2067c753630800d",
+          "legacyBytes": 47525,
+          "legacySha256": "94c0a85c32db4331eca807015bbdb91e89b531db6c73755680a65f0bfee163c6"
+        },
+        "no.png": {
+          "bytes": 46237,
+          "sha256": "e36add2d88fc84944627fe69d99bb186b940f867ffb2ea144eeefd5147bbef11",
+          "legacyBytes": 47199,
+          "legacySha256": "fa9105e4ddcead26f050904ed171b3aa6d736b546ebffca5da32b40f2be16922"
+        },
+        "error.png": {
+          "bytes": 49446,
+          "sha256": "609eda454d62e574b7589f867697fbaf1320b37dacc921087a1977843b80cae6",
+          "legacyBytes": 50165,
+          "legacySha256": "23e4bd456c4e975b22308fcb769e3c5cc694508af6d96b47baa955cb09ec8c3b"
+        },
+        "sad.png": {
+          "bytes": 44209,
+          "sha256": "9468fd732e7521dd2f16a44bb83b12c532a0cb144ba4684fd2d47b95b38e7706",
+          "legacyBytes": 45010,
+          "legacySha256": "0076bd33f40fd8f9b85961274097e142a5ade4b1ff0bfb1129371c880e2721ed"
+        },
+        "sorry.png": {
+          "bytes": 43915,
+          "sha256": "e5f7295305c9966a5eb43d3fa158f71a2fa0f227eff60f6154554053f02ba919",
+          "legacyBytes": 44724,
+          "legacySha256": "ebe4cd823797c53737533c452ce4536d8c363619acc103ef1c11837967cc3f13"
+        },
+        "sleep.png": {
+          "bytes": 50957,
+          "sha256": "c4903801dc81d30aa10b21bb5850abdbb3999dcc51447705a35f59eddaf9415d",
+          "legacyBytes": 52296,
+          "legacySha256": "34645f8ccdea03ca255c7a7b2edcb3edeb6d25700ec413ac0937ed4c5bad43f2"
+        },
+        "idea.png": {
+          "bytes": 50815,
+          "sha256": "49245a832dc4c99f62c05e6319df4dcaa6e8ca6e1428c5b9a113ae9ec8e54b4f",
+          "legacyBytes": 51612,
+          "legacySha256": "aade6452ec29b80ea81bc7f2427c8c6e6c939b686f7bd620fbcb3e33cbca33cc"
+        },
+        "wait.png": {
+          "bytes": 46066,
+          "sha256": "261e92728caa7743738c389144e9af13c795dd27d3c14ac91f50bcc46c887787",
+          "legacyBytes": 46819,
+          "legacySha256": "6ad02954d1729d6b9cb9b47fe78d7ffd16ab418ddf4bcaad8d4424a967e1be1a"
+        },
+        "avatar.png": {
+          "bytes": 396456,
+          "sha256": "8b87c03657b7642466533062d014642729fa883cda6e5a376e3cb98ad72a341e",
+          "legacyBytes": 453971,
+          "legacySha256": "a808a4737e6c0d3f88df9f6e638223b1773ef778fdb346920c6400b768a77844"
+        }
+      }
+    },
+    "violet-witch": {
+      "name": "violet-witch.json.gz",
+      "revision": 4,
+      "bytes": 1420073,
+      "sha256": "1044aa15ef1ded7ee0cc1422911917b2c0ec470d0af205f3ee42037e97823f85",
+      "files": {
+        "happy.png": {
+          "bytes": 47386,
+          "sha256": "414bbff3d0cbf0631dea01d199235e6db5950a6be908f99911fd5cd78dc24127",
+          "legacyBytes": 47752,
+          "legacySha256": "6d1b4c5806c0936f92f66a8b60792546225baf11926046d3d51505dec90cb9e4"
+        },
+        "agree.png": {
+          "bytes": 51697,
+          "sha256": "d341779ec08ba82c6b9c454188cd418fa680a908fb0db305762236172da70b21",
+          "legacyBytes": 52311,
+          "legacySha256": "1a3c8f3eb04f0a09de5aae5957214ba9873dc04fd3c1e8dacc1cc9364b1bbd28"
+        },
+        "love.png": {
+          "bytes": 48233,
+          "sha256": "b206880225ae832df68adc67aad0d49d69ebc2063f03e1b6b6a7512f6e0ef0ae",
+          "legacyBytes": 48678,
+          "legacySha256": "bcfdde86955f07e397936fe80bd9c4ba645bd0a593c309f7d2ee1d12980937fb"
+        },
+        "think.png": {
+          "bytes": 48018,
+          "sha256": "dabc06476460bd4350bbb76eecd1dd839dae72682e7f65aa06bd75fac32b36a4",
+          "legacyBytes": 48603,
+          "legacySha256": "8fe921673492779760f682d39c8dd8520c827459ef481bd20c67e82dfe6a1640"
+        },
+        "inspect.png": {
+          "bytes": 48897,
+          "sha256": "3764d7993553133e711da87dc9353b3db5015aadfe166bee1a564f001b1532e0",
+          "legacyBytes": 49232,
+          "legacySha256": "55695a62bc04d68f1d2762d879603c48d9a63aacf03ab28b65338df7ed221b99"
+        },
+        "working.png": {
+          "bytes": 48243,
+          "sha256": "37c2ccee43fa4a7154a245e5b3c30f45fa532ab87661da2545b7fc8b32ac69aa",
+          "legacyBytes": 48813,
+          "legacySha256": "87774e271912eb7250e35a1620d72565d2cb16f80b2a9f209b20fe23a1a5b31d"
+        },
+        "done.png": {
+          "bytes": 55731,
+          "sha256": "a2f92acd4f0e2076bb5bc6a20435f59af5d18ab7a552fa313319a67b15740629",
+          "legacyBytes": 56156,
+          "legacySha256": "4a58d41d58fde0f2bd4e80c49aae1b5adf6961fc31838f3b70cae29ecebba1c4"
+        },
+        "surprise.png": {
+          "bytes": 55433,
+          "sha256": "cb4e83204ab2b62cb1f3ebe167f623fba803e39a10ff16027434f059bf674e1a",
+          "legacyBytes": 55870,
+          "legacySha256": "7313c884b6549b645587aa4561aa045fd7bddfe9022087e3a26cc8e6afb3ad38"
+        },
+        "laugh.png": {
+          "bytes": 50631,
+          "sha256": "3d87dff14f8e17ecd654d1f3a2a62c2d463a6456a55444788e72f662bd787f66",
+          "legacyBytes": 51054,
+          "legacySha256": "76970a8bf9db92327b946b15eead577682d426575515eaa85e6393490966f5ec"
+        },
+        "cheer.png": {
+          "bytes": 55162,
+          "sha256": "37a4c201944f49c3afb0bf2daaf2bfaa14fdcec940d65625435bcd177b9fe360",
+          "legacyBytes": 55630,
+          "legacySha256": "5f7c6474646ec352ce2b3de01722935a1cd79069334a105cfe88d6a42b29b137"
+        },
+        "worry.png": {
+          "bytes": 53912,
+          "sha256": "1997622bee347b4bf8056276504a555cf8dfc39e7ea49d5d0bb0e646548fcd16",
+          "legacyBytes": 54389,
+          "legacySha256": "ae5162b7e91d5040357271947fdc0dce39372ac9cc00f4d907aee954851d6271"
+        },
+        "no.png": {
+          "bytes": 48348,
+          "sha256": "fa577a7ab01c8faa069e49358d68f2428f308c7fcfa03065ad7c07a11d7ea5c8",
+          "legacyBytes": 48693,
+          "legacySha256": "9cdbe4d38610fcb36cedd159e8577905d2a34f9b5d395078f714e1c7dcf03fa4"
+        },
+        "error.png": {
+          "bytes": 58005,
+          "sha256": "d5777e66183491f38692a0559514cbf4f5eb2cd58ae20ea71647348848ce3f4e",
+          "legacyBytes": 58859,
+          "legacySha256": "2b44a21291e5f5380034c55e25168eb2e483c630feeaed27569ed888cc95caef"
+        },
+        "sad.png": {
+          "bytes": 51189,
+          "sha256": "061c951e637fa0aa73ad1e27c6aad21d0463c17df36745e545dcdd985b89cb25",
+          "legacyBytes": 51630,
+          "legacySha256": "a75df9e62afef572c8574268a37f005b201a6b5a9c8e284ca322548522dc8e63"
+        },
+        "sorry.png": {
+          "bytes": 49677,
+          "sha256": "776c10db6ccb26dcc8a1acffc5e17aed8d4a863906dfe46ff8e2ac063a999ea7",
+          "legacyBytes": 50198,
+          "legacySha256": "1c6fda5b2eae210f32828a5ba581d22d1f61e7baa26823a7c0b980f9f079cdec"
+        },
+        "sleep.png": {
+          "bytes": 51131,
+          "sha256": "79324f5d9bf972ef3ff1e4ee5b7206de4e3681cea7c823a6fa7976f980190bf4",
+          "legacyBytes": 51695,
+          "legacySha256": "83ffbac129fb985ede40fe30e3d270760ff7388b2fc2c33633d6e0c8deacd4dd"
+        },
+        "idea.png": {
+          "bytes": 54168,
+          "sha256": "d8348a343c087e3be062ede1e34ec6706116018ad190a575768b8eeea9c6c7cc",
+          "legacyBytes": 54586,
+          "legacySha256": "3aea3d9946bb9ad5b5878cbb338f4d0d0c8bad9cfad91c1e7a73190b080b68a8"
+        },
+        "wait.png": {
+          "bytes": 54854,
+          "sha256": "585d4aa6d20f9f32ff641464c58cdb05f14bd1b02f91cbec9179d6cb38ec2359",
+          "legacyBytes": 55337,
+          "legacySha256": "3fac18351d0c05b5bab64f8f7845270ee93275e00b55692afca6bd9278165a07"
+        },
+        "avatar.png": {
+          "bytes": 447683,
+          "sha256": "2515c42be4f97e730e3be94422a14b2f88f1e4375e113026589840f2fccf5aa6",
+          "legacyBytes": 508006,
+          "legacySha256": "8eb14980a75369e55b55198af6e2e59fefd7f300bbaf6ba4f2f93cd219345628"
+        }
+      }
+    },
+    "green-leaf": {
+      "name": "green-leaf.json.gz",
+      "revision": 2,
+      "bytes": 1143133,
+      "sha256": "08244caa0dbc45e1bd869bcf80485e64afa0e50dcbc90e097f4b15d587a4e701",
+      "files": {
+        "happy.png": {
+          "bytes": 36607,
+          "sha256": "1ba73ed4501931afd9dfeb52407d39e7bcb08f439b25f86442e18a0c57c44fc9",
+          "legacyBytes": 37389,
+          "legacySha256": "10c16dfd3eece851afbda49395717905425ba4e80fa25cea8f1d3c62ec2aa3f0"
+        },
+        "agree.png": {
+          "bytes": 38109,
+          "sha256": "6a83d1663e8783e38b99c4e7bf6cf521f7405d30fbc9686711e4888f37371d92",
+          "legacyBytes": 38924,
+          "legacySha256": "72fa3af95ed45b017beac3d2b2144923983cacefae36b180def3ce4d5ea97f8f"
+        },
+        "love.png": {
+          "bytes": 40174,
+          "sha256": "c8477484b10e157823a39759f11b86325713eca77ddbb5ea92f4f535ed5cab05",
+          "legacyBytes": 40878,
+          "legacySha256": "62667e52ef307ce047ecfc01b65fbb7f15f1de921f6bdd35ac5c6f803d7de5bb"
+        },
+        "think.png": {
+          "bytes": 42010,
+          "sha256": "70832629d9a6db96249e59d521b85f758dd1c6c79b5f71c739a1a48ead43d46b",
+          "legacyBytes": 42582,
+          "legacySha256": "5f6d1e3ce68253801a0221e39ef228ca2383ff13e6933110487f4ed97e3838bf"
+        },
+        "inspect.png": {
+          "bytes": 42730,
+          "sha256": "6d8296bc72a8018e3fe5e648b17fc3c4a69f99613c6af491d106ed15eedbf245",
+          "legacyBytes": 43564,
+          "legacySha256": "a8cab7654eca2f306cf50c6a7943cb6492ea0ac1960b6e6ed717bcebf3f8ac19"
+        },
+        "working.png": {
+          "bytes": 40469,
+          "sha256": "4e831f737693826d4e21e95e887127c7ab13626b3bab5c5aafe08c1c8d93ac4a",
+          "legacyBytes": 41120,
+          "legacySha256": "30404d0b5901b8212c63d56187170f2a4bd4cbd7209709f2c7e55ae267ffeb01"
+        },
+        "done.png": {
+          "bytes": 38127,
+          "sha256": "25c7a8a3537fcf2b519e3be10cdf8ce36ab2705e4f3c7781a18f3d2a8686fb63",
+          "legacyBytes": 38615,
+          "legacySha256": "a12ebb19a9fae75b83d905b81030d9ff8d71745b0c797b33a077b298a81e00ee"
+        },
+        "surprise.png": {
+          "bytes": 38968,
+          "sha256": "a6483b0ea1dddb4cef6de81f33d0bb6fbe4f57322ef275048a729e2dce4515a4",
+          "legacyBytes": 39550,
+          "legacySha256": "e6ce221dfe29a01e67f7003ba86a8fc91a33612dbd5d57766f3cfa3da866142c"
+        },
+        "laugh.png": {
+          "bytes": 36575,
+          "sha256": "d5bb26d35b5f75b21299a7fb42778b074c5953fae85ca8ccce476841f3721676",
+          "legacyBytes": 37162,
+          "legacySha256": "ff5b278d76cd9737ceb48e2451e91d1be23421f1f0b0bb62e186553a0053f238"
+        },
+        "cheer.png": {
+          "bytes": 40689,
+          "sha256": "f763365fabf6db520b8510d4c256352795af3e321fce4fe180cb36126fd2d9e8",
+          "legacyBytes": 41322,
+          "legacySha256": "e6549d57f9be2426b8d3eb6fdb6f9da73556b26372f0a4e5b57fe3db4733fbbc"
+        },
+        "worry.png": {
+          "bytes": 39374,
+          "sha256": "1efcc44a053067fea76ff456d2f1be0a0f2e4a7b4acd1b02f03a601a0c3d79d0",
+          "legacyBytes": 39905,
+          "legacySha256": "ddf7fe4f1d7712e81c78061468c5f12c2f9e47d1f1da335fc89624bcfb4d827e"
+        },
+        "no.png": {
+          "bytes": 37195,
+          "sha256": "c212f1a1eafed4b8953ad37f508ce4423971519a4f93c7903f400a38fdb74b36",
+          "legacyBytes": 37863,
+          "legacySha256": "8c319a934ee774c9909451bdf6fb7864a2e2857d492703158466ebbdc9e9aa01"
+        },
+        "error.png": {
+          "bytes": 40685,
+          "sha256": "715369f452e147b5aa5f52f7a7a632f32cf059e3e0f9901cb5696df4fb8380cb",
+          "legacyBytes": 41117,
+          "legacySha256": "9c109dc1741e8dfab17d17db24fcb6ce1989e73fea0c3adc1a970d3001ac1055"
+        },
+        "sad.png": {
+          "bytes": 37429,
+          "sha256": "b35ccf08f9f3d5fea38d760bc24d8d9e824604ccf96b1de84de1cc60ed54a5cb",
+          "legacyBytes": 37943,
+          "legacySha256": "0f31ba8b3581f16d79b0d485520f4ec48934b852188e04e037ce7fd1eaece28d"
+        },
+        "sorry.png": {
+          "bytes": 35241,
+          "sha256": "beb2ddef09320d11825f352911d13695d6019cf442265b4a4c97c4c5cabc233d",
+          "legacyBytes": 35947,
+          "legacySha256": "e8f478900b12f0437fdee68c4f4a916bc8ababd52e0c27bd57afe853bfa774c4"
+        },
+        "sleep.png": {
+          "bytes": 48050,
+          "sha256": "d001085a730db25bb4b38cdbecf5bfce17f346ad15baadfc6f3e9e7fff8ffe5f",
+          "legacyBytes": 48947,
+          "legacySha256": "1845358bc51833eeacef0cf6aa3e249b6228ee895ecb299dc01b37aecac5d0eb"
+        },
+        "idea.png": {
+          "bytes": 38414,
+          "sha256": "e7da7e3a665e421e2eb3dce3f0d86ae4eedb68ac4dd9b66e9b628c646c57471f",
+          "legacyBytes": 38879,
+          "legacySha256": "831ded4efd52a1ff0df47d7893a0275167697a5f935063acf64fed3600be81e3"
+        },
+        "wait.png": {
+          "bytes": 43761,
+          "sha256": "9070d9c9869013d979d4ed7666658ceaa8f32b68f57817bb361aa0b2ffd8ad26",
+          "legacyBytes": 44641,
+          "legacySha256": "ed735c49c4f84459d922e6c2a701ed6414ad854edbc323a959839d80eab045bb"
+        },
+        "avatar.png": {
+          "bytes": 394999,
+          "sha256": "7c9f29d8ec01b45f9b45f806185e6e309c33cc0aae71cb58cb50150aa17bc1b4",
+          "legacyBytes": 457193,
+          "legacySha256": "78f2d5160ad20ea5da15ab2cd8c28f93ba5bea851cf5964aa53995742be23cbb"
+        }
+      }
+    },
+    "peach-bunny": {
+      "name": "peach-bunny.json.gz",
+      "revision": 3,
+      "bytes": 1401921,
+      "sha256": "f99aa387f289f818a8e9c90beb0621928e458298f52eb64db008a240ebb1c1cf",
+      "files": {
+        "happy.png": {
+          "bytes": 51779,
+          "sha256": "e8c77cb1a84a6bc13c3ff40213ca8230c4889da2b5b0014563ce83222e0a704d",
+          "legacyBytes": 52552,
+          "legacySha256": "4653bed9a8e656d086031d269beba3f048d5d04d09839d95bbb7f9b87131d1b3"
+        },
+        "agree.png": {
+          "bytes": 52366,
+          "sha256": "17db37e4b72afc7c3bba34543e2529e24fbbfc54f6a8e2c8873e2076e8c4d0a5",
+          "legacyBytes": 52986,
+          "legacySha256": "ebc285d2479815b0345768bd854222fd94cb28da9d8d6a7e3e12c86a66cd2d70"
+        },
+        "love.png": {
+          "bytes": 53347,
+          "sha256": "7f322f43a1073ab78739d8b957016fb11e7b7c8cae9db2417c7fa6e84bc3b4e3",
+          "legacyBytes": 54117,
+          "legacySha256": "993d55baf32ef4063921514c25be985026c7671d576a751ac53dedddff8d2af9"
+        },
+        "think.png": {
+          "bytes": 52523,
+          "sha256": "79fec00bf1d53a9df9714510e2a2e92388e1c972cd637425bb8f3e67eae699f4",
+          "legacyBytes": 53493,
+          "legacySha256": "411ba319b41c156fbadae3ac429496aede9819c749fe537ce1d5fa5af1619bc4"
+        },
+        "inspect.png": {
+          "bytes": 52019,
+          "sha256": "b926d64fe1dfe7ae33491d5be74b22a7a1f802cd8c60b23d4da94f26f133cac2",
+          "legacyBytes": 52891,
+          "legacySha256": "f3e32a8fe9cdc3d9e94a7fc05772734589e474b39ce9f32703a7e7d466a7fe71"
+        },
+        "working.png": {
+          "bytes": 52663,
+          "sha256": "e08bd06ccf8c45e2e8d24602a389293750462d68304804a7dae67d3fb8685f4c",
+          "legacyBytes": 53521,
+          "legacySha256": "17b324eb9d77b90bcadb3e0d0498cfb5374bb51df56bbff4d73e70a55c9ef244"
+        },
+        "done.png": {
+          "bytes": 55637,
+          "sha256": "ea64cbd2c858ffd8b8d38c0c8f0a2751f8da97de75ea589001e9da1cd1f2a026",
+          "legacyBytes": 56335,
+          "legacySha256": "ea3ed2ed10c7d9a17fbe12ae8a99905c9d6bf2c8c2aea7e02f59c4c8290e30a6"
+        },
+        "surprise.png": {
+          "bytes": 58768,
+          "sha256": "450b43c69eb46def08c862c19eb78c1c3326ca9da00d99025e8c454b0ddaef1b",
+          "legacyBytes": 59393,
+          "legacySha256": "1331a6d5f0bd482684c6edbf66d98c5e37468dcad8d944500b172b3d1efad372"
+        },
+        "laugh.png": {
+          "bytes": 53935,
+          "sha256": "24778a9b0f925d55cf8ec8f4a5f5db4bfaae764a2fabba40e9e0ae3fff26a753",
+          "legacyBytes": 54596,
+          "legacySha256": "0c5d5f4f17a788592ff7811b30d79ebe49fb0f6b8f86435210d12374bf40e2a0"
+        },
+        "cheer.png": {
+          "bytes": 55472,
+          "sha256": "7d43e8dff5e2bf9799338d57bb69eb77dfd63cf24991f9675d1c55b6aac48806",
+          "legacyBytes": 56059,
+          "legacySha256": "75d7e6e40413c99f15860557839fb719c20f547e2e701e77246caa99a8537149"
+        },
+        "worry.png": {
+          "bytes": 53412,
+          "sha256": "40b3cd29dc5af011ef0067ae7b15d95c6dcaa9680dc84374759bc998d40f1cc0",
+          "legacyBytes": 54103,
+          "legacySha256": "b2e0d3ce743eaf01040469d7aa309cecb66b8f35a351ec6e15781247679dcfff"
+        },
+        "no.png": {
+          "bytes": 52581,
+          "sha256": "7be10b8aa17853886abf621181ae3567c0988a39dd0c5b06646354d31ffcd3aa",
+          "legacyBytes": 53455,
+          "legacySha256": "00ab1c543408b2816e9aa966961265e12beb34f9c4f211a151f235b4036c2a97"
+        },
+        "error.png": {
+          "bytes": 55399,
+          "sha256": "1047e21e2402a0fc9b52f285fa3baa5d207d778bfad2e3abe8ed6a3302b53132",
+          "legacyBytes": 56259,
+          "legacySha256": "09317073fb976e7f01af07a55538021ade3ed06866647ef92c215c8fbeba4789"
+        },
+        "sad.png": {
+          "bytes": 51833,
+          "sha256": "88529a817e5d4bca430bd2024446a8a867c0a1d4627c11f404a3f0a26282cf35",
+          "legacyBytes": 52515,
+          "legacySha256": "da98058a4e182fc29ea1d7aad3b07239e5fd48698d51423e0565156bd6c47049"
+        },
+        "sorry.png": {
+          "bytes": 52541,
+          "sha256": "b493fd33d49c110e8f32886a76c5f129bee655d04585ce2c838ec5b405847d08",
+          "legacyBytes": 53226,
+          "legacySha256": "b17a1c2ecc0c31b67fd351172035d50a856108bb797ab04db76c6894c5e2db0c"
+        },
+        "sleep.png": {
+          "bytes": 51035,
+          "sha256": "b06d1b13e8d2b8924f1d42693cd345d1275ef3b25303186e6acfef5f2261990b",
+          "legacyBytes": 51666,
+          "legacySha256": "67522faab71d05c7767c2c66ff9739dd64f61391901cd34193b0fa53d31eb1ec"
+        },
+        "idea.png": {
+          "bytes": 54127,
+          "sha256": "ac4f8e9a25f498bd211ef2b1d18f5bd2d5b87287c7a73a41466a286188c04b2a",
+          "legacyBytes": 54758,
+          "legacySha256": "a8f424dd5349b6323283234fc89655c8243179fa89e0ec3027ea333110d4a01c"
+        },
+        "wait.png": {
+          "bytes": 53136,
+          "sha256": "a0f0cac7917bce6e6ac9b4a48147d1b0006047c6a2b7e2d4dbb4fadb4af281cf",
+          "legacyBytes": 53940,
+          "legacySha256": "362c36c6418ce395d7767fa4bf71be3eae7b6349d71cc0e2359fc683e715b278"
+        },
+        "avatar.png": {
+          "bytes": 398851,
+          "sha256": "1bf1cf91231ea20f6b3ac1445bb8c5b08567144a7a2aeeb78f2c22ee1f636394",
+          "legacyBytes": 456223,
+          "legacySha256": "8971375d12c573a8991b0c60f5490289b40e58ea5eb906a0547ebd27d25df2c3"
+        }
+      }
+    },
+    "navy-captain": {
+      "name": "navy-captain.json.gz",
+      "revision": 3,
+      "bytes": 1307383,
+      "sha256": "defca211c31563a5aaa7293cbe81fc1f97ae8aefd4f02a92f2e63d1903df0676",
+      "files": {
+        "happy.png": {
+          "bytes": 49121,
+          "sha256": "cc19a9feb8748329d8021b2bfff52eddb501c5b27a583b354937e808ae19b110",
+          "legacyBytes": 49934,
+          "legacySha256": "b33864b365070acf53a323e7a7ca27d73ea76124eddaa95f68da710bf9b4029c"
+        },
+        "agree.png": {
+          "bytes": 47234,
+          "sha256": "34ff52d4df63cae2b3be96d5f9b9a160342c1a640ec77410d999914e18bda348",
+          "legacyBytes": 47971,
+          "legacySha256": "386795fc8912d9018dd506bf14320f39d03b6debbb12e30572b17b5192d814fe"
+        },
+        "love.png": {
+          "bytes": 43947,
+          "sha256": "6306febde6e1e2137a9014439ec06702b92b83a3a72da38bdd4c9eeb3a5c4592",
+          "legacyBytes": 44600,
+          "legacySha256": "78e0f71653473dc47a48445c3f8a0f8ca5be9dc4ad7192cb291c97c71851b0b0"
+        },
+        "think.png": {
+          "bytes": 45757,
+          "sha256": "35515a43c1b8918fd369e700f3b03294891d7f8ade30bba374a16e7eedf008c2",
+          "legacyBytes": 46186,
+          "legacySha256": "114cbaf568a25de7b0d85978dafc9d41ce9daef6032274f7f86d63f3c2035997"
+        },
+        "inspect.png": {
+          "bytes": 53020,
+          "sha256": "7a91cb85aeed5651171c6a623394a419adedc7d5224f8f870b6852da50ddf79d",
+          "legacyBytes": 54004,
+          "legacySha256": "5fcc69ae0b38a18025e566adfcc9be2b2dc3912c4191dd4e4b1294d5eb230a1f"
+        },
+        "working.png": {
+          "bytes": 46758,
+          "sha256": "e6126cc234680cee8be9e1ba53822f86bbd1afeffa03d711306a168843b36746",
+          "legacyBytes": 47275,
+          "legacySha256": "34e6b8a3003e5ff9ce761b1fbd4e8b80c47a65f20e02f903985232b12dd09271"
+        },
+        "done.png": {
+          "bytes": 50055,
+          "sha256": "933e1d13441443d7089eefb22b22cb73c3e7ca6b191983725429c8d442a8c057",
+          "legacyBytes": 50874,
+          "legacySha256": "9bb64684d602e3e81023681b7c72c1b61a70410909fc81a5e8d3ba2e6baad704"
+        },
+        "surprise.png": {
+          "bytes": 51600,
+          "sha256": "582088cc960e5b497c13bedb50bc5af1ada513b49ccf5b33dd814c92aaf1172a",
+          "legacyBytes": 52603,
+          "legacySha256": "052c0853994f8775a05b8c59990471604eb035dac0e2cf03b928265897598327"
+        },
+        "laugh.png": {
+          "bytes": 44098,
+          "sha256": "6138c43a6ae413efff55bda1020414f8085e646c43b4f1941fbd4d73ebba754f",
+          "legacyBytes": 44790,
+          "legacySha256": "9440b5e6fc1a4661ac27498ed3064c31806713f9dcb2fae6d9e3936013e61968"
+        },
+        "cheer.png": {
+          "bytes": 48449,
+          "sha256": "be79732d4201cb76ed3a6b4f6231d132a7cd4d766519352b83472ae7355b2bc6",
+          "legacyBytes": 49301,
+          "legacySha256": "14ad9e62634fd9d7ef4533eacc45c0274d448f5d1fa02c21d2322efd02f28819"
+        },
+        "worry.png": {
+          "bytes": 47101,
+          "sha256": "640043ccb31949269aee85241506394db653feb4e1c0d83d0bf3fc840633b07e",
+          "legacyBytes": 47807,
+          "legacySha256": "59c1cbd7999c841d39ef8d5096583ff75b74eace868a4949501e4736a7cc06bb"
+        },
+        "no.png": {
+          "bytes": 48239,
+          "sha256": "e96769689bd6ddc55659827e8bb458f39a52f0292ee370af5235916efa855b58",
+          "legacyBytes": 48996,
+          "legacySha256": "edd58b2254676bde5ce5b2a76cdb428f9d0f2a22acd3048868918863c70b74ee"
+        },
+        "error.png": {
+          "bytes": 49310,
+          "sha256": "aefe4bd32542cc91195aabc5ef3905d0f8814b05ce67810979a48236cf72a14c",
+          "legacyBytes": 50180,
+          "legacySha256": "ea650575b75bc8310cfe5a19437ff1c6903b480a7d8523f7d823ac2f6c56a10b"
+        },
+        "sad.png": {
+          "bytes": 43087,
+          "sha256": "ddf8053ab0b8ad32ddf27f8555e40f9a666744d59c297e5fc4ec938e28e350f2",
+          "legacyBytes": 43717,
+          "legacySha256": "b2a77de7db11a5591df4065a2bf58f724fd7db713822931167759826c07c023a"
+        },
+        "sorry.png": {
+          "bytes": 46420,
+          "sha256": "b397aee27a76a72d48a0e36089961ea6419cbe162ff87c78dfcbc4384f98d36f",
+          "legacyBytes": 47195,
+          "legacySha256": "e5fada7e5e794a87f94c1394961e99084bd69a266836457643320d1ed8b680f8"
+        },
+        "sleep.png": {
+          "bytes": 49607,
+          "sha256": "7ce7e8995bca1376ab92f3541fa9741f8f5201c59ddfb1760021467da523dd3a",
+          "legacyBytes": 50468,
+          "legacySha256": "e783da8d98b5814eb4a1b31cc4acd4ad6514a1f9fdc14fd4084bef3cedf0da28"
+        },
+        "idea.png": {
+          "bytes": 52239,
+          "sha256": "2ee4df71338646fe50a2a469aa5efb0cc5034f83c076ef2ddbbec2a80ff3b721",
+          "legacyBytes": 52858,
+          "legacySha256": "f8ee24d4b90e6e865a6605aa38077be4566c2a93aec06cea0e5118eb3ebba566"
+        },
+        "wait.png": {
+          "bytes": 47957,
+          "sha256": "89d52e4fa4f50f1a161877399841708df2852f9ad0058861a0bd7877779295ea",
+          "legacyBytes": 48656,
+          "legacySha256": "a97774a254cb3f386f2e20541d83c0bc89f6bfd6d42e05b0bcac63e08831c1fb"
+        },
+        "avatar.png": {
+          "bytes": 405536,
+          "sha256": "30f7d3180f73cc86593b747fd50adce3a08b6e27ca1ad42e4dcb8f4f3e5c4a53",
+          "legacyBytes": 463721,
+          "legacySha256": "fdd0b3b36a0a4b05be3dbb7c0337c56225cac35ab1f20cf09253033302add840"
+        }
+      }
+    },
+    "ice-crystal": {
+      "name": "ice-crystal.json.gz",
+      "revision": 2,
+      "bytes": 1232316,
+      "sha256": "f6855ec968c24b258f051808831693cd0795268f08f7454d0ff2151802a47835",
+      "files": {
+        "happy.png": {
+          "bytes": 42589,
+          "sha256": "4c1b6c53ac48d4dcb39132c84b267131e0ba9aa3dd3b088d8501971392686ab6",
+          "legacyBytes": 43219,
+          "legacySha256": "a5fe3cfc9e40dc5c9915a7b7009cae88d69f487b392c25d7d948e42b0c9e1bc3"
+        },
+        "agree.png": {
+          "bytes": 43609,
+          "sha256": "ea3232ffa4c1af59e52bb8cf48d25cb1bb1d3fcfc275d4168569b32625e914c9",
+          "legacyBytes": 44305,
+          "legacySha256": "f51c8f9a385cd29c09d1ef6cb72435970b62894f269c016c118227ea13d90152"
+        },
+        "love.png": {
+          "bytes": 44647,
+          "sha256": "0040e6ebdafa53c9d58912793a1451b50fc05b8908c4a1f904f46e225d873c39",
+          "legacyBytes": 45170,
+          "legacySha256": "b8677e68a75da1ddc1b73b9513f6cb22c200b70c21f097ff275c8cb1723a0ea9"
+        },
+        "think.png": {
+          "bytes": 42691,
+          "sha256": "8fc0ac7b268855c14c044b8a5f6861a17bf1482f4a34999461abbc39d836e24a",
+          "legacyBytes": 43198,
+          "legacySha256": "37aaf238f41e5244cef3fd4766d5eaea03b340f620d60389c1566d7df5ff45bd"
+        },
+        "inspect.png": {
+          "bytes": 46979,
+          "sha256": "2d1ae620c0cf370bc4c0a3d93d51be0ca9cee2c46808a56b5a2e42a8d8fbcf1c",
+          "legacyBytes": 47617,
+          "legacySha256": "41467421c53b6b0f5f9860d1eaf23095914f78ebf8c95be54e2b0126aa68e3e1"
+        },
+        "working.png": {
+          "bytes": 42593,
+          "sha256": "500d63a9be98728916dafa9a2602c872b61ba004ecba2e2d84111b2ecb3b099c",
+          "legacyBytes": 43090,
+          "legacySha256": "be97c1c6428ab2634f838c1546a90402586ee63c0d8bcc2f82250a87b1bbd1cd"
+        },
+        "done.png": {
+          "bytes": 44145,
+          "sha256": "7b1bc0daafa020d60afd0eec576f8f42ac370dfe6e5dd466392b8ea19b6d8638",
+          "legacyBytes": 44844,
+          "legacySha256": "4cf35e16549098a81d0d647fc6c0c00cb73c8c7ea9def838b03760607f84234b"
+        },
+        "surprise.png": {
+          "bytes": 44347,
+          "sha256": "40a33b4d90eaba2640620bbed5f8451862d152a020cf8036184554a4bd301683",
+          "legacyBytes": 44902,
+          "legacySha256": "af6ccfefe3cc40c61b2e7af290c7d96f22c366bf64ef7e000e6cbeaa7ef15f4e"
+        },
+        "laugh.png": {
+          "bytes": 43228,
+          "sha256": "28ded489582bcd57678647a9bde07b79b35a3a11ae39801d1e998e5aa7bcaca7",
+          "legacyBytes": 43726,
+          "legacySha256": "e1043ea0255bb40e0d9bcb0290067801181e60b84e0402d8ab30fb2f3f29e4c1"
+        },
+        "cheer.png": {
+          "bytes": 45022,
+          "sha256": "bf4d59d135ae48781272c55f0608e0ab4c43619eda2b1e12f92ccf205c998531",
+          "legacyBytes": 45634,
+          "legacySha256": "31cf3c8295ec5af360e9af12f667ca2fcada03dd295f7fe68fd457b5c56067a8"
+        },
+        "worry.png": {
+          "bytes": 43598,
+          "sha256": "8dd37a639ca8121c3aa41ac02deba7a88cbf39168f185a7dc71d16e6656cf11a",
+          "legacyBytes": 44148,
+          "legacySha256": "64530b124489b4ff917f4681fd6c49bd01dcbea3469a655e95a43b6a15126030"
+        },
+        "no.png": {
+          "bytes": 42316,
+          "sha256": "17bded23ee61b95a13531d8bd9d6832d310b0f658fbc7f69ef58f7d006c53870",
+          "legacyBytes": 42884,
+          "legacySha256": "1279f974e302b1830c22f8a98e2eff53e1e3dd8b2adbacba3fe84e9dcb01359b"
+        },
+        "error.png": {
+          "bytes": 44533,
+          "sha256": "50846891821ca3934cfb9541dbf395dd951fbe22c5fa36e0eac93291e1cac8d0",
+          "legacyBytes": 45254,
+          "legacySha256": "5efe969e763ccaf801ced97f92722b0a1d4a2339860519cb2299a48e318d4b57"
+        },
+        "sad.png": {
+          "bytes": 42835,
+          "sha256": "0c677b42a55f77da5a7ebbfc23761bb4f7f1c9bb88d4ea26569c0c7c68e3da84",
+          "legacyBytes": 43354,
+          "legacySha256": "f2875892b3a2f5f403a5eef63a7b0a525f19aca10e12fa89610b419aeec5131b"
+        },
+        "sorry.png": {
+          "bytes": 40951,
+          "sha256": "5421150039204e510a5bc5c2c8dabdb6738a78f47bcd3f1a52517e2621df8beb",
+          "legacyBytes": 41712,
+          "legacySha256": "504aa7d4679ccd75adbcb949efc77d26f8f0cf0e7567f19f026d7134ea1c631c"
+        },
+        "sleep.png": {
+          "bytes": 45081,
+          "sha256": "d82aa527895fca3b784b260f13d2d8f66ae7c5aece34488a3018108ed4a83a4d",
+          "legacyBytes": 45673,
+          "legacySha256": "b35efb5365f6ef7de298f7be118692595cc3a410e2903649e29cc26d3a2e04bc"
+        },
+        "idea.png": {
+          "bytes": 43052,
+          "sha256": "6143f6970a805d20f251ccedad89c8eb3f68a473f8a53676f5077fc54071abbb",
+          "legacyBytes": 43697,
+          "legacySha256": "3d43635fae756eaaab4e8c363502fc8aa96632bf250c420deb5aa01d35671f8d"
+        },
+        "wait.png": {
+          "bytes": 47087,
+          "sha256": "4075886edd472540d9b0dcd61360b326eb17ecf03583c2ce104796f337275eff",
+          "legacyBytes": 47786,
+          "legacySha256": "86ae76e1d2f6ecba9bde4c9a8cd39ec3a0a7325e3f666ada262f6e20ea63e103"
+        },
+        "avatar.png": {
+          "bytes": 407090,
+          "sha256": "9905612b6e5042c7be7149fd598908cae6d757e724d24cbb71aac1c91b3bc016",
+          "legacyBytes": 465819,
+          "legacySha256": "c9c1ad60618ae69b7aa4be52b012efbe14b0d310c916602a440eea3f58350f24"
+        }
+      }
+    },
+    "rose-princess": {
+      "name": "rose-princess.json.gz",
+      "revision": 4,
+      "bytes": 1370605,
+      "sha256": "f8b8c2425acf0f108c69d0d252800b4d5033477b6df6b5e9ac5fa0f444ead6a8",
+      "files": {
+        "happy.png": {
+          "bytes": 46364,
+          "sha256": "40357734308057deb3ace520314983094f2054cb94b4d9e5301117e598a58d44",
+          "legacyBytes": 46685,
+          "legacySha256": "728fb08b8881b44971abcdf28792abe812dc144a53a9b1baafe00cba2d75b97d"
+        },
+        "agree.png": {
+          "bytes": 46804,
+          "sha256": "4fb8355a1187fa58fdf76590e61134cd4a02b48ed53b04ffd02920b0730bacec",
+          "legacyBytes": 47385,
+          "legacySha256": "9b4fdfcdb0a3484da50742a4635ead446a4b05da3c5ef094cd142b33f62e9707"
+        },
+        "love.png": {
+          "bytes": 47988,
+          "sha256": "1d34e7c52bdfbc402a9f930b73819754431adf3f96b4c91a0aa829e0a27cec47",
+          "legacyBytes": 48456,
+          "legacySha256": "706c1fc0bf9dec87097a44679a93abaecd813b49e5c254e906c5b31b62597b61"
+        },
+        "think.png": {
+          "bytes": 46563,
+          "sha256": "07326ac6f221a490da529ef141d96245c096b125fa68f192761f7fd0513bb703",
+          "legacyBytes": 46961,
+          "legacySha256": "c881c04414844c3ec05efa0f25187defc10a37c1822c7390e488fad00c1d0b53"
+        },
+        "inspect.png": {
+          "bytes": 48364,
+          "sha256": "a7bc1a695d11a635f2e799c8de81ee856083808a615186cbbdfeceeb9c5d21da",
+          "legacyBytes": 48859,
+          "legacySha256": "3bd7c13d3a1c3da940169d2b535b55bc502d6e391925579f8492dc2333f1ddf1"
+        },
+        "working.png": {
+          "bytes": 49295,
+          "sha256": "1789c54aa411cb586fd0e285050843bbe144ef58a0e647eb26a13e6a86a7e1f0",
+          "legacyBytes": 49802,
+          "legacySha256": "6525bb32fd0bfbfc0b319ef435bc068f340a15bb3c6b96bcf462cc8a608e0993"
+        },
+        "done.png": {
+          "bytes": 48865,
+          "sha256": "6511851f8e9cbe34388f8a882cbee9c44df749ad108ded3fba6d912299cb475e",
+          "legacyBytes": 49369,
+          "legacySha256": "00e67f9b79d1d0db704eba69db0360ece389e2486ae87b6cdebae2586a7c4930"
+        },
+        "surprise.png": {
+          "bytes": 50382,
+          "sha256": "c2a42c4d05ef36f579ac46f821c379de809bba1f8313d52f5498f52b10b7770c",
+          "legacyBytes": 50940,
+          "legacySha256": "4c04d2388f9e1b6bb336cd990362ec0d596d7105de6a4119ad443942476cf105"
+        },
+        "laugh.png": {
+          "bytes": 50509,
+          "sha256": "f8179bd444e93cc0d097c5050edc4282897fe3b454a595753326c6ad88e3fc9f",
+          "legacyBytes": 50982,
+          "legacySha256": "859cee8b38ee8464562db5498b5438cfc24fbbbd5e30646802b0809f6cd534cd"
+        },
+        "cheer.png": {
+          "bytes": 50782,
+          "sha256": "bc1af8f7ff4c29a5076ffc7e659a131784ccb01e2de5d5d25da28a77d27ac43c",
+          "legacyBytes": 51385,
+          "legacySha256": "81c56d2ce24a1f3c11438010d7659dae8345f65105af8f6a236692b96d351857"
+        },
+        "worry.png": {
+          "bytes": 49670,
+          "sha256": "864fbc9b5ce2cfceda2da1baec7b537695a754b6926d34af6ae6049dbb184ca0",
+          "legacyBytes": 50264,
+          "legacySha256": "c5d622d2829c3f3803b6bb6b9f20532790d53545f0f7b9af4dbb73903cb7a488"
+        },
+        "no.png": {
+          "bytes": 49495,
+          "sha256": "12d57d9d5c0575e16ebe86cf3eda83d30acd4da765ec84c9e4be4fb1964d1453",
+          "legacyBytes": 50219,
+          "legacySha256": "9b53e6d31c4b53d9b3563d159f17b4c7e1f3a48aa5d0cdc13bcab1e70e724c56"
+        },
+        "error.png": {
+          "bytes": 51739,
+          "sha256": "9f84806f93412e14c91fba5b32b54a73db3fad460dc9a713f7363805a728548d",
+          "legacyBytes": 52370,
+          "legacySha256": "3d8bf600cbb64b00881e0d665f3a7dc16d9d7de99511177ecdb494a832d57539"
+        },
+        "sad.png": {
+          "bytes": 48534,
+          "sha256": "019299b8812c5b667c9015c6c59f4f692db44308c40cbadf86a1718a3a4bf56f",
+          "legacyBytes": 48787,
+          "legacySha256": "c173104a2f18a7d2e5d85ff41cc5612938a0088ff51de6f7dd23764ce7c658a0"
+        },
+        "sorry.png": {
+          "bytes": 49010,
+          "sha256": "ac4c2dfc580f9dba34750814f1507bbebdb12f297438b1634c90d163b7d7474e",
+          "legacyBytes": 49507,
+          "legacySha256": "3e67ad97427816cad35c0596f4839d618a530466c620db6ecfd6711eb1fd1b9f"
+        },
+        "sleep.png": {
+          "bytes": 50321,
+          "sha256": "4ab28d1fdd27a37909cbb311609debef52f35c4c765cd83da803b9aab3c21afb",
+          "legacyBytes": 51209,
+          "legacySha256": "8f0ad4f4ffdfdbe10d31e47f535b5d9bf8a0e2851b2a3c03c2b778d4b4ebeb0b"
+        },
+        "idea.png": {
+          "bytes": 52488,
+          "sha256": "7c6b65b766de7ae454b96bc5c8fe7152c58ab1e6154c78127e09b08c680688bf",
+          "legacyBytes": 53041,
+          "legacySha256": "84a0a545fd4d41e242368b89ca5d3408ab7ff979217d07db15244e06c214f520"
+        },
+        "wait.png": {
+          "bytes": 51053,
+          "sha256": "c2d7543634e1d67a14b4b0f253b1c8ca391fea3093dad8472dfc2f9f2383632d",
+          "legacyBytes": 51631,
+          "legacySha256": "55c4e9b905a2ed22f1ec42d803afdf7b8f3a2638f41b269b36c877f557860828"
+        },
+        "avatar.png": {
+          "bytes": 442581,
+          "sha256": "5edf151aaeca3380fa4acbe889aab7a64f768e09e01fe85ac64e6d9291e40346",
+          "legacyBytes": 507369,
+          "legacySha256": "dfb1e3fe75469bb30935ff135badc573f11639b1229b39e66b19172d5d3a64dc"
+        }
+      }
+    },
+    "cat-ear": {
+      "name": "cat-ear.json.gz",
+      "revision": 3,
+      "bytes": 1406537,
+      "sha256": "ed0e803934baeb6e36ffc18e37e5d5d524750eecbc4fca130aaa668acede166b",
+      "files": {
+        "happy.png": {
+          "bytes": 51738,
+          "sha256": "7676c5a177e3fc9cef9e8de5e1a17f3ffd0f9d6f2baf1d045e707c2b07a4aa28",
+          "legacyBytes": 52250,
+          "legacySha256": "977eb55419bebd9a574689fda0adef1efd1fea0c9221f85fe439e54c5b6af810"
+        },
+        "agree.png": {
+          "bytes": 52183,
+          "sha256": "636f193f8120dff7b414fc87072f652b61b1e70fc1116e2a971f725b6bf4a1dd",
+          "legacyBytes": 52956,
+          "legacySha256": "8f2b65d881a1fc069cbad85a315f67760b5f9a0a21a0a4f4a72d89a9e3bd885c"
+        },
+        "love.png": {
+          "bytes": 50139,
+          "sha256": "777cb81e0377a1a352669b1c368df1f5282ea952cf1d99878191c0d416052a2e",
+          "legacyBytes": 51018,
+          "legacySha256": "7da537ad35fa0486c1caab7619c6127727bced205fba488eba3685c74c56fa82"
+        },
+        "think.png": {
+          "bytes": 49966,
+          "sha256": "07fef270939e38befa37b7e0cec113f824eca1e9a201cd99cb7aefaaa63ba4f7",
+          "legacyBytes": 50684,
+          "legacySha256": "f952cd6c00ba2f594a70b54c913387a49933ab57e493d9b4803cb3c1284509cc"
+        },
+        "inspect.png": {
+          "bytes": 53101,
+          "sha256": "a1b406295b2b989930913f3535fa74409426d62a17474b7260b43c642efa52cf",
+          "legacyBytes": 53847,
+          "legacySha256": "0c10405ae1375a2f4f15e813bf17d1b6d93a72050e9c8073fd0c149358b84a29"
+        },
+        "working.png": {
+          "bytes": 57315,
+          "sha256": "6762da7155502002c9153a7627e40ebc4d08245fb0a31f7a005d339ff0bfa00c",
+          "legacyBytes": 58205,
+          "legacySha256": "69ca6a1d2c5a99432ee2be0e296aaebde22ca83b8c12375a8fcf3fbe5677dbb4"
+        },
+        "done.png": {
+          "bytes": 51806,
+          "sha256": "b704bfb408b0e8f1a8f32d22976eca977065f22d7732d89c64fe178e947fcd4a",
+          "legacyBytes": 52587,
+          "legacySha256": "b4e9f1f9dc538fda3a4e98c675a8b5b0eae03d1d26fd4be18546b931311b050d"
+        },
+        "surprise.png": {
+          "bytes": 54014,
+          "sha256": "2026092aa1ec0fa00281682bd542a606e8f1cad9138c9e7bc11672c7ecc3f6b5",
+          "legacyBytes": 54800,
+          "legacySha256": "bda06d30a84a09c56a1f26fedbffc49efcf342609373c4341c6e41527c60d004"
+        },
+        "laugh.png": {
+          "bytes": 50683,
+          "sha256": "b153bcf36c56cdf0ce26441d81a3171b55e3fde0908cf9b3dcc4004d0b6c8f2a",
+          "legacyBytes": 51340,
+          "legacySha256": "2e3ceb692cccc3ff8ad954adf1c500bbe236375500ea64c9b0d32919c9e22f07"
+        },
+        "cheer.png": {
+          "bytes": 53767,
+          "sha256": "38586b2b6584f742f600ae047df86cc09a7d88371c5d32214b3fe4ab2f49ae09",
+          "legacyBytes": 54760,
+          "legacySha256": "c06e06b8414a5657e3fceb0639fb7288d9a28023ed8d130ed725771482cd90e1"
+        },
+        "worry.png": {
+          "bytes": 51018,
+          "sha256": "005ae49e33a91e4e316c2b68c67688c5282686a6abba884d9c1d2c1135200e17",
+          "legacyBytes": 51810,
+          "legacySha256": "e1041aafc83eb129fea1f1e126c78d64dfc3720b793cfd5773a23376cd3d9706"
+        },
+        "no.png": {
+          "bytes": 53640,
+          "sha256": "f0fbf279a38dd0d9cd0cf7619cd44638f184f23e1af0bbb8425d3d787450cd5b",
+          "legacyBytes": 54333,
+          "legacySha256": "d79566513f35ed72b889cb1fc1fd6d07d59dee9f065b3dd285ac5f5e450bb592"
+        },
+        "error.png": {
+          "bytes": 54280,
+          "sha256": "0d7f01040dec8cca33e1c05f76ae10772895bf2d823eccdc122ac7898b94aadd",
+          "legacyBytes": 55184,
+          "legacySha256": "a54a1013936f18a10931eee6f870d4eae5fdf23725ee888025bfcff33e11e386"
+        },
+        "sad.png": {
+          "bytes": 48152,
+          "sha256": "1c35812c03d817910b585a5e417ce21f08cd8a9268a1deeec5f61e91c687f073",
+          "legacyBytes": 48705,
+          "legacySha256": "90de44ee33457bb5036040f9b12956877294b8747d8f7597b8687d4078d7e1dd"
+        },
+        "sorry.png": {
+          "bytes": 46217,
+          "sha256": "a499304562463f929e579f25bd5fd926ac20c608c9e6b3a0e00d176047841e48",
+          "legacyBytes": 46959,
+          "legacySha256": "d8091eff6f0e9954f884ab8cd4e740dfbfaef1a4e833f81148be3cc08108560c"
+        },
+        "sleep.png": {
+          "bytes": 53537,
+          "sha256": "0b7ecfbbfeca3911a79d0459bacaeebe4a055747219c2d03505ed8cdf2ae6f47",
+          "legacyBytes": 54669,
+          "legacySha256": "336f1bf8ccde2c619aedb2dd03ef8f338db9f9b89f710892cc3aff4dc18c7774"
+        },
+        "idea.png": {
+          "bytes": 55691,
+          "sha256": "dcfc5b6fcf1190656118b27c914e9dd1530bae0cdf5d378fb174765c3a0a8200",
+          "legacyBytes": 56380,
+          "legacySha256": "4326c6d76126af62c09f0bf7b515167235c1d0fdaba7183ad9b799e4735d9de2"
+        },
+        "wait.png": {
+          "bytes": 55689,
+          "sha256": "0c01025d9c32e8189d7abc270aa3b8331d1afc771ba703265bbc1db47487d82e",
+          "legacyBytes": 56366,
+          "legacySha256": "7f8def377cd1678b6e8eae2d3988bc1b4ce49e60c47fe9409f0e0dbaae6ea64d"
+        },
+        "avatar.png": {
+          "bytes": 422435,
+          "sha256": "15e7fe4bae7b798153f97d38abd6b1c33085a8057f5648485e8761fbed332d42",
+          "legacyBytes": 481417,
+          "legacySha256": "e3b5e05eab25d3322c07cc86fe83488ba6fa995bd9bfe9ecdd7a4eb1523970b9"
+        }
+      }
+    },
+    "choco-braids": {
+      "name": "choco-braids.json.gz",
+      "revision": 3,
+      "bytes": 1419898,
+      "sha256": "a3216df1f1710d23b5f352ddb29960fc21ed6b1c95df2d4a82e39869fc9490ed",
+      "files": {
+        "happy.png": {
+          "bytes": 50980,
+          "sha256": "9536c1c2b34618c531cfa45e08229452a8e4894f2623d668d18aee9d9404ed19",
+          "legacyBytes": 51784,
+          "legacySha256": "a23e524817366d5bf8741933b8770ff7504cb81b8b0004a03b2f744dd452f3ce"
+        },
+        "agree.png": {
+          "bytes": 51725,
+          "sha256": "ae909a81fe10023364ad35e7dac2256782ae9716ac4903a01a3389713077f895",
+          "legacyBytes": 52666,
+          "legacySha256": "c34318019fbea7a5f844b2a0695b03918f97bcb68c852233e0e4e982e2a22da9"
+        },
+        "love.png": {
+          "bytes": 53909,
+          "sha256": "60fc2a36fc63660a9fcc779d91ba8cb2e28d1f9ad01a6d324e1fe0215a6c2b2a",
+          "legacyBytes": 54841,
+          "legacySha256": "58a829458d1840ec711e36b43e312609167841b55c53cb7af69e8796dfc4a970"
+        },
+        "think.png": {
+          "bytes": 50750,
+          "sha256": "0055884f2f1de2c15f0a265d7e8132abb59b2875169d079a12917bf9e485d2c9",
+          "legacyBytes": 51595,
+          "legacySha256": "6a68e7b9106977a3aba86f55545677ad15778481263e1409f2a9ee4a0665d1f6"
+        },
+        "inspect.png": {
+          "bytes": 52534,
+          "sha256": "78eec7b06d6df740e1c970835c76d61af1c86b73a69743e91bcf06f866d5c663",
+          "legacyBytes": 53241,
+          "legacySha256": "d6a172af009ea8f7f3aa136620a7488154aff000085f63f0b7fdedb0e17b7148"
+        },
+        "working.png": {
+          "bytes": 50811,
+          "sha256": "500deb0bba938c906e7e460189d465b678a998b0526e3ecba1dd5294fd5cf786",
+          "legacyBytes": 51539,
+          "legacySha256": "c8be4cafa6add416cd0ac875579ff2e2828b84b9acfd4618ceea9c795ec817ab"
+        },
+        "done.png": {
+          "bytes": 54251,
+          "sha256": "94d1ceee886be5757383da0cf78990fe33281ae978cc8b86ab70704829d797ee",
+          "legacyBytes": 55111,
+          "legacySha256": "68e5e8158afc99f3f9fbd84ee3ece1643882eeb090fc5582a06b1be53a66cd69"
+        },
+        "surprise.png": {
+          "bytes": 51859,
+          "sha256": "a87e9d211b548076059c7ce475e7e7639ad33b0dbbeaab837e187899a88986ed",
+          "legacyBytes": 52844,
+          "legacySha256": "da2135fe110fbfb61a89325498f22e31f9d2961ff4c03208bbead372cc17f627"
+        },
+        "laugh.png": {
+          "bytes": 51107,
+          "sha256": "aedeca7e92bfb7494f6a037a4f59ba157e70b9092be2028ad6e3740468d676de",
+          "legacyBytes": 52063,
+          "legacySha256": "fd1a72748e625fbaa3754501dd4523485e5b632e7ee91081fac77188719a6bb8"
+        },
+        "cheer.png": {
+          "bytes": 54018,
+          "sha256": "3544977ef5cd76592d5a368d548c9507fca587bcc76595495338ac2e89b3b454",
+          "legacyBytes": 54920,
+          "legacySha256": "cd4fa8e7a9e941eddf13aa45d666b28f25145278cc969446eecfeeeb00b0fd13"
+        },
+        "worry.png": {
+          "bytes": 52150,
+          "sha256": "ea691f36608a21348d8577020cf96fffa57f5a007e9c037e81b49c67007645ed",
+          "legacyBytes": 53193,
+          "legacySha256": "34134f694d170ffa2e70a372c4d1cef33993426b7a0dc6504a668fd0ebbba294"
+        },
+        "no.png": {
+          "bytes": 53868,
+          "sha256": "eb80b8a6ed54948c0304cfd209b1485f0598d045bd69a3161e10d2e798c86741",
+          "legacyBytes": 54662,
+          "legacySha256": "0a658877ea5b758c084399ea90cb9c5f0e403a779dbc19c5a22c6949da642ee6"
+        },
+        "error.png": {
+          "bytes": 58650,
+          "sha256": "d2223b01a0b8d94e2f7628e2f750a0787f81ee7fbaafac594f8ad30e4dfbf761",
+          "legacyBytes": 59848,
+          "legacySha256": "6f357f2829a5edd098301b49ab3001fa17e8bce965fbd87e22821e0caab7681a"
+        },
+        "sad.png": {
+          "bytes": 50538,
+          "sha256": "cbbeee08335e8f2ca5f1dacb7e8de40f4162885f53e20f6176278a08d32e7c6f",
+          "legacyBytes": 51320,
+          "legacySha256": "79ae45e98b9cfa59be46662d878fe17f7db534036e0e703becaf80187fa58928"
+        },
+        "sorry.png": {
+          "bytes": 47485,
+          "sha256": "8aec6d7394494b7c8012cf40b5d65ff2d7a8bdcf04b2daedee2bed15ce66796d",
+          "legacyBytes": 48270,
+          "legacySha256": "8750574e0c778b711de0948df932aa1e66b943d9ddece821e3061933b4610ff9"
+        },
+        "sleep.png": {
+          "bytes": 54472,
+          "sha256": "dddd02848b7ac3e2b7d3c579586fbddc5697c1b5ab71112abd5818f6f6f46ac6",
+          "legacyBytes": 55298,
+          "legacySha256": "dbd8f5b60c0b7464c8963a7d8f9d961638fd7d69f6797d4342429b35ec160551"
+        },
+        "idea.png": {
+          "bytes": 56628,
+          "sha256": "55715b0c3ec4db874e585cbabb0e423243c3ebca143b7056bbb85036b79a0cb2",
+          "legacyBytes": 57559,
+          "legacySha256": "b9e514c3b4b5be84e095cd4f67b63fcef2831c3e9339c2359571440fe5acc234"
+        },
+        "wait.png": {
+          "bytes": 54528,
+          "sha256": "85e32656c80ac29f94cd16c7f111bf6d9e047c774eb636b78276d4dd08508d8d",
+          "legacyBytes": 55491,
+          "legacySha256": "cbddc6504bd0cb2f429c1244ce53734588aec5a29289270deed7e7ced637cb57"
+        },
+        "avatar.png": {
+          "bytes": 427991,
+          "sha256": "6683fe1170870efe695ccf6885bc7ac25e678db471aa678d4ffb2584fc7d45c1",
+          "legacyBytes": 492123,
+          "legacySha256": "31968b3c98925ddf681b1aa12311e81816bdf234a6ff4f4552aa2aa2f77f548b"
+        }
+      }
+    },
+    "sky-cloud": {
+      "name": "sky-cloud.json.gz",
+      "revision": 4,
+      "bytes": 1276089,
+      "sha256": "88e95b86589db20f1ef97cfcf85667ccf0ca6ee25c1f969d81c62db7caf53041",
+      "files": {
+        "happy.png": {
+          "bytes": 44263,
+          "sha256": "89e40cc17f0d1bbf255c691b3f46a2977f8a682ea348bac58b3f613f691cebd0",
+          "legacyBytes": 44709,
+          "legacySha256": "f50b2982b424089807ab54846400b35ca2bdc5c207898f92f8e2d27c8f4a457d"
+        },
+        "agree.png": {
+          "bytes": 43718,
+          "sha256": "56573928d899aa690383dc45edaf282344e3544ca54541fea9ae42a49101a6f6",
+          "legacyBytes": 44208,
+          "legacySha256": "12ba47030fc867608bcb8c4074f793efd91e68ce5d039dd7a3a1c10846397560"
+        },
+        "love.png": {
+          "bytes": 43791,
+          "sha256": "97c778bbeb48d1e86ac80aba1faa7f2f22088597581f65016f58b2fe1d8965f3",
+          "legacyBytes": 44296,
+          "legacySha256": "28310b99457a53e2130ece3cb4b0e77404dcad7ceb49127fc669887218e43f34"
+        },
+        "think.png": {
+          "bytes": 46507,
+          "sha256": "aef16bccae8c9ba92579e72293f8ef25126e18111a83f7b118b88051aca0cf13",
+          "legacyBytes": 46981,
+          "legacySha256": "6634f201a3b7508a4c0392d048a1b2e3e306c895c78fb03e37acec33cff3d4e6"
+        },
+        "inspect.png": {
+          "bytes": 45062,
+          "sha256": "5ffaff62a83913770a00c2a5d66d39a0e005f777921f70ddb507f05e7cbe2464",
+          "legacyBytes": 45594,
+          "legacySha256": "b019a850c192f3cf03406c0affc0f0bf85c1df4ff2d284b2912babb3d439a672"
+        },
+        "working.png": {
+          "bytes": 45706,
+          "sha256": "1cda341780598aa33e1afb89cb9fb2b3bf1114f5f36cfa1174f4e2699163de27",
+          "legacyBytes": 46215,
+          "legacySha256": "b4b32b837dd9ee8848372c4a1a042978ddb6473722e03967b17f04b587c7ccb0"
+        },
+        "done.png": {
+          "bytes": 47327,
+          "sha256": "67f71c75946de2ffd576631b725eee157ffff7e5178a19738e016de2da9bbf4c",
+          "legacyBytes": 47868,
+          "legacySha256": "6ce0d2d8a0da051f84b59ade228b60a9b4f9710276e4d5069861d30f61606be4"
+        },
+        "surprise.png": {
+          "bytes": 49941,
+          "sha256": "f8109507351a9b63de47fac0ceb504a807c99ba8e8d3e4556669e930de8b089e",
+          "legacyBytes": 50436,
+          "legacySha256": "6aa0df2c91c364ff34db6652744e81976670b30c6bcbb47b97b67f659c5c97a7"
+        },
+        "laugh.png": {
+          "bytes": 43718,
+          "sha256": "bdd9354f2efd4764802f9e7aaf4b65fa8354fbd9b723ec981d9ed753507e36dc",
+          "legacyBytes": 44101,
+          "legacySha256": "069fe252e1db0f060ef89807ce560c323dff94efa7a5925bba86018ecccfed29"
+        },
+        "cheer.png": {
+          "bytes": 46846,
+          "sha256": "17a6a84797b1703bb107e8c7bd7c206325c9f2e47c514a1d57a6053ac9fddbec",
+          "legacyBytes": 47544,
+          "legacySha256": "5212d2c8043543ec7c60d348c9669f457477590c9d3ceb0ccf119594efbc25a6"
+        },
+        "worry.png": {
+          "bytes": 47400,
+          "sha256": "e040bcdecdd3609a84d97c4747b9ae2f68606ae4502b17344cc5b3dbfdc540ba",
+          "legacyBytes": 47931,
+          "legacySha256": "26120ea96e15c732fe93893c0fc8940dc36b74b394e0bcba09aadc154d32efc8"
+        },
+        "no.png": {
+          "bytes": 44611,
+          "sha256": "28b96b6c6d02d23c531ce68c052b265576f4cf6b5955fedc1fa3198db1a89bf2",
+          "legacyBytes": 45109,
+          "legacySha256": "240612d0ab61ee2b34579c1b7d71189d743933eea4f6e131e48583c2f2a4b114"
+        },
+        "error.png": {
+          "bytes": 50387,
+          "sha256": "1b861e344596c020e7bfeb175ef8ff10b4237f435ee86507dcde27819f0cb1a1",
+          "legacyBytes": 50895,
+          "legacySha256": "de922c769cdf258c85e134321c8bddf341f53d24b273e231aab6309658e6344a"
+        },
+        "sad.png": {
+          "bytes": 44551,
+          "sha256": "8669b0d286a76e4fc83f04bcfc6a096937b2cbc5fdbd6d36c274440bad9b3383",
+          "legacyBytes": 45178,
+          "legacySha256": "95589789d93cca905c3d57203c6ac83c07d1c79753c5ca77861c663c863a351c"
+        },
+        "sorry.png": {
+          "bytes": 44049,
+          "sha256": "bf804d2498f90efd9689adc7238abf93f93cb28640419bc5d18ead6a3e9c212a",
+          "legacyBytes": 44606,
+          "legacySha256": "aa761149a8d94cf3cfd61073fb02205fca27eab51980d7493cdb11c314d55d86"
+        },
+        "sleep.png": {
+          "bytes": 43977,
+          "sha256": "32ab65c34277a01379da03e1a8f1d3299bc8f1575aaf5b13e81355981aa01b79",
+          "legacyBytes": 44542,
+          "legacySha256": "8e99e84b2d129602bc575dfa6ce80894defb5b882a344c74379da65050bc14c1"
+        },
+        "idea.png": {
+          "bytes": 45194,
+          "sha256": "82fd166ea40886b67755dbf304fbb248047dfd5cef9718aa04a2a813f247a4fd",
+          "legacyBytes": 45669,
+          "legacySha256": "965549cd7cfac87f590fb4077a209d08a66d26fcf965dda0dd38fcde001a58f4"
+        },
+        "wait.png": {
+          "bytes": 49562,
+          "sha256": "589ecaf549d7b6e9669dab5b7c6f9af31039ef1f8102512474feb1baa15d5ab3",
+          "legacyBytes": 50341,
+          "legacySha256": "ab92d13eec73664fc51370d545169e1104127b8df2a6fb4af0aeba26e154aa39"
+        },
+        "avatar.png": {
+          "bytes": 412258,
+          "sha256": "3f4ca57fb78fc87850d71b8f9c946aeaf56dc76ea8f214327cecc18c8e495d39",
+          "legacyBytes": 472313,
+          "legacySha256": "d69c3a61797723cc5efd8988d30597ec439729802b1545677505d46ef3f84b69"
+        }
+      }
+    },
+    "apricot-chef": {
+      "name": "apricot-chef.json.gz",
+      "revision": 4,
+      "bytes": 1325353,
+      "sha256": "0319671d5ed30f8a87b9b2ee6ef18d69913ebeb2f9b65a837f6b996babee4e97",
+      "files": {
+        "happy.png": {
+          "bytes": 45608,
+          "sha256": "da472f4ffb0fad194ae80d22d96f5921efcb0d15b725a037968ccbe9717b79fd",
+          "legacyBytes": 45984,
+          "legacySha256": "e4ff5133e842cd3309ecd292ef3ac5cb7969a15195b5558e339944500c8a2e1f"
+        },
+        "agree.png": {
+          "bytes": 46352,
+          "sha256": "6f2080711671b90023b97116ff6578cdf641f002d0840d7c95cbd7eb10132efe",
+          "legacyBytes": 46713,
+          "legacySha256": "7fc660d4b69691bc62ad8ab7dce74b3406943bf49f2f9958a8f292b51b22a614"
+        },
+        "love.png": {
+          "bytes": 44972,
+          "sha256": "1d12395fa65f1300cce79ece48b5bf3f31d12e7df65b4924036ae51831675c6c",
+          "legacyBytes": 45544,
+          "legacySha256": "1f40811aba801ac9efa1e4aec87bd2fecf13a1a789c8acb954730b62f84610fa"
+        },
+        "think.png": {
+          "bytes": 42868,
+          "sha256": "47131d71de058e5a5170e74d42dde7dda944882f1390df850f590ebabda202b1",
+          "legacyBytes": 43373,
+          "legacySha256": "ec0496aa98d331e84cbe9070c41b0b759702f7dae1932f335225ee65f341dc2c"
+        },
+        "inspect.png": {
+          "bytes": 45643,
+          "sha256": "57be27193245267f7dbb0da97f5b9147237c7fd061421a8e2eca35d0bf7f8ca5",
+          "legacyBytes": 45958,
+          "legacySha256": "78fa15d0c4a4b60ef1c5917a2c995500ec54098bed86207249f90da761905407"
+        },
+        "working.png": {
+          "bytes": 46226,
+          "sha256": "3e570aef836ca28e4f8e01e6b7a1e07e9215d5c9abf9768376d14cdbad01822a",
+          "legacyBytes": 46667,
+          "legacySha256": "1c29f3e47de2040068b18538d7678fb848a0128930e8a213d0aba657b20a2c66"
+        },
+        "done.png": {
+          "bytes": 48229,
+          "sha256": "cd2bda56ce91cdacf2c8c5016ad5abc7ca7d626218f484d50a3db77c060be62d",
+          "legacyBytes": 48691,
+          "legacySha256": "3447955087f5efae158229c35571b17627ca6d857b267d989e275128f94564a3"
+        },
+        "surprise.png": {
+          "bytes": 52057,
+          "sha256": "d355c31d643caee68522933b0ac6641bd282a189128d196e79b022315d21d2a2",
+          "legacyBytes": 52661,
+          "legacySha256": "caf0b0f9b97bc42069230c906a32449161ecb6c564e0507844a382cb8e2d7727"
+        },
+        "laugh.png": {
+          "bytes": 46186,
+          "sha256": "255c8bf8729e3e999d71f0793743def4cb042e9e4c455f785318a550c59b3b60",
+          "legacyBytes": 46470,
+          "legacySha256": "80569dd52274a6197476706be9451572eb60a9bcb1ef120adf8fceb9685ce786"
+        },
+        "cheer.png": {
+          "bytes": 49414,
+          "sha256": "5889b079873e03bc6054677ebef057747faf6bf6d08d7d4232b8514a43bb291f",
+          "legacyBytes": 49980,
+          "legacySha256": "673228a6608460fd25f78016ff8f0aa24247b96c93150e9c128050f916001271"
+        },
+        "worry.png": {
+          "bytes": 45839,
+          "sha256": "6273a818056368a40e9d10725a413009a1bc2a1fc8a1c8b38279eac91435d6d6",
+          "legacyBytes": 46204,
+          "legacySha256": "7df572fdc0f879a213d83526423a37103b95f421d17c76dd8efbf78709760a79"
+        },
+        "no.png": {
+          "bytes": 48694,
+          "sha256": "77c5b63bdc7ef8fd4b4e5b6ec2c5fe0b70fe9248e6721f476807e578caaeaa69",
+          "legacyBytes": 49314,
+          "legacySha256": "4648f2f6c2e72ea6e9d852b767504113a963081ffed75f74ae1a2a764da36cab"
+        },
+        "error.png": {
+          "bytes": 48466,
+          "sha256": "93b8c0f0d82ba4ebc570b700ac2c7910a473752bb04c7028a29a97e386c5d3b3",
+          "legacyBytes": 48889,
+          "legacySha256": "4353461810108da3c74082917aca0b3876045fafdcb665c8774ac02be6642d27"
+        },
+        "sad.png": {
+          "bytes": 53821,
+          "sha256": "ff94c5590cc33982a9bb965d6486dbcd7799f2501e16d1bd829b482aaac636aa",
+          "legacyBytes": 54357,
+          "legacySha256": "c2d761237268dc9dc2193ed0835e4442192a1829beb4a21a1d3405caa9346ded"
+        },
+        "sorry.png": {
+          "bytes": 46645,
+          "sha256": "61d6e5292b2707ad95cb1f2e451d82e26170d299997a513d0e390eef38a93db8",
+          "legacyBytes": 47191,
+          "legacySha256": "26f07c4e1fffcfe4f5bd83d8f1ca51049671471d2019d5a8d6e32af34a0bff1d"
+        },
+        "sleep.png": {
+          "bytes": 46925,
+          "sha256": "7ad25423c774bc10b8383d120e7a2a58c48d23c1abbcf2b5523a720d488ceaca",
+          "legacyBytes": 47427,
+          "legacySha256": "ff07a1ff7bf74f370085db00f55748d1ad2fb0b0bea2164fad5be70241437538"
+        },
+        "idea.png": {
+          "bytes": 51727,
+          "sha256": "75e9b695ee02157e0fa6abf453f55cb302b8b97924437635a4327f726c89dd6d",
+          "legacyBytes": 52414,
+          "legacySha256": "bdf6cd66baf569a58ca7c21cfb9077baad60bbe81171196d9aff7e7054709a5b"
+        },
+        "wait.png": {
+          "bytes": 50648,
+          "sha256": "5ce09274ca5b4a0ba12deea72518eb6eabf9e94e46f23cdd07d453954b1835d6",
+          "legacyBytes": 51278,
+          "legacySha256": "5be45d8f258177a2a76571c36b56230a86585fd53d13d9520a4d8f85b9784da2"
+        },
+        "avatar.png": {
+          "bytes": 426195,
+          "sha256": "91cc9b94d317577cb4b641fd494822d82f36e73cfbf4b7c3043effe415d9bf79",
+          "legacyBytes": 486883,
+          "legacySha256": "1b16836dcad98b9cb691612d99fc960a1ba9865a7b9fa493c5044fba8dffe644"
+        }
+      }
+    },
+    "emerald-elf": {
+      "name": "emerald-elf.json.gz",
+      "revision": 2,
+      "bytes": 1382681,
+      "sha256": "c948802aac892ee7abbe0aacc1ac4f362e8f1b2afa75721e9adea089665081aa",
+      "files": {
+        "happy.png": {
+          "bytes": 48690,
+          "sha256": "107b393646e5cb73fe76963e9d8069799279ad4a7c5e356c13f0b2874bf9852c",
+          "legacyBytes": 49015,
+          "legacySha256": "0c9018d646e43055adbc82359fbdc8abba80743c69c5971b31c9b8bf7b9396dc"
+        },
+        "agree.png": {
+          "bytes": 48263,
+          "sha256": "72bfcc838b2849bdc00b8738983db88378cecedb963ee6511f7c77c76e3dcb94",
+          "legacyBytes": 48586,
+          "legacySha256": "86372175b81bd48d99991650c23a6f2389ef50f9cf56dab653256da5af36118a"
+        },
+        "love.png": {
+          "bytes": 47280,
+          "sha256": "237b4e246bac23ae9703559f32dc3596da1effd556ef64a0df11260d35a9d0c6",
+          "legacyBytes": 47514,
+          "legacySha256": "33fe8b3fc0a74b6948ac18038f55ee14010a0767fce3da4aad580f3ef0821e55"
+        },
+        "think.png": {
+          "bytes": 48823,
+          "sha256": "b9c2df6e4fdbf2efaca471facdfdeca33400c13529b69aa40d2e8d4d4945df4f",
+          "legacyBytes": 49186,
+          "legacySha256": "ebf487e9b08a0d5b51b13ff61d7cca73b0c9e2e6881bd89a41dd808c441510df"
+        },
+        "inspect.png": {
+          "bytes": 48180,
+          "sha256": "b12356fb70d8b60d3d7121461fb51bfeb73f2e7fefcc250da12c385ce1d63f1e",
+          "legacyBytes": 48457,
+          "legacySha256": "97ef67919f9c615b277df498196e0e94a48a03918c6fb40abe9e13b6ab6f6fd6"
+        },
+        "working.png": {
+          "bytes": 48902,
+          "sha256": "5e1df4e7ecd18fd8533884ad15dd926bd5fed8886e94ba9e0bc37e633c565797",
+          "legacyBytes": 49225,
+          "legacySha256": "2d13aa569ca7565b25d2ba45b4cdaa8411c96d34a5e8876b4d212c47a540cd8f"
+        },
+        "done.png": {
+          "bytes": 52817,
+          "sha256": "31f1ec9d6fa58e427427495490eb3e82052a336a46b8a9ddfa79be9928794bd3",
+          "legacyBytes": 53273,
+          "legacySha256": "5b74d69e11561a545737967957323ec14a8513868e39a9bf738d2a36517cb164"
+        },
+        "surprise.png": {
+          "bytes": 52353,
+          "sha256": "1681c96ed93a2b70a9d2d34eb5e17d362b5a351e46c2d7245dee3bca8b01310e",
+          "legacyBytes": 52764,
+          "legacySha256": "994ef3fc0d93e247dc2d8de9a5b468a0f598c038d3244c54e21e8bd2a2a397d7"
+        },
+        "laugh.png": {
+          "bytes": 48268,
+          "sha256": "31cc7cb3b562d9c690486f82d7eff8918e1fe2276dacb1a99a779f5f36e38285",
+          "legacyBytes": 48735,
+          "legacySha256": "3d05ea04b50516a441bc9751e6e63fb57322d0639e1bbace45bec654749fdc35"
+        },
+        "cheer.png": {
+          "bytes": 50303,
+          "sha256": "20d52e4899e4c1e598cdd1eb89f453970e57591077956fe84cf177063fcfbf84",
+          "legacyBytes": 50602,
+          "legacySha256": "26b954b5949ab0c40b25cc66805e618864de0b8dcd992bd767589ace43e74a98"
+        },
+        "worry.png": {
+          "bytes": 47717,
+          "sha256": "8006ef5db7bcfa9aa3bdddadf75bf489d3fe3460e1afa29b6d4ea0b15e721575",
+          "legacyBytes": 48099,
+          "legacySha256": "95cf3adc9f52b8c46207eee25e2f056d0a78899fef452ff2246ee96b5756e358"
+        },
+        "no.png": {
+          "bytes": 48601,
+          "sha256": "48831b544f998b552bff56c646f8b441dc0b10e073004cfef7d4e8fc04711e4e",
+          "legacyBytes": 48927,
+          "legacySha256": "adfa9ae5084b827dd8b1ac0b0cdef44ab039f72b6c4fe1496abc744139bf2691"
+        },
+        "error.png": {
+          "bytes": 50960,
+          "sha256": "ef601b7851143ad6715d258475101c79abf2cac714977c26080d108fd0a00e21",
+          "legacyBytes": 51396,
+          "legacySha256": "0e887114c273b9d28ff115f185f0ea2f2e6deb6022b9d23774a3a6bd2d9350a8"
+        },
+        "sad.png": {
+          "bytes": 46447,
+          "sha256": "e6a0aadf16f123dae1be242bea9e64310ab4545a8b7cab2131790b8c9afb2c3a",
+          "legacyBytes": 46801,
+          "legacySha256": "5966552d56a31e97a314b638719acbc6e62efa60eb69f659fe980e1944bc0ba5"
+        },
+        "sorry.png": {
+          "bytes": 46336,
+          "sha256": "e4c464213f3a02c7e1a10dbbfefc205f39d39a7967d391c35a5a2744f91d7aa8",
+          "legacyBytes": 46710,
+          "legacySha256": "82604403c637e50e8eebe0ff3416db9112b3cd2b467e2da4abad6b145dbb5d67"
+        },
+        "sleep.png": {
+          "bytes": 49184,
+          "sha256": "e2ef1ab716468b3ba333eae8558395e6edecd25b9c1f84f0bb82c72179949a0c",
+          "legacyBytes": 49727,
+          "legacySha256": "1128571c4fa5c7770c19b0b051b8374e8fa1c8708196a67d776c4d88056347fb"
+        },
+        "idea.png": {
+          "bytes": 52756,
+          "sha256": "a265268eecf1142668528bf15e39f4c0d434bc50c5602c064dd7e38cd2e1f773",
+          "legacyBytes": 53324,
+          "legacySha256": "a3f82e545726fa4002c91124ee80457567c8609e61c15baafd8a84f194a0c9ce"
+        },
+        "wait.png": {
+          "bytes": 47214,
+          "sha256": "6bf97b0dd0ca7b8343665b345f5089062f3d0633c51ccc3f1e19f9542074b3c6",
+          "legacyBytes": 47634,
+          "legacySha256": "b08216d0bc96bcda676280c759c6d6974d3bdb337c61b88aa8e8c2bbe61a3199"
+        },
+        "avatar.png": {
+          "bytes": 459264,
+          "sha256": "46634f0d7d988f2a7fd4d2073bffc488217737a06506332a3a673d9cf866505e",
+          "legacyBytes": 524170,
+          "legacySha256": "ef3a6c11b35320beba592edcbbfd2a7cc7bdfa002453e2bc2c0724697f84bb50"
+        }
+      }
+    },
+    "coral-athlete": {
+      "name": "coral-athlete.json.gz",
+      "revision": 3,
+      "bytes": 1378722,
+      "sha256": "e038943144b40bae3f093e6e93dcc7098146f4e5f184aa551a6f0f4df58275cb",
+      "files": {
+        "happy.png": {
+          "bytes": 49030,
+          "sha256": "31a485281eab1885de4e86dc033a793d6111818640fdf8c9ff8bcfcd6409dead",
+          "legacyBytes": 49398,
+          "legacySha256": "d77cec31cb8c5491f1bb6cb58a24f84f59897c141b9dbc66aa20af07cfd42c59"
+        },
+        "agree.png": {
+          "bytes": 49778,
+          "sha256": "244a8008e19ce8da18877a93baf691ad7e35127aa1bd840da1ec714a39b1791b",
+          "legacyBytes": 50205,
+          "legacySha256": "4608497e6f564c293a0582f9c8e74e8dcee3b620cc08e259492a6d62b5ecee79"
+        },
+        "love.png": {
+          "bytes": 46263,
+          "sha256": "a9e7ed9d571e2080b7738f0feae29263fd0d5b7add4544f50da59a1af6e5d119",
+          "legacyBytes": 46559,
+          "legacySha256": "fdd833fcb138c6db990c40b5bcffa8af65138906c5a8af1e5e5814f684a9c05c"
+        },
+        "think.png": {
+          "bytes": 45944,
+          "sha256": "ff1f120d7a2203ae8b27a1f1c90d06bc666df96182c02a075d4ab8c05ee338ee",
+          "legacyBytes": 46409,
+          "legacySha256": "70fe4111b5c12ecb8f4388198a6a5a5f385bd5a4815e3207f6e193e31352b61a"
+        },
+        "inspect.png": {
+          "bytes": 45819,
+          "sha256": "88d11be77a0c7c349fce56d6eaaf2db52b3eb6e862e71df0a96a12616f745e19",
+          "legacyBytes": 46096,
+          "legacySha256": "451484299c62dd525fb1f7370655716610f7aa545a9085b3bb883bea8a88e004"
+        },
+        "working.png": {
+          "bytes": 47999,
+          "sha256": "522b55846feea5fd93b90579c4b945794cda01b08c8cea799863c15855b85ee7",
+          "legacyBytes": 48383,
+          "legacySha256": "09cfe5bac88117501ff017bd3c43d9e1feff16c0841036ff1f3debaeb163760a"
+        },
+        "done.png": {
+          "bytes": 53721,
+          "sha256": "9b58ae1702b417137262800ed0f9f281051a647cbdec0eae318155f3dc0e77b7",
+          "legacyBytes": 54218,
+          "legacySha256": "a694201a5f92931f67c24bc8de8ac0c64902f650cf12b7fdefde19b7596afb57"
+        },
+        "surprise.png": {
+          "bytes": 59764,
+          "sha256": "fa56939881f517e6c5c342a8b055494561ab1836784933f52c5c944658c39298",
+          "legacyBytes": 60584,
+          "legacySha256": "39cfc5ee81873130c1f430db4c251883115c15cd47264ccfa8856fa36003a5dc"
+        },
+        "laugh.png": {
+          "bytes": 50255,
+          "sha256": "4c45d0655ce57a75c9d09eefec22b63f4434fb85013a210cc528c56d6597f9ef",
+          "legacyBytes": 50692,
+          "legacySha256": "f7a66bafeb632377e5457eb69379b440bdfefab94a85851cd4187a4fad4461e0"
+        },
+        "cheer.png": {
+          "bytes": 53195,
+          "sha256": "3961ad883e937d6669556a928046e74944ae822203ccc5249c1885e4b5d69167",
+          "legacyBytes": 53788,
+          "legacySha256": "1b72dd6ecbbbc756098d6311425c635802007259a6906b025dce8d5884080ba8"
+        },
+        "worry.png": {
+          "bytes": 46349,
+          "sha256": "4e6621b7adcb23c0b68aa91816469c9c3a0935c2b639ad03bf9c780ca6f19164",
+          "legacyBytes": 46676,
+          "legacySha256": "0d3f9ff50f29d3129c290a868e4a6d97361dbe8793f96c331d68a1e500d38b12"
+        },
+        "no.png": {
+          "bytes": 49868,
+          "sha256": "38b4d5faf40d3387ec1fbb2778735f34a34b943751bd96dac604082629cafbba",
+          "legacyBytes": 50413,
+          "legacySha256": "92fe04fbfc3da29c060c2799560e52e51a754fe25cac1de3c6ef5b6cb588c7cf"
+        },
+        "error.png": {
+          "bytes": 58749,
+          "sha256": "941a85cdee1f169fc20cca4630f26a8eddf1e918e78083a81c870a98d1affbf5",
+          "legacyBytes": 59469,
+          "legacySha256": "d6ffbf746452edaafb09e700429a9f559d519cde49b62ab33cc704952821a8cc"
+        },
+        "sad.png": {
+          "bytes": 44527,
+          "sha256": "5381a99f7f55034c301ebe94c8794f9d5bbf026eb9a00e3b9346f88869eb7e45",
+          "legacyBytes": 45027,
+          "legacySha256": "30e00beca6e549628ae065110a4b9fa90ad8dea445a22d07e82b30d9221ac9d1"
+        },
+        "sorry.png": {
+          "bytes": 46762,
+          "sha256": "1e5188220df2c7d796d5e1bda00ca5dc845a324a9b6d910d10a716e6ac66518e",
+          "legacyBytes": 47251,
+          "legacySha256": "e10b2f77130f2baa9a89a2bb7086864af3ff76ecd66cb1b2523e167f2c2813f5"
+        },
+        "sleep.png": {
+          "bytes": 52411,
+          "sha256": "8e7fa337fe8385c6ecbf4c95f5689207537e86a68d9079f8df604846c6a285d6",
+          "legacyBytes": 52876,
+          "legacySha256": "4e8f673b0c91cf5dafdacc16d28b0ef0b5aa076b8b24b19101fc4db8d77a716c"
+        },
+        "idea.png": {
+          "bytes": 57659,
+          "sha256": "cecba5abbe1d256ecc9ee145e1870547b663f4b45f1efd911c2727957da40062",
+          "legacyBytes": 58063,
+          "legacySha256": "9f2f88a16761c95ae201c8165b897a11457a08c88d31213852310ba6c89cc954"
+        },
+        "wait.png": {
+          "bytes": 54168,
+          "sha256": "753fdf2698cf64e3e741f1bd2f48dd766ca5f736354d6be76aca8b135ae94c3f",
+          "legacyBytes": 54650,
+          "legacySha256": "0731ce1967077112acff7dfc92809c2264ab9c58f8229ba705684f84d33a710a"
+        },
+        "avatar.png": {
+          "bytes": 426478,
+          "sha256": "bee3b78eb0c1b0c5a44988f09b2ab0eabda725531152c17690a0d7bf03d012fa",
+          "legacyBytes": 483431,
+          "legacySha256": "c18680a1126b16ce99cd156960e31d869c7a0f208084ff82b19423160a07640c"
+        }
+      }
+    },
+    "noir-detective": {
+      "name": "noir-detective.json.gz",
+      "revision": 3,
+      "bytes": 1279406,
+      "sha256": "caf522c572c7bc9be6058e6450ca2ec85952a7367c4396aafa0e8fc0d3aa831c",
+      "files": {
+        "happy.png": {
+          "bytes": 47762,
+          "sha256": "cc69d6c15ee639f43c4018977a47b4df48530cad9e3f4d8380a67999c443d502",
+          "legacyBytes": 48603,
+          "legacySha256": "c7c1d87d372fc2b7c65d45fb2b5e7b2a9e4b13a2c89bca26cc54531eb05ec111"
+        },
+        "agree.png": {
+          "bytes": 41383,
+          "sha256": "74df81986fd8c8cdcde8083ad47551f0c49632c33903d9c32a651db8e3d17976",
+          "legacyBytes": 41886,
+          "legacySha256": "e3f7ca74aa9d72e1f6eb1517f71cef7dd688d480de8e7ff49ae8e450cdbf03bd"
+        },
+        "love.png": {
+          "bytes": 42603,
+          "sha256": "5568e57251e5975b696096310159f1b4b0bc52b8ea9cb4bca0e95dca66e0cb1c",
+          "legacyBytes": 43377,
+          "legacySha256": "41a0f3c22cfcdb47a28792caf6f281cefcb7bee981cca53f78e66b1c75df74cc"
+        },
+        "think.png": {
+          "bytes": 44162,
+          "sha256": "5324686e16c8d36da8076435952a6659648b11758cbc7d026b2c675399998d2c",
+          "legacyBytes": 44943,
+          "legacySha256": "41c9fa4d77b09fc7656ac65da7e4acc2adcbf470a9268bcb459beebb8591fb60"
+        },
+        "inspect.png": {
+          "bytes": 50531,
+          "sha256": "bc80f61d83f0b869e2c14e28e97bf59d1a41d1b0b5ec47ca72864a96240c658b",
+          "legacyBytes": 51236,
+          "legacySha256": "a7724cd9c1f5a955fc14303889d95150fe4e3ac782b6c6bc4ab3e084d8cde27f"
+        },
+        "working.png": {
+          "bytes": 46978,
+          "sha256": "a33431c6c19395177e4722df8c26ba2213424774ab431bfdbd30ae055460ba08",
+          "legacyBytes": 47767,
+          "legacySha256": "efac184b6fa8b96cc5adcf957dc9e6a3e4080f0827c6c673969cb758326b1946"
+        },
+        "done.png": {
+          "bytes": 43455,
+          "sha256": "1f4b9574d7922553be0e246823d334f990ce24ff599fae192f79a2ed6c4d7e09",
+          "legacyBytes": 44226,
+          "legacySha256": "92d76e59b87df8f234edba87d5c37bfab0678d1933a8bd8cad7ef0c11592878b"
+        },
+        "surprise.png": {
+          "bytes": 50457,
+          "sha256": "1f63bb559205f40f205d4960c762d6b25c85634acd15e3fe56f76f9a4ae45064",
+          "legacyBytes": 51295,
+          "legacySha256": "d483bcbd0a715e9aab8bceb7a1c24f45e69a91b374653c4f469845dbdc43204b"
+        },
+        "laugh.png": {
+          "bytes": 43842,
+          "sha256": "f7b202c7740094b3f53a490ff32dcf4926a0e63a21059f78a6e6a0a7e3646408",
+          "legacyBytes": 44670,
+          "legacySha256": "eb5d958efbefbb858fee089f2cf6354540de08f8d51fe65cdfab6218a22acf4c"
+        },
+        "cheer.png": {
+          "bytes": 48463,
+          "sha256": "6edbbb257986ac0130383746d8ccaaddf09c2765c03283376368cc136c35bbea",
+          "legacyBytes": 49362,
+          "legacySha256": "0c4a093ca31ea6c5a0f51606a4893b5a7c4a5cf30f971e4fc40c6e557babed95"
+        },
+        "worry.png": {
+          "bytes": 47080,
+          "sha256": "d29d6b98992e5ffe48d7b096263b217f12149a2661ac17b668a385629bc58976",
+          "legacyBytes": 48026,
+          "legacySha256": "bba2e897379fc72477ce4b2216f49c57b9e91c9aacb886919da6135d384d3b8c"
+        },
+        "no.png": {
+          "bytes": 44957,
+          "sha256": "bfa905ba3e826a03219c4ee162a91732db50188f0977590c7e206e9346383773",
+          "legacyBytes": 45598,
+          "legacySha256": "cc5eee0fd006f30bd25355c15e34f73e03a416a3ca4aaf821c83032502ee9ef4"
+        },
+        "error.png": {
+          "bytes": 50560,
+          "sha256": "7b38fa0e07eedd059c2a8f2afc3136a5787b3b22e54077ce2d947a193a0d4e32",
+          "legacyBytes": 51241,
+          "legacySha256": "efa70cb69a4323e605139ec5faaa5906f7a5f7e935491d18437b8418225a3d4b"
+        },
+        "sad.png": {
+          "bytes": 39488,
+          "sha256": "701af69b09b966bbaba965a45bf43492e4175a1e083f11e3091e3b861d71d1ec",
+          "legacyBytes": 40369,
+          "legacySha256": "5539f1617f5421fd54bef29b17c29a6af9b308e622bb3e1a4b91dff8e02b3143"
+        },
+        "sorry.png": {
+          "bytes": 40790,
+          "sha256": "b0a89ccdf9864e218aa3f39be339e551d4f9a1fd0200ca5aacce68fdfb5c8a0d",
+          "legacyBytes": 41747,
+          "legacySha256": "cf848b8a76d5c1bdbae8c7ecbd9f9702677a5afcff72bb12396b681c1af23bb5"
+        },
+        "sleep.png": {
+          "bytes": 43922,
+          "sha256": "911a00816a264b11c9c7b3af5d50b83a3b8e5ff6875264f9c5ecce187c726418",
+          "legacyBytes": 44799,
+          "legacySha256": "2659bf999c2b176a2d14d57b9e8ca2e1952ee407a559c7f643c2950aeff1c8d0"
+        },
+        "idea.png": {
+          "bytes": 52007,
+          "sha256": "132cbc7c44c9222c8e615ec894cb35cb629510e4e27b32c5e0a7e28be99e3a0f",
+          "legacyBytes": 52941,
+          "legacySha256": "7708cf14b35cee29ca058f314b9973eb498d7f1cc202828816ff257571714012"
+        },
+        "wait.png": {
+          "bytes": 49784,
+          "sha256": "a1bf28b0c4031d93362b10eba813b930bfd26f809299014d7cfc908f4669c790",
+          "legacyBytes": 50601,
+          "legacySha256": "b93d73a945722cabf7ad02a1e2562c17d5194fbdc2712df7a2ec4ad9055f5d50"
+        },
+        "avatar.png": {
+          "bytes": 413970,
+          "sha256": "9b7f105ba293d4a179854f6cad7213a3f5aefe22ea65cd75fe80ee4acfef483d",
+          "legacyBytes": 478237,
+          "legacySha256": "de6673740969806ca5ecbc6528e9987a4aa34bdba7ba5b93a1be1616edfd672e"
+        }
+      }
+    },
+    "lavender-lab": {
+      "name": "lavender-lab.json.gz",
+      "revision": 3,
+      "bytes": 1415779,
+      "sha256": "233457cfb34b464f76ed7ec9b4a09c1c04aa0a383580e66ea3820a2afbbf8317",
+      "files": {
+        "happy.png": {
+          "bytes": 52932,
+          "sha256": "e8bc92e0d2d01c3cf2a9f81467e5844d6eb67cb8cf78ba45087c1b5e0d203a17",
+          "legacyBytes": 53250,
+          "legacySha256": "390b5ba0abf2bee75a8c54df10808419d37495ab38f17925882e54d6792e8557"
+        },
+        "agree.png": {
+          "bytes": 49254,
+          "sha256": "fabfcbec0cf6e5da4de12eb8a4e01f54ea11d67736ac707358d5bb944fd8d7d6",
+          "legacyBytes": 49771,
+          "legacySha256": "7b58698ae809f691f3e14ea99c5c4817a857aee8442924e23069b9d26ce72e98"
+        },
+        "love.png": {
+          "bytes": 50730,
+          "sha256": "00b4e8be16ecd37b68a7bce1b33f198ac4834ef2c9f074ec458e422f07d16e64",
+          "legacyBytes": 51149,
+          "legacySha256": "000da9bbc5570f040f5ff61ee80d2407b01cf8ed6f48a9a32f2e4fdb8e80e739"
+        },
+        "think.png": {
+          "bytes": 48590,
+          "sha256": "39aafb1624ef78abfd85b907f6d5bb79f9701b61bfae1066f113e011f80ed6e5",
+          "legacyBytes": 48928,
+          "legacySha256": "371f7b27fc9f72a83483250a45d8f12b5b2e112024b0269f230eba2bb37a61e5"
+        },
+        "inspect.png": {
+          "bytes": 50431,
+          "sha256": "394d5ef807cc1dc7ef477d2f46546fa6f72e57de68e8971140972b11c59419d8",
+          "legacyBytes": 50765,
+          "legacySha256": "14ab2987835fb48b32812b185df059e6e0d3bbdabcfdc4e841b85c97f78735c8"
+        },
+        "working.png": {
+          "bytes": 48108,
+          "sha256": "cc238bbad8e0fa8df4f745ea1b0ab0e9a97faeda54a18394001a3f689baf5a04",
+          "legacyBytes": 48562,
+          "legacySha256": "c4ae845ead0a27cf70d28287d19a89a9c2287f62d9f8bea1d5c1bcbb1569adb4"
+        },
+        "done.png": {
+          "bytes": 51242,
+          "sha256": "2a44050fe9eae43503f14eb55e06cd642be7fa295e6302b348f59d10cd936cfc",
+          "legacyBytes": 51782,
+          "legacySha256": "96801576cce5e89771d40fc6318ee7636dae600e79dfb3e7360a104d3eccfee7"
+        },
+        "surprise.png": {
+          "bytes": 56361,
+          "sha256": "6654c4391010748076c391f92c011c3121efed35eaab50bd31aba59c48247ec4",
+          "legacyBytes": 56870,
+          "legacySha256": "cfbd865f970b75b23e7f94c402b246673285dc25325f362f9d4bffd3eb4e5eb5"
+        },
+        "laugh.png": {
+          "bytes": 49598,
+          "sha256": "cf8c6c4db5d49cac4e606aed610f232437902b83dea081f53c3daf69128e2a6e",
+          "legacyBytes": 50140,
+          "legacySha256": "44f0c19a57b39eff34fa2d0eeffecc29bdb4f5dbeb1f0413dc8601a60d3bb0bf"
+        },
+        "cheer.png": {
+          "bytes": 53937,
+          "sha256": "cf9146c2e6ee0a54fdca7a2a3ee9c5acee7343296da6a89d71791f0719a7ab4c",
+          "legacyBytes": 54654,
+          "legacySha256": "53ecc780a02485742eb2d0ea33ec158fa5644a00f6073b06fdc72dc9f202948c"
+        },
+        "worry.png": {
+          "bytes": 50233,
+          "sha256": "0d1f215ade37e75c252fa244456ff35f0fc824ee02a03aa44115d72edabf3ec7",
+          "legacyBytes": 50943,
+          "legacySha256": "229e9e6b5b8a97733a908bfe51180560cea6ac27a7dadd8a6682d9badf0da1b8"
+        },
+        "no.png": {
+          "bytes": 51027,
+          "sha256": "29bb8ed61ebfa5f4d5314283374a7c1ebf2856bdeea3d6a9574dd772afb7c90f",
+          "legacyBytes": 51537,
+          "legacySha256": "72dffbdcf61f13d3e37e988522d1a950b0ece6b2e5b1e362c3786fd73c671242"
+        },
+        "error.png": {
+          "bytes": 60877,
+          "sha256": "5845641ab303b759f1294806fd49a51688afe744cdd4f69483cbd378c961d2af",
+          "legacyBytes": 61653,
+          "legacySha256": "c308b7ea97727fde626cf138a44f09f1c72c6a980e9009700784d3f7ca2b123f"
+        },
+        "sad.png": {
+          "bytes": 47473,
+          "sha256": "1b089652ad7dc540bde0b4a2076f0a95a64d6efa60268b46722c0fb476e681cc",
+          "legacyBytes": 47848,
+          "legacySha256": "adab5fe6ff084c076ea63cf8b471c65b5bb77ece9f98a2b243c5b1a4d5ed670b"
+        },
+        "sorry.png": {
+          "bytes": 48592,
+          "sha256": "83b1013f7e822a16c80ae1b8568fff85602569e57ed76d4f744e00aff5e77e22",
+          "legacyBytes": 48986,
+          "legacySha256": "d85522eeff3f60150a581dcb1d01c1e5dbd1b7e96ec532b1a2dceb3f24b6168e"
+        },
+        "sleep.png": {
+          "bytes": 53769,
+          "sha256": "bd8c6f99e576d92cc6241aa4d1d573bc771e3d59484be96b0c49c848ab052471",
+          "legacyBytes": 54390,
+          "legacySha256": "24cb6c2c2eecd5c65ee840b1930f2bfdd9c1515b8ab239c57a2946fce1988a3d"
+        },
+        "idea.png": {
+          "bytes": 48151,
+          "sha256": "c7145bf8b305e10f1b62b0831514e26f7e9eb48fad7ee3d052849941f70e33c3",
+          "legacyBytes": 48572,
+          "legacySha256": "2eb599b6e513e5ecf2ed148c9a0dec15a352828e3d810bb735d4d90f12b5e271"
+        },
+        "wait.png": {
+          "bytes": 54422,
+          "sha256": "af502cb4e4208c3580c8f15b23ed3b07f9a7453ca0c8a4ae0da6ebf962fa05ce",
+          "legacyBytes": 54971,
+          "legacySha256": "4c994a3c28fa1d8fa567ead27eda7f3bd6ebd8f3eb5aecbfa1d3ae945720145a"
+        },
+        "avatar.png": {
+          "bytes": 449068,
+          "sha256": "a21b68f0fb760e885383a8fbee7f5770c23e63244afd0dcb876ccd9749c97d5f",
+          "legacyBytes": 513565,
+          "legacySha256": "44e9e6bcf8b2f9951feef6994837f081402338a5df2436686d5352c2d59ae8b5"
+        }
+      }
+    },
+    "honey-bee": {
+      "name": "honey-bee.json.gz",
+      "revision": 3,
+      "bytes": 1399395,
+      "sha256": "d0a16847b93d47a9544e44cdd8726b3ce9aaedd0b12b776149efe2d0aa81b707",
+      "files": {
+        "happy.png": {
+          "bytes": 48474,
+          "sha256": "6944b94c02d1b8f6734f6b8b1062c766c98f1725a12db01a2f55766960abaf81",
+          "legacyBytes": 48812,
+          "legacySha256": "9667865b2be831cfdafb9869cc0dd92188149b746dd2a28435d8f93db8a1eece"
+        },
+        "agree.png": {
+          "bytes": 45866,
+          "sha256": "a314a3c757438f2287bd8f0f88fd10bb26edde10e0ec40848a10bc819dc227d5",
+          "legacyBytes": 46133,
+          "legacySha256": "6fc68093032e0f297d7b1a547306eb3d8dded3d98e8ccb1d1ab35dc664e3b7a1"
+        },
+        "love.png": {
+          "bytes": 47639,
+          "sha256": "20b4838231dcac3b3a9093599c5e07d85f730736083f9299c108c02c5db2e6ae",
+          "legacyBytes": 48013,
+          "legacySha256": "aaac50a21916f66f377c47f9171f6b6a7c2ad2b6e151ee528a515a20a1c92a80"
+        },
+        "think.png": {
+          "bytes": 47385,
+          "sha256": "cafebb43eb14853b9dba0ba14b4d6944b4cda0cec199e86ac18eb69cb061be71",
+          "legacyBytes": 47978,
+          "legacySha256": "10dffb2edd18e6179c5c65bb05959b414488768f3912ff14c0c3f65e61f36fc0"
+        },
+        "inspect.png": {
+          "bytes": 47985,
+          "sha256": "cdfc48a6d8e9694f9e3ab7a824d67821afd051d5750bcd6d074aadf97b09f677",
+          "legacyBytes": 48305,
+          "legacySha256": "52e2f4b59ae20f573739f2a4538fd893eff72a22a9cc17f67d8a1634189a1b7a"
+        },
+        "working.png": {
+          "bytes": 50933,
+          "sha256": "b0ee2c3488b891b86e390ec90556a6af889831e3c185fe629df941f002ed69d1",
+          "legacyBytes": 51322,
+          "legacySha256": "8eab5fb7e790ffeb7e6a8431c33a47504acfa3668db00a65cb131a194f18c220"
+        },
+        "done.png": {
+          "bytes": 55069,
+          "sha256": "b7b58537e9472d0ef54206ce4c81e069ac25180d46d1ea656be6aa88c910db80",
+          "legacyBytes": 55405,
+          "legacySha256": "fe2297796c979bd01fa62dfb97ff87e56bcff55c66734d627e1c4b3cbdb6b23d"
+        },
+        "surprise.png": {
+          "bytes": 51448,
+          "sha256": "e743b783d8ab7d1e5de06504b2df62c5de8e1f67234b214a2c3ba7d67b76facd",
+          "legacyBytes": 51856,
+          "legacySha256": "af2097b155b308ea530ab6214c64b58d58eac5b9c8b7a4b852a2c69c3852be77"
+        },
+        "laugh.png": {
+          "bytes": 47733,
+          "sha256": "2102196c05fbf9e9dddeb1beb81d9bed424b65c110b0490a3dd98c07318512eb",
+          "legacyBytes": 48125,
+          "legacySha256": "dffd1c0d2feeb2574e1fcb0ef7cdd6efc495df11e6eec95e12667416ac9019a3"
+        },
+        "cheer.png": {
+          "bytes": 53244,
+          "sha256": "8fc6e1fdca9ad9d88377b39bf7cfc56e80ff52736071c6460c86149384697b3e",
+          "legacyBytes": 53788,
+          "legacySha256": "3e38f1fa6f633c39b20100b0321070ff9d4b4f4c9a062fd76ebb3e50ea3f6758"
+        },
+        "worry.png": {
+          "bytes": 57875,
+          "sha256": "3b4c007cf0c3b56ea0e770d630c3e285c504e81bb0de9be375f0f2ce33988b2c",
+          "legacyBytes": 58563,
+          "legacySha256": "ef352d1b43323ea574ddecde394e6d5c75bd4d74f22a583fb5fe1e55efe2bde0"
+        },
+        "no.png": {
+          "bytes": 50591,
+          "sha256": "4e95212e272ad9bad4eabacdd69622b50218e271ddec62e7486e3b8f790f53c7",
+          "legacyBytes": 51060,
+          "legacySha256": "494c47b4e07148bfbdb67d748402f4eebcc84726ca34a10e4a25b85d6aabf991"
+        },
+        "error.png": {
+          "bytes": 56201,
+          "sha256": "19585e392439d9e78e7862bffdb5ebbeff60f84eb24cf3660a9ccc5ba86032e6",
+          "legacyBytes": 56769,
+          "legacySha256": "8b0f6b400a1b8648981b27deb2eb03ffcf66dc3e223140973ed320435c24baae"
+        },
+        "sad.png": {
+          "bytes": 46216,
+          "sha256": "f74559086266489e660612c3c99ba2cc0c115dfff37bab49c90b1ac734402efc",
+          "legacyBytes": 46713,
+          "legacySha256": "08762f023299f9b4be8c2380014099a5ae848f3cf4e6cf06f59d597812641ecb"
+        },
+        "sorry.png": {
+          "bytes": 46468,
+          "sha256": "254684f54badb9447c116ab03bf3ac7b39f30c8c6665a70b7f81dc3ab6d30c6e",
+          "legacyBytes": 46943,
+          "legacySha256": "d14b50275d57b542a1cce5919050a0e7f39e75f249876563c3e8945485e32a14"
+        },
+        "sleep.png": {
+          "bytes": 53978,
+          "sha256": "7c321e1ece0b16c23d063c459084c223b6987ce43688306b4e513ef6dab85a0e",
+          "legacyBytes": 54485,
+          "legacySha256": "8135deeb9b10ad29b1be757497db93fd270979c50b4a11ca9e11608582b72166"
+        },
+        "idea.png": {
+          "bytes": 54292,
+          "sha256": "685c720201c0359ac0d402526084ae613f6160165537e102003a1c792e168e43",
+          "legacyBytes": 54912,
+          "legacySha256": "4dbd9aeb2fc8d72861df6000c961c7e7f818c1f0aa96e3cac4197510bbdd5b45"
+        },
+        "wait.png": {
+          "bytes": 52485,
+          "sha256": "140dc1f7d0e6e3628af46bdf1be110f3fecb7cdb9c393f1f38147125685b390e",
+          "legacyBytes": 52910,
+          "legacySha256": "ae09a53bdc2e918b129b074c4c14145a1d0b4236fd3db4dbb4452942af95fd87"
+        },
+        "avatar.png": {
+          "bytes": 444653,
+          "sha256": "9b885de160bd3975532e78c1747c4cf68cf71aea98c429c0b21b6e9cef8375dc",
+          "legacyBytes": 502213,
+          "legacySha256": "6249fe131618cbb59268a18b1986b1e1b6ddc538c5b4ab1f6d8fe35be7247a48"
+        }
+      }
+    },
+    "ruby-dragon": {
+      "name": "ruby-dragon.json.gz",
+      "revision": 3,
+      "bytes": 1438305,
+      "sha256": "644bd7cc7c2534957e9637d6c2e354d115a5e4c2cc2f1dd5a8dede8d0a5bd615",
+      "files": {
+        "happy.png": {
+          "bytes": 54992,
+          "sha256": "78d6c5b20e71bd2f2eab3773c2c7e999173922721677104a600775f5036378d4",
+          "legacyBytes": 55585,
+          "legacySha256": "735855e65f31cf44fcd624a67a93a3760fb371a33e784f5cd1b284da5f1696d7"
+        },
+        "agree.png": {
+          "bytes": 52409,
+          "sha256": "61896fbcdab22d92df8dd2b2272bb450737bfda931375e9228fd3a86f40d1388",
+          "legacyBytes": 53070,
+          "legacySha256": "34c542545e3eb8a2487d2e01907b459c63c03681ba7fa2a5f490ce7a078aca19"
+        },
+        "love.png": {
+          "bytes": 48924,
+          "sha256": "9a29b968edd1799f8e2256b62187c47dcf356c186b7ba39d286c1fbd84991002",
+          "legacyBytes": 49529,
+          "legacySha256": "3de0431ab84323dc48a703990dbfa47a4d23dc237f40bfc7e0d8dc5560c4dc67"
+        },
+        "think.png": {
+          "bytes": 50336,
+          "sha256": "70ffa165c573ba617ffd3befc42cc9913519e4c82666ef913b7f45898b1bb6e2",
+          "legacyBytes": 50934,
+          "legacySha256": "ccdec3425e5fae7f856356f7f30a530dfa83d336585185530f03b29cdbe5bae2"
+        },
+        "inspect.png": {
+          "bytes": 53971,
+          "sha256": "4ef4c866e64bdf8ccd0a5616d8b2e9aa8e73414c2a99e9b39cb9e8958fd0ea38",
+          "legacyBytes": 54519,
+          "legacySha256": "880925fed2ab6353bf2b224d4da8f7fdd390fefb9869c14a17607b0ff3dc2cf0"
+        },
+        "working.png": {
+          "bytes": 50514,
+          "sha256": "2510446f536210d3e46b67b286364eb001643d53fa7c3a0d9607ac68e8c35356",
+          "legacyBytes": 51291,
+          "legacySha256": "6e15aa8af03da650c4036f853f7c4614441eae7adaf6330ee013621eeed12e3f"
+        },
+        "done.png": {
+          "bytes": 57923,
+          "sha256": "5c89ee9ca5a5bde7bb3406a1bf33c85a8d9652bc5e6bb0c97219b202d8414b29",
+          "legacyBytes": 58754,
+          "legacySha256": "0115e25ad28c156e4a654544bd50b3c1f336bcaf04adf184c7d92ea9245f973f"
+        },
+        "surprise.png": {
+          "bytes": 54514,
+          "sha256": "4953f0756ac53788c1a383a024313ce0fe852104407977f75c34889acc4911b0",
+          "legacyBytes": 55337,
+          "legacySha256": "83fca66e0bf6c4d328481fc6246e031e3f1619582a0719f21e35d81ddff25835"
+        },
+        "laugh.png": {
+          "bytes": 50451,
+          "sha256": "ad7aa67dfda529d7ea55b86480f8d205114100462cb8bb359fbd4d180bb67f87",
+          "legacyBytes": 50900,
+          "legacySha256": "c438b7a143c3f5acd199ec5b485a5c21d06d143f963556f1b9c3674e2f85cffb"
+        },
+        "cheer.png": {
+          "bytes": 55629,
+          "sha256": "7246130a5a67907df92f75d2c4de7f4e4d65ece197145eb54ee1e701019e68d7",
+          "legacyBytes": 56349,
+          "legacySha256": "d9cbeb175cf371423b1482f4ac927425af1b48504711b044070284629ee9d2cc"
+        },
+        "worry.png": {
+          "bytes": 49013,
+          "sha256": "4a5c0211a960090ca75ee16f1c0c493a00b233efde51f41fab8af146c4319ad4",
+          "legacyBytes": 49739,
+          "legacySha256": "d28655486bc62b3ad314c6fe0520fc22dc39bc988dcee2a45e88cde47222b136"
+        },
+        "no.png": {
+          "bytes": 52590,
+          "sha256": "14377a6035665fbf13cdccc873af44c4ebd9948e0c455345373686b7e6bc1085",
+          "legacyBytes": 53384,
+          "legacySha256": "8bd1a5d185cba79a5806a5100d080635d0478615985b79268f0a58fba04b89f7"
+        },
+        "error.png": {
+          "bytes": 54052,
+          "sha256": "149d166193652478b6642ecdac963e659ef82f07fe4f23aabbe687e8c847efc4",
+          "legacyBytes": 54884,
+          "legacySha256": "d87f4408e260082ec8b4393871cb31d97b44a113160b747a61e9d4f571b6fbfd"
+        },
+        "sad.png": {
+          "bytes": 47608,
+          "sha256": "68f345b3436c87388d2d7865dd279efc1a9bada31ec4fcd644d16af7461786aa",
+          "legacyBytes": 48242,
+          "legacySha256": "eb7d926dd2ff3966124fb039c8096a556d5a2c2f8a3963ce2cbffd399b55f648"
+        },
+        "sorry.png": {
+          "bytes": 45264,
+          "sha256": "24777b6ed9a16008e3ac8e946e3c865e19f75dc11b0cce7f6355ccb3578d1271",
+          "legacyBytes": 45691,
+          "legacySha256": "f4e78393fad03f22399fc977091a529bb0922471f78f1755539785debe739def"
+        },
+        "sleep.png": {
+          "bytes": 52705,
+          "sha256": "8b0dd2089e1e4fb7ecc3674c54e8548d61710d49a026132a0eaa3a7bd900c527",
+          "legacyBytes": 53391,
+          "legacySha256": "c9f0acd682ea7f725df9f4261d9248dffc7cac88995229e91f675c4f45e690a3"
+        },
+        "idea.png": {
+          "bytes": 55488,
+          "sha256": "0b0097d62f5c34e28a99e077bdfe378e48fec10e27c32b2e8bf4c2b4d0143951",
+          "legacyBytes": 56080,
+          "legacySha256": "c6f417dc12a39966fe4c2d3fd53f372961b5e3e5e80d592f336e1fa078ab2d22"
+        },
+        "wait.png": {
+          "bytes": 52232,
+          "sha256": "e238e071ac3a8174fb25ee5a8e6bc53167cbcc68f951629af482997155429305",
+          "legacyBytes": 52793,
+          "legacySha256": "392158060981ce8a83d670fff483d6610c8cdc1a18e056b07400edda08476725"
+        },
+        "avatar.png": {
+          "bytes": 457574,
+          "sha256": "af405470c7b15df064b97c483d4680e1378e2490e61d53d17141e59165e23cd6",
+          "legacyBytes": 517852,
+          "legacySha256": "00f81edf7f4c4a06022d97c7e79d29edbf7a935a14e794aef398cd5eb6a909cd"
+        }
+      }
+    },
+    "pearl-mermaid": {
+      "name": "pearl-mermaid.json.gz",
+      "revision": 4,
+      "bytes": 1407289,
+      "sha256": "3f8982ee933a55df41d996b599c86f03dcc180d88a57bbf010c8695c93ff63b5",
+      "files": {
+        "happy.png": {
+          "bytes": 47552,
+          "sha256": "509099c8630813ab82cb5261adc7bc13c44c097307eb41f84347869a0e6f6b9c",
+          "legacyBytes": 47983,
+          "legacySha256": "0e5a29016c175d4441d3ece2ab9fff789bfa2f3a84b0a520e54b4f8c40eef446"
+        },
+        "agree.png": {
+          "bytes": 47888,
+          "sha256": "7bdbbb6a1939a9491b7ca00a723814943f031d7242a375f2b70f596272b5efdc",
+          "legacyBytes": 48444,
+          "legacySha256": "468d1a1215d3d21d76a94c73dc12288913b6ea8f076573801325f2f7e76d0750"
+        },
+        "love.png": {
+          "bytes": 49303,
+          "sha256": "2e18ed0af2ab8adfedba887d346aca53f53ff11ab2f733c99f73693a62bdc15d",
+          "legacyBytes": 49808,
+          "legacySha256": "2505c2f0766949d2a6404fbba2c07a62cc9d850027ae2f78f612f04c42bc1bd2"
+        },
+        "think.png": {
+          "bytes": 48916,
+          "sha256": "40b7f2c3a0eca9d3cef5446f37c67ee65ff46a50a49e263f179df89ac30307fa",
+          "legacyBytes": 49498,
+          "legacySha256": "a3d52263d05cd209f9620bcac96b43025ec805570ef2008bf238ce78459cc15a"
+        },
+        "inspect.png": {
+          "bytes": 49178,
+          "sha256": "d6ad18c7c32e13bc750ef48b7245ce39007a6b5151d00b6cb8c845581c205885",
+          "legacyBytes": 49419,
+          "legacySha256": "4f911eacc9d727f6da70af3c3b36a89518f5f2e1336261bc2678ff6e879eb6bb"
+        },
+        "working.png": {
+          "bytes": 48550,
+          "sha256": "0a6fa6ad63240c3a7a8844986a6295f25b2b6fdf86295177eaaf1f3c0e048dc7",
+          "legacyBytes": 49063,
+          "legacySha256": "f7360626624a5073d95293835659e12abdd71491c60a1814509514cdd2fad97d"
+        },
+        "done.png": {
+          "bytes": 49558,
+          "sha256": "b0fc84dd3385e767a42279e1926c745acfe79f0dfdaa8d652eda7ac2374528ea",
+          "legacyBytes": 50200,
+          "legacySha256": "e76507d52bff93ceeaf55cf863eab803c6735b2a4294aaa2155b84d97d65da4c"
+        },
+        "surprise.png": {
+          "bytes": 52898,
+          "sha256": "1db7554c95df1d9836daf6e6d02488cf5fe1a98b423bf31c487b3781211df650",
+          "legacyBytes": 53502,
+          "legacySha256": "5eb3b5ce9d10f9fcb10daeccf40b456a08f3f478876bd83c948bd59298efd9cb"
+        },
+        "laugh.png": {
+          "bytes": 48872,
+          "sha256": "0a9bcd61ff7e008320ac1c848b49f0632c8107326d4f5f734ac2419a03d53510",
+          "legacyBytes": 49512,
+          "legacySha256": "131fe1235ffd9afea22065a985086dbe5a45507c14e020af9eada97525c90c0c"
+        },
+        "cheer.png": {
+          "bytes": 56955,
+          "sha256": "3d0e00d1b00475f4672e387b55590c4e56f1097d8bc8e276ee32c74785b6743f",
+          "legacyBytes": 57619,
+          "legacySha256": "df78ad4f6e3be3e6e86d66144cdb82042e27e5bf5128ee3326e4eedac308af3a"
+        },
+        "worry.png": {
+          "bytes": 48728,
+          "sha256": "28ffa93225e3218418870220f264e3c4ee565310379bd9f01cb8e50dd6897242",
+          "legacyBytes": 49196,
+          "legacySha256": "b8658fd0cf5dcc5f72ec7fe406ad4be5c075be4de1099ca5410938d3594925bd"
+        },
+        "no.png": {
+          "bytes": 50569,
+          "sha256": "46410d2cabfcac0262de7934e0cbbdab6503eb05f7f8935e224f9b278a33e909",
+          "legacyBytes": 51235,
+          "legacySha256": "acd725628f60c07259db2522652ec70578fd53eee1295bfba711187dd2452a6d"
+        },
+        "error.png": {
+          "bytes": 56051,
+          "sha256": "0a591eb787cc79dd8e0fe67222011d7ac4b15152e4b825a89d6fb9825258f59a",
+          "legacyBytes": 56520,
+          "legacySha256": "a98988bc75f0721459f3436c1195233ac015789085f713517001c7aa5631bee2"
+        },
+        "sad.png": {
+          "bytes": 48106,
+          "sha256": "75cfe6492db144b09549ec8c3130474497a26421a433e13fd7636207caff0e77",
+          "legacyBytes": 48664,
+          "legacySha256": "b52794db6f5ae9a9e9ef824c24ff08fc2a90d3f663110ea44994920d92152b87"
+        },
+        "sorry.png": {
+          "bytes": 51119,
+          "sha256": "a861eb77fdd72db2cb9b8c897bda3ab76d9390f0bf2e8ba9b3632a24671b1fb3",
+          "legacyBytes": 51733,
+          "legacySha256": "f088d8d6b59042c26320aae71b1fa37d740249f2b9beb175a52c41c326a47eff"
+        },
+        "sleep.png": {
+          "bytes": 51845,
+          "sha256": "03f16a25f92837e47758d7d0e88e36143139eabbbabb0d4421d4eb279d1159af",
+          "legacyBytes": 52500,
+          "legacySha256": "6ec17e82d8bf296a7f2cae3bf3b8d8a2cc5a7a20b743b53f8d7178a77f127d5e"
+        },
+        "idea.png": {
+          "bytes": 53756,
+          "sha256": "d3350ba3c9b1d3a7a0d02c1c6548e3b4a1870de73f5feab8a615ebb015f9cd87",
+          "legacyBytes": 54212,
+          "legacySha256": "1d39277eb10b1c756ec6081f55f795530623713ebc49969f959d50cea15129ea"
+        },
+        "wait.png": {
+          "bytes": 52703,
+          "sha256": "ac1d86c4a1e64e75699f1b861e83c24440b9f9b43da28bd3706bb03811ba685b",
+          "legacyBytes": 53179,
+          "legacySha256": "ec3c76baa65348a2fa18ddcfcee9942c6a460a56ec64c20aeecf0397c987a549"
+        },
+        "avatar.png": {
+          "bytes": 453696,
+          "sha256": "4367685832b03c5dc74adc7da78765a67e7a944a58c3d30bef0cc0a775a9b11f",
+          "legacyBytes": 518018,
+          "legacySha256": "9aa3e232d68d41498a9164ebdffe198919e2c5b211058aacc2b9b2509ac6ba77"
+        }
+      }
+    },
+    "coffee-barista": {
+      "name": "coffee-barista.json.gz",
+      "revision": 3,
+      "bytes": 1168611,
+      "sha256": "5c2e53872d49af102345ce27cc30ac298161d59502d89e594b8061f5e945683b",
+      "files": {
+        "happy.png": {
+          "bytes": 36300,
+          "sha256": "9d5ef32bdbd08cf11889905274057273eabc9a1ab6eaa757d7af4a37956daff7",
+          "legacyBytes": 36792,
+          "legacySha256": "5394244f3d32334317b527a7873154e5e75f4e015e273648677717e46471d04f"
+        },
+        "agree.png": {
+          "bytes": 34075,
+          "sha256": "73f86eed925e1cd407c6ebfae378c1ec75a7c6acb41f708b473fb13ca8d36d06",
+          "legacyBytes": 34424,
+          "legacySha256": "3e4ca7e672fb481ca7e84deec7539011cfca1fbc037d2c4785e55f54aa316564"
+        },
+        "love.png": {
+          "bytes": 38952,
+          "sha256": "3f10c958090fee5c45d635ae69da051d83857a560b3a665f1052496f4bb5069a",
+          "legacyBytes": 39462,
+          "legacySha256": "5adbe66c97a7ceba95a3233627d488e7218ffcb64ede75af861a5fc83e0f713a"
+        },
+        "think.png": {
+          "bytes": 38454,
+          "sha256": "793a16be349fc979d0ff749c7b8b53b13c6e53d439a97f961fd1b3ae3e1d9954",
+          "legacyBytes": 38956,
+          "legacySha256": "b79b3f69665bbbdead9f80b31210cabe47d0e47086f7f75e64a047c3cd7d2a02"
+        },
+        "inspect.png": {
+          "bytes": 36717,
+          "sha256": "5f6dbd8e21faef249737c6cc2da513b9a16f1e1bc4156cbaaea8dc19df07eff8",
+          "legacyBytes": 37224,
+          "legacySha256": "2555de24f92146a2585687518001b7927ff3c37dbc6f3a1caccdb84e8d5e05b9"
+        },
+        "working.png": {
+          "bytes": 40086,
+          "sha256": "35b98b6eb967df8b363a268a27eee54586066cfbcbf52efee817593d2cd9fd7b",
+          "legacyBytes": 40655,
+          "legacySha256": "c91f53690e947437a035c096f0a2387ea10af2af4a2c839928d5dde3ae6949c4"
+        },
+        "done.png": {
+          "bytes": 40342,
+          "sha256": "c7f38093e811cfdd91cd2280216ab4b8088a3baf4ff0938794ddbb03a74f0ecd",
+          "legacyBytes": 40800,
+          "legacySha256": "3df56eb0389325a1577335608cc51e97ef7103da696e67a8e88ebeda76d4cff1"
+        },
+        "surprise.png": {
+          "bytes": 45184,
+          "sha256": "88263a6b174f7cdea54554d96989cf64dc2d74d6088b624dd05f0b45b1666536",
+          "legacyBytes": 45957,
+          "legacySha256": "e950af315c2ec6775d081f27b2834da53855358f2d95acf8282e29526c0b91c4"
+        },
+        "laugh.png": {
+          "bytes": 37554,
+          "sha256": "68f5ef8e8fc331cb8d273777a5d368a26f0a458149bae5660237354ebfd89d8f",
+          "legacyBytes": 38059,
+          "legacySha256": "adb9f2449a4a5bf0670dff4b8c627a1341118a8a9f51fc28154a678d7e0f75a4"
+        },
+        "cheer.png": {
+          "bytes": 44384,
+          "sha256": "efca13e0162219e39415a8a66576e1493e20974c914e9d4024610c080ccf7cd8",
+          "legacyBytes": 45150,
+          "legacySha256": "2e46eb17a31d891c44bf58f53b1a9faf55a041d9c4ff25d8a493bc3824005773"
+        },
+        "worry.png": {
+          "bytes": 41220,
+          "sha256": "9f1c211ec43dbfcafb49b57c36b930e800095099d3fb65799ca337c2ab1b4dd2",
+          "legacyBytes": 41886,
+          "legacySha256": "81e8a93af60e712f58eff81c591234cd2ff8ee101fb19eed55cdaea38b8707a4"
+        },
+        "no.png": {
+          "bytes": 40597,
+          "sha256": "27e63e1a1f0715c48be47b77e116c81146226a4437173befcc2bed09ab4da5fd",
+          "legacyBytes": 41276,
+          "legacySha256": "b07ce91a725a85e9dd20cf87c622c6315615b6e65db1808ceaefd60dccd83757"
+        },
+        "error.png": {
+          "bytes": 42719,
+          "sha256": "efd9ea5d78f91efbf0387c2942baa0aefacb591523837b655b659737fd808db7",
+          "legacyBytes": 43252,
+          "legacySha256": "58eae28ef4effbacdfdd7369045f0ffa606209e7ea3935634e74e3cf6af44ca9"
+        },
+        "sad.png": {
+          "bytes": 41731,
+          "sha256": "1eb3d520d15def216af81cc0d38008758e2d27fd72abf51929d9bbed23148233",
+          "legacyBytes": 42282,
+          "legacySha256": "5cc4aa3a5f1f018149d7eb3d6b7bef8b128a4c1f0bbb2ffbbde7b84e1e8281e7"
+        },
+        "sorry.png": {
+          "bytes": 36685,
+          "sha256": "fead2d6a13fa8263f6a8c32d1dbeea08045fdc30ba344bae2ab3347eb429abbc",
+          "legacyBytes": 37313,
+          "legacySha256": "74b76404e66ba4a3877b0a25d3022cff369bbbeb18ccaedc0abb51895aa1de23"
+        },
+        "sleep.png": {
+          "bytes": 43552,
+          "sha256": "a972fc571eeb44869178c3b1552c3d09534ec8103cde9bf4560fe9412bf00929",
+          "legacyBytes": 44384,
+          "legacySha256": "db839c28ff784439bb5dbaf7357f74e633be16b7dc96f190367e334c9cae50db"
+        },
+        "idea.png": {
+          "bytes": 47907,
+          "sha256": "18d09390995bc5a6a916b345c7971129e1001dedfcb0f7d4ea3dbdd9a5d37206",
+          "legacyBytes": 48565,
+          "legacySha256": "cbbe8fe8f323cac00e30aade0fec3b76bc79dc736c572ddaf0e4eff304e478d8"
+        },
+        "wait.png": {
+          "bytes": 40798,
+          "sha256": "346773f7bf57eb53bbc96f74daf484e1bddea9d88a9b461f886e1b9580745284",
+          "legacyBytes": 41392,
+          "legacySha256": "4cb5d38abc16ae0f1060ae57abba8a536c98264e255b2f0ba0fe7665ab5c0ee6"
+        },
+        "avatar.png": {
+          "bytes": 407359,
+          "sha256": "9997cdfa1d724a5a602184ccc1434cb56e366235121ec3d57e6db83da9fa9914",
+          "legacyBytes": 464473,
+          "legacySha256": "c4d2e22aed651ee2935d09a9ee5eca9ae1cd363a02d43f742a5efe4383479c05"
+        }
+      }
+    },
+    "rainbow-dj": {
+      "name": "rainbow-dj.json.gz",
+      "revision": 3,
+      "bytes": 1481341,
+      "sha256": "3199ba63439c7757d750451a32db5d215acf8b52daf0713f8fd2946862acb241",
+      "files": {
+        "happy.png": {
+          "bytes": 53668,
+          "sha256": "4ef0ea448c2da5e533be79b8d124a5c83ae2814353b30813cd18001bc529c153",
+          "legacyBytes": 53843,
+          "legacySha256": "be9f8d8c5e1762aad08a45dd77efdc0b5e26b7ac513c4bdcc5ffd97641673668"
+        },
+        "agree.png": {
+          "bytes": 50689,
+          "sha256": "219e75ad30cafa3c6df2cd0100affb1499ac6bc8cf46f0deb8ec320d9cd61c60",
+          "legacyBytes": 51000,
+          "legacySha256": "aa57b4cf24ea3ba549adfbe04397774c5f759fd6f3d303bf94c5a4dfee4915a7"
+        },
+        "love.png": {
+          "bytes": 51580,
+          "sha256": "d6a2f4d88ad2aa469b104802dfa68ca2d986a29ac8be03b004d9986a6f6b05d9",
+          "legacyBytes": 51789,
+          "legacySha256": "a85449a1a7431114bacfb95c1732217cedc889601f53011d9147555f7c7fb217"
+        },
+        "think.png": {
+          "bytes": 51166,
+          "sha256": "69a196db68f6457022204643fd785fcc37641d54f0127af0ba637eb262fa0d0d",
+          "legacyBytes": 51339,
+          "legacySha256": "0b0c2456112aadc208e60c32640e4846833c829cf018a730344b2c31120dac10"
+        },
+        "inspect.png": {
+          "bytes": 50550,
+          "sha256": "c0e950ccb2cbb2cf2d1fcb623c4da99f84df08d08e131b99d3ab58c53e044b49",
+          "legacyBytes": 50842,
+          "legacySha256": "4f1d3f83363b0ec6f50389641d7a228c608202930bc04298d39ed1f599601387"
+        },
+        "working.png": {
+          "bytes": 53459,
+          "sha256": "ba22bcf66c686c3fb28d7f08af10cbd4cec83109dcbeb2baefdf66893120e7ec",
+          "legacyBytes": 53833,
+          "legacySha256": "7d3fc278d779a7d5a8e9e863ae9383256975b36a0952d880941e6ce57e42bd4d"
+        },
+        "done.png": {
+          "bytes": 53936,
+          "sha256": "55e8a4bd464073fc6dce12bb54fc3fef82005275a67275de6be2cf020d18eb3f",
+          "legacyBytes": 54395,
+          "legacySha256": "6d72e19b67f5428625f4468552994f9493831113ae1c8b22be16b2e0b2f00022"
+        },
+        "surprise.png": {
+          "bytes": 59480,
+          "sha256": "9e1e714665d1683c1011b9d9b4a6e5647ad0341c8d9c190a3818c786e8f57ddb",
+          "legacyBytes": 59905,
+          "legacySha256": "25ba9e6147b3aa41371b76b3c4078809e93946267a415dea0793d32c1c046ec5"
+        },
+        "laugh.png": {
+          "bytes": 52204,
+          "sha256": "67c5f291061f513050394b4a845a7a38ee196752d8d638f7bfb8f5ca105a6982",
+          "legacyBytes": 52410,
+          "legacySha256": "e42beac6469aa66f7bd13488fa3bd170be91ebf57caeb2d93beb6fb25be35e65"
+        },
+        "cheer.png": {
+          "bytes": 56202,
+          "sha256": "ff5c2f765e732b052170c796cd1e457f87fdc578029ca1927908d2cc823f7846",
+          "legacyBytes": 56644,
+          "legacySha256": "963ce75a02e23beb22be4c63cf0fdcb9b348afacc2386a7d9f49b87cf018bf46"
+        },
+        "worry.png": {
+          "bytes": 57723,
+          "sha256": "f9b7ab57a24e2488769e7a7ba7be3ca7c5258d948c67cf922e0f7b7846e0f1c4",
+          "legacyBytes": 58000,
+          "legacySha256": "233ca943d3f636c7fd73a971eaad392620ac3bf942ec8c4456054be9f746ed16"
+        },
+        "no.png": {
+          "bytes": 53889,
+          "sha256": "9fa191183c464759c7d0390a34a52d9d30ad265a2fbf0cd32631137cda08b903",
+          "legacyBytes": 54288,
+          "legacySha256": "3956c325397a4de7d5da228fa416a8bec7919406b55d9f4bd14d1a5e71be3deb"
+        },
+        "error.png": {
+          "bytes": 61359,
+          "sha256": "dc6563e12e37a44c419c4db0f6b1ee17a59d7ff625364beb0c7398427c297142",
+          "legacyBytes": 61737,
+          "legacySha256": "96fe7afd8359737f54ef4695b2908fec1ce5a551d110b2165979ec340d3fd52b"
+        },
+        "sad.png": {
+          "bytes": 49302,
+          "sha256": "3b06da458caa5cdfc289f197b0a588c40096ff91ad102ae12ac071ce4e3ae3c4",
+          "legacyBytes": 49733,
+          "legacySha256": "c0360645126f366878c06c7e7cfefe62df68dc3630ff178e63aebdf24488da92"
+        },
+        "sorry.png": {
+          "bytes": 52611,
+          "sha256": "46abb2441b2abf794593e288a8b98cb9309207d30be79699913fa807a2120a5a",
+          "legacyBytes": 52937,
+          "legacySha256": "53f4c1e0e98bb6ac5b6f8d158fddcf885adf2b06cb751925ccb86c8d69b6c403"
+        },
+        "sleep.png": {
+          "bytes": 58882,
+          "sha256": "2fd933436249e861fd8679233a7b86122f9494973edaee1baca0cb9974ccedec",
+          "legacyBytes": 59218,
+          "legacySha256": "53ddac12ca9ecc2f09b2d6b6908b1131a15ef5becf454ef389eb996499099c89"
+        },
+        "idea.png": {
+          "bytes": 55475,
+          "sha256": "8e59f8d2e7b4058b25564fbff81b311caac46262c25234dbee9d24f4d282f8c5",
+          "legacyBytes": 55829,
+          "legacySha256": "7fcfa53402ea157d27b738e3364d1a39aaebc9345a1b54f0af668045f7867aad"
+        },
+        "wait.png": {
+          "bytes": 59298,
+          "sha256": "a6424ff929b550dd043dc883ba1acf342d239a8fbb602abe4301245879582c4d",
+          "legacyBytes": 59568,
+          "legacySha256": "fb107219bfb2528c303943737673a85f5acd893057a33504d1726c62c446184e"
+        },
+        "avatar.png": {
+          "bytes": 456892,
+          "sha256": "3629771a3fbc9c581b0a183545842a854cb8672ae0c7cc6021c4d08566f28ec1",
+          "legacyBytes": 521100,
+          "legacySha256": "dc31fb1ada29f274a23e718fdf6c4e787d56df47e0a3cbf599c353c1c16b2e19"
+        }
+      }
+    },
+    "sakura-dancer": {
+      "name": "sakura-dancer.json.gz",
+      "revision": 3,
+      "bytes": 1435475,
+      "sha256": "e974ab9c23f7465e84e3628b6f907e4e65e934ae05c5547f32991566133794f4",
+      "files": {
+        "happy.png": {
+          "bytes": 50255,
+          "sha256": "ae21659acb5544f1120bf54c0083ca6afef49d6c970845a183cd127930a3d34b",
+          "legacyBytes": 50667,
+          "legacySha256": "fe81b47b54b9ec0735276ade1ec6b7d4651be44b7da7abde94e2f5bfc9553ac5"
+        },
+        "agree.png": {
+          "bytes": 47561,
+          "sha256": "525406d07cd7a926e44942c44560ce3f66e4d1575042c3019345c715d20711bc",
+          "legacyBytes": 47996,
+          "legacySha256": "23e813c9705abba780e3e1f02f848ddbb0107fd43da49e77caba076914ae7e1a"
+        },
+        "love.png": {
+          "bytes": 55663,
+          "sha256": "584b8cbac8d6b18af3b4d726c33f1ed145e59e86257db66caf3be1c4c7f16ea5",
+          "legacyBytes": 56054,
+          "legacySha256": "b0ced5853294b0c994b977994c2d618b593fd2075e0d538e918043f05c159402"
+        },
+        "think.png": {
+          "bytes": 49932,
+          "sha256": "733af0019bb1d141ec15bbef361a326f6f722e9b51516d7905a9b1a97a571110",
+          "legacyBytes": 50235,
+          "legacySha256": "614b30a3fdf80ef673be7e3a5777821e4f0bb5d8f398e4601107978bb81c00f9"
+        },
+        "inspect.png": {
+          "bytes": 49953,
+          "sha256": "16ef77a760b1a19f327b73e062922913009218d9dc11c210be123795843548e3",
+          "legacyBytes": 50400,
+          "legacySha256": "059472ff6bd872d35ff5a565992e0788ae2be3a58c1cfeb5f9a87021bfb85069"
+        },
+        "working.png": {
+          "bytes": 57294,
+          "sha256": "647a54fe01f3ea1a5af24e11c4a3a2176586befc484b917a31bd678e990019d3",
+          "legacyBytes": 57735,
+          "legacySha256": "45ed9018017a59519af96f5ebe1ff35931d8009504935e4ef2af1db23be5a1f6"
+        },
+        "done.png": {
+          "bytes": 59289,
+          "sha256": "dc13f3309e3cd6f806b6a0c336d12090e6775e053925fb25e82bae5e7f299fd4",
+          "legacyBytes": 59678,
+          "legacySha256": "d87291d28a0fb39de64a36c9db61c68aa46b2c395490ac6146099e152f1476b2"
+        },
+        "surprise.png": {
+          "bytes": 49926,
+          "sha256": "20117adf9afd953f7eb3d7ffffab8aa8f1a93a57aac2c4ecbc15fb88fe2e9ade",
+          "legacyBytes": 50406,
+          "legacySha256": "0348553fa9617272aad610b4b87f9ad07f3c0f4c240b6028355d2d62a5868403"
+        },
+        "laugh.png": {
+          "bytes": 53353,
+          "sha256": "1531a9f5aac37af766726302e3bcec498e741520dca342a17b8eef5a5e6660e7",
+          "legacyBytes": 53767,
+          "legacySha256": "d1de02bab3d47f5a9a1c62f5910ea179b78409851373404d221e9c6b6761b872"
+        },
+        "cheer.png": {
+          "bytes": 59764,
+          "sha256": "7c4b01e2af27a8505de5d6f14dedf6d53b290deb1f30e8b01d43b416be82b56a",
+          "legacyBytes": 60366,
+          "legacySha256": "904063e5d78169ff4416ed5eef4daeff7c52324c82a62e76d2a23bf5cd11259b"
+        },
+        "worry.png": {
+          "bytes": 49197,
+          "sha256": "f0ceb5132b49f8a02dc9f06fa9b2f8a2f435c4d2bc64d64855f1f857f11f3df3",
+          "legacyBytes": 49451,
+          "legacySha256": "e86274516611ac20cf6101d9f0cc2deed3d2f8043f1858529c79989f98e62729"
+        },
+        "no.png": {
+          "bytes": 51700,
+          "sha256": "de72673d4bfd344d52d1395c8888996e7565e00cf31dbd7eb0537737527c57cb",
+          "legacyBytes": 52098,
+          "legacySha256": "c88be00dc2bbd0c18a0be3c47c77ceebd2a0c8ae3285a9f1d73b1433767f45aa"
+        },
+        "error.png": {
+          "bytes": 58456,
+          "sha256": "ba7554ffab7dbec45e892acf3cdcfc134915d50b2abd8afbf7664d4348b0e3a8",
+          "legacyBytes": 58913,
+          "legacySha256": "809ce9465271254fb2cda974104ae7ebc998de35d3fccbb1179a5ba33f186f07"
+        },
+        "sad.png": {
+          "bytes": 48019,
+          "sha256": "84b23c46e7655a724bfa4c0cadd7bac75c6f81e9c0b30b293826a1c882e7c4b3",
+          "legacyBytes": 48428,
+          "legacySha256": "3f1b7e8a469b75c679fa3ca455772c9f054eb071ca69eef1b251ca3a3fe94f89"
+        },
+        "sorry.png": {
+          "bytes": 49008,
+          "sha256": "f4aa9970e2b3f263b3dfb03747da04e5ce72db614e7baea84117fda962e35b09",
+          "legacyBytes": 49495,
+          "legacySha256": "a7f68b2b12638d35a1956631fda287a0f01118ab4d81b8fba9b4737910b89841"
+        },
+        "sleep.png": {
+          "bytes": 48974,
+          "sha256": "cf2c8e840cd19855378f078bfe4270bc26f10e6972a015fb9ebbd0d06b060590",
+          "legacyBytes": 49619,
+          "legacySha256": "325ab1f887a07202272fc5f83fc93d6662ef9694c007d470d97cabb05fa918d4"
+        },
+        "idea.png": {
+          "bytes": 61278,
+          "sha256": "adf09a0a2dfdd4ed27a8295ab9df565911e3ab3c5b07d93b8eb7e3ff2373cea6",
+          "legacyBytes": 61769,
+          "legacySha256": "440d751c361420c03af1415a1d5e77409da8385d1dd415945a10e667ae3fde89"
+        },
+        "wait.png": {
+          "bytes": 44710,
+          "sha256": "37a406476418e241953162be38e0fae705da7d9d389ba1ccbdd9c048f3a04b32",
+          "legacyBytes": 45005,
+          "legacySha256": "a02c8d555365c697ad5be0236c1e9c896f0daa02097016a68bb4de9e1e4aaafe"
+        },
+        "avatar.png": {
+          "bytes": 449197,
+          "sha256": "61f18158eb219d18fdcaf305b5feb5f5e2874e57ea17596bf5e0a1c1cf64edb3",
+          "legacyBytes": 507607,
+          "legacySha256": "c299399d4b9d19002adbf5bc7c8b6fd31a7d4d0885af10c56ca536e57f7639de"
+        }
+      }
+    },
+    "lime-mechanic": {
+      "name": "lime-mechanic.json.gz",
+      "revision": 3,
+      "bytes": 1450181,
+      "sha256": "e6cd4a00fdbdc858a4e309e6e64d3b3079d0dd7a2251caebdf1af1a50d3883fd",
+      "files": {
+        "happy.png": {
+          "bytes": 53191,
+          "sha256": "d3002bc2d197de67a6be5affe8d2408cf00e0192390400900fb67e84332d5aed",
+          "legacyBytes": 53520,
+          "legacySha256": "88801cf343ecd2b86176a388c66d15626da6bf1489a6331e1d1637d0e6a5ccae"
+        },
+        "agree.png": {
+          "bytes": 47979,
+          "sha256": "37587f623b9b17f457779f0b780405a5a9ccb6907eb07d9056533dd52458869b",
+          "legacyBytes": 48384,
+          "legacySha256": "b5bbf1492e7752e3b30cfd8548c5423133e8c8e78fcdf7a100aa7d6035f86e3d"
+        },
+        "love.png": {
+          "bytes": 46974,
+          "sha256": "05fcf8808145f8475451c5e2a8523b40d93b70afed2b15b6bfcb5aa6fdcde1ac",
+          "legacyBytes": 47366,
+          "legacySha256": "d87a2760eda727785fc649685d61f296ffd18b2feb87211a91e394057c76bfa5"
+        },
+        "think.png": {
+          "bytes": 54204,
+          "sha256": "683954ddad78885bb5948be87686476f268c649425b9f23071a0ba6f0013cb60",
+          "legacyBytes": 54822,
+          "legacySha256": "33f28ccd1a5d9bb316d501e72347de4ae4b96a869f69f5a0be9f7f19471965e0"
+        },
+        "inspect.png": {
+          "bytes": 54618,
+          "sha256": "a4e4de80621f250f260df82abd6db986138bdd5ba2b66f0b33976d3a4cfff8d7",
+          "legacyBytes": 54834,
+          "legacySha256": "ee023b3ea87020bfba1d3f1ed6d2f55d6b1337263b8927f768e74fabb66b9516"
+        },
+        "working.png": {
+          "bytes": 50343,
+          "sha256": "c082cf7bf4eaef867e172784983218e233648a099fe598524aba61b1d9b0c503",
+          "legacyBytes": 50691,
+          "legacySha256": "ad3c7dcaed008b945ae23a4e42947c82a09e0f2f8746495ba1fd62568a0c7b58"
+        },
+        "done.png": {
+          "bytes": 53403,
+          "sha256": "7b5cd2b31d14a7be01218b283fb0c52ece66c32182021960580b2a403021b76a",
+          "legacyBytes": 53968,
+          "legacySha256": "26eb7f7ca7a886e37e1be1779d76ca22b241a5188297be2f921876efe019f3cd"
+        },
+        "surprise.png": {
+          "bytes": 57869,
+          "sha256": "b5fdcd445666b20fe8e0872efc4c92de7adc4c2d0adb8b2ee8fcd6894dde479d",
+          "legacyBytes": 58407,
+          "legacySha256": "ee01a9839bf278091223bf92f16ddc57a99a78e21b8b0cfdb44c58beb8084cfb"
+        },
+        "laugh.png": {
+          "bytes": 53631,
+          "sha256": "771551bf81c658066d2694c8ba4bb24bbaf9359b290a40dd637c08bddfc10fd5",
+          "legacyBytes": 54004,
+          "legacySha256": "e73d34fb84e28ddefc33b271c77eb5ab989f557b373ebdc0cced50ae16fe23b5"
+        },
+        "cheer.png": {
+          "bytes": 51964,
+          "sha256": "9b53111288167228197b90a7c4d75d8c5e9f6e9662d3730d4d9000d163c7313c",
+          "legacyBytes": 52310,
+          "legacySha256": "49dc0d287bee3c9f712d03b564938779a297bc5b89a236ed94b3cc3aabbc1b2e"
+        },
+        "worry.png": {
+          "bytes": 49564,
+          "sha256": "69b16e91d6b40ee13ba9ca4d32442d71be0f25f791ce57f68e88b5d693e310c0",
+          "legacyBytes": 49917,
+          "legacySha256": "94c5daaef825a8aa94f44f7a1280b0f545888245d32c5408b0fb936a399989b3"
+        },
+        "no.png": {
+          "bytes": 50486,
+          "sha256": "26ffaf7c601eefd35c33b6e9c32da784a5cbfee3e550e11e9589ee966dc86154",
+          "legacyBytes": 50878,
+          "legacySha256": "8bf8fb064b9233644ad03b82dcb162ae4fc4b2d85d3803533a3aa58d3bfc2412"
+        },
+        "error.png": {
+          "bytes": 61816,
+          "sha256": "4c8676a873dff2e6aed04a7a6511704aeb88b3d3e46050cd3e805d89397b9047",
+          "legacyBytes": 62572,
+          "legacySha256": "abe06530f1581cf84f37618e917b3e96d2e88709c9a3acd8355127ed242cb35b"
+        },
+        "sad.png": {
+          "bytes": 49727,
+          "sha256": "82ce301acbd84e7610c1e2dcef2cd41c45a3843187cdd861afff584aea4669b7",
+          "legacyBytes": 50132,
+          "legacySha256": "af409710ff118132a68ddf504f37be8b50417c9056c8f71be57d974c0789a47c"
+        },
+        "sorry.png": {
+          "bytes": 48902,
+          "sha256": "bef51b5a4a0da86530c282d8f402fb85ab16aa2df2b23c3b7594a2db030743f4",
+          "legacyBytes": 49309,
+          "legacySha256": "b0ac6d18ce135567c1d4534e51d35c35475ebc6374ccaff844f11705704cf3d0"
+        },
+        "sleep.png": {
+          "bytes": 51151,
+          "sha256": "84418203a9705f9b760600ff79933d8f80e6bb0ca4217aa44eb9d5458eba15d4",
+          "legacyBytes": 51641,
+          "legacySha256": "9d9fb3552c71ecc8734630183c05a1449dbfccee994b05aae112519ea9f31ae6"
+        },
+        "idea.png": {
+          "bytes": 61320,
+          "sha256": "4b18e703847b39ba0b3700868d92d9ef60652963ac4ae52865b039ada89427dd",
+          "legacyBytes": 61817,
+          "legacySha256": "7dda26d88213ee8750b4881cd9e741cdeb7d82049a692d874bd77d9f49a02696"
+        },
+        "wait.png": {
+          "bytes": 59054,
+          "sha256": "9fc44f9023ef30b5ab27f1353c60bfec9a6553248da16b0688aebbfbba76c3e7",
+          "legacyBytes": 59467,
+          "legacySha256": "3569b90aea277215a926f77004a4bc83b02bbb0b95aa1915b89b8922ce3db651"
+        },
+        "avatar.png": {
+          "bytes": 451639,
+          "sha256": "f98a90da13294033669a6903a06e145bc6559078789a048f5efe82e6203b25e8",
+          "legacyBytes": 510944,
+          "legacySha256": "bbf4064deea0ce1e6a5c7bb088a735655758400d25d792b05859b3d623ff46a4"
+        }
+      }
+    },
+    "crimson-jester": {
+      "name": "crimson-jester.json.gz",
+      "revision": 3,
+      "bytes": 1277930,
+      "sha256": "57b12fbeb6170d8cf9f8752cf083011a4259b7aa01be92c475d2344f9e016d0f",
+      "files": {
+        "happy.png": {
+          "bytes": 45130,
+          "sha256": "0486cee12d6fb770902853416d7581af41903200958ce2d92d43b4d6307377b8",
+          "legacyBytes": 45608,
+          "legacySha256": "bf640d86d3844b5dfe0af63fef6a1880bd64b4bb87ec93ea98a237ff70a02f1d"
+        },
+        "agree.png": {
+          "bytes": 45275,
+          "sha256": "5ac9068faf4b96e36e5c78f85cd855367f033138ffe1a811552469141dd3daeb",
+          "legacyBytes": 45702,
+          "legacySha256": "e251bf191e39b2c5316854454c7e838de9b4748083ecb28b6172ba24f2e0ea78"
+        },
+        "love.png": {
+          "bytes": 46220,
+          "sha256": "82bdb331d4ee490a51d533868e5b3256cedd93c411c466ca48c7943d5c316d06",
+          "legacyBytes": 46792,
+          "legacySha256": "1eee2aac2ad863f786f107aa62392497ea6ee6727151582099b45575b9fffa22"
+        },
+        "think.png": {
+          "bytes": 44627,
+          "sha256": "b901b64ac275adad6af1640b9689b3a286a7a0d45576c05e762ce6b8a483a97d",
+          "legacyBytes": 45143,
+          "legacySha256": "c44d1778bfe9838df22692bc822d73720719674a965df38c4866bd8bbefff513"
+        },
+        "inspect.png": {
+          "bytes": 50350,
+          "sha256": "ee114a4c22cb83d53d1482c5864139c9f80b93a8bdefc82da4bbe794119f0651",
+          "legacyBytes": 50802,
+          "legacySha256": "0951e5a29a906122ddc3c817ec84d1d0025b86fcf5e7c83afbdc0d0c8d0226c5"
+        },
+        "working.png": {
+          "bytes": 42897,
+          "sha256": "bf151cc230b9949680e48cd7097cea92210f61bfef4561dc978f6d9c1b945582",
+          "legacyBytes": 43451,
+          "legacySha256": "c4400e48e8e45a98029ab43db97ae99870db040f9a788653a879039bb750d1be"
+        },
+        "done.png": {
+          "bytes": 51876,
+          "sha256": "bc586246d5162d0a1532ffaf021d4253d3d8519432a12e06803c7f806b363c60",
+          "legacyBytes": 52552,
+          "legacySha256": "6d8ff128b72d7ff9b5dfdeb92d6182b1f4141e253877a55b9ae2ded3dd58b19a"
+        },
+        "surprise.png": {
+          "bytes": 48563,
+          "sha256": "22189dadc8a443270100357db9cecb612805fe38ce66594c2f008e9e7bced19b",
+          "legacyBytes": 49010,
+          "legacySha256": "bf449889a2b43bba75e879fea9e0b21123dda18088b6ce9827b8e9d07c3a795a"
+        },
+        "laugh.png": {
+          "bytes": 48834,
+          "sha256": "cc2ac672f5d72c51aa52fa596e074185e3da3da15f3571c6f8cd8d22d0e77d30",
+          "legacyBytes": 49259,
+          "legacySha256": "2ce51b77bf7613926b8acdcebde0cbcfdd6477a9508b372baf134a4c31a11c70"
+        },
+        "cheer.png": {
+          "bytes": 50210,
+          "sha256": "a78f8221780fcd17217c4452970373c8640d7696b1a98d2e8c1004a9071ffe44",
+          "legacyBytes": 50818,
+          "legacySha256": "3d502ae55141b0e7b4db4c0fb59056983399643de66e7030838b6863118fdda5"
+        },
+        "worry.png": {
+          "bytes": 46787,
+          "sha256": "0f48a067c808e72e0a82f96c1675116e177c3cab866869a4f6453f1e884025cc",
+          "legacyBytes": 47304,
+          "legacySha256": "4b14378438d3cf8198b8036f3ee20007c568f4055d95ead6bc7636518f894436"
+        },
+        "no.png": {
+          "bytes": 42795,
+          "sha256": "0be4c51a787bb8e3f0804b705969951595adff5b8ad0e3e3f7b9fa332ca17290",
+          "legacyBytes": 43297,
+          "legacySha256": "96dede248853a0a978d3837585f32282bf4bbe92d8b98b9eed9a7f2a3f43b391"
+        },
+        "error.png": {
+          "bytes": 53872,
+          "sha256": "33dd17dbc21e28acbcde3e4e9178f92075873c0e384cbc42f28510577f4332f4",
+          "legacyBytes": 54632,
+          "legacySha256": "9c279475a62d095aca71c7cf2938c429faf3153df8f8f285d7c7c959a99bc183"
+        },
+        "sad.png": {
+          "bytes": 44392,
+          "sha256": "d668282e89b3f04a964289a667e3007442aa6265509cf5bed808d5bf609d0b8f",
+          "legacyBytes": 44796,
+          "legacySha256": "cddca753acfcc952c685e1257b94a5c7ffe33dee2b0cbabab82ce6a262e76753"
+        },
+        "sorry.png": {
+          "bytes": 39255,
+          "sha256": "b6deadc06b873f0511dbfc79137a2e6fd02fa414c9146b86f8830f8380b4fbc6",
+          "legacyBytes": 39599,
+          "legacySha256": "1fdd439d6021c2a70e66193c34d1024c287654844c271ffad26e455d786e4e46"
+        },
+        "sleep.png": {
+          "bytes": 49102,
+          "sha256": "2a95f350fd33f82b3eb401f4866fd220f8be99fb7e66787de88d4f817bfe7aed",
+          "legacyBytes": 49595,
+          "legacySha256": "59296d4ddc4a228946d211822b502184fc4122a5c737431eb90867e211a7401f"
+        },
+        "idea.png": {
+          "bytes": 53496,
+          "sha256": "cbc5f3f54ab7196658321deaaa051eae2379a5f846b333ebb51170677b429784",
+          "legacyBytes": 54223,
+          "legacySha256": "2b2e9fbb2c768df17deb2d8973aafc546e33401a413cad17f555b8f2fb4cd139"
+        },
+        "wait.png": {
+          "bytes": 47710,
+          "sha256": "8cd11900313a4a1ffbebbcb19a0fd63beb0aab36160a4694a424598e4c787136",
+          "legacyBytes": 48325,
+          "legacySha256": "189c6e786ea2ca00063529e4198cfa4a5c0c2b5de557a8c6d3b8740c50260a45"
+        },
+        "avatar.png": {
+          "bytes": 389978,
+          "sha256": "ff5372c1f7c28564a39da60e7bf19a23666add879e5df6b733242b1abc2e4049",
+          "legacyBytes": 447732,
+          "legacySha256": "6b1858f9396a4940c8241a246ac760fb43455ae2d2521f111daccc48d23d5fa5"
+        }
+      }
+    },
+    "cyan-android": {
+      "name": "cyan-android.json.gz",
+      "revision": 3,
+      "bytes": 1254260,
+      "sha256": "e04126c4b4f55d9299e076b449f68ad3fe5a1020b56d8bc5202020dfe16e6901",
+      "files": {
+        "happy.png": {
+          "bytes": 46816,
+          "sha256": "f0fd2dc5fde9cbbeb32750ff93514f0d68bea699c528ba807d71fcd3b0e916fb",
+          "legacyBytes": 47701,
+          "legacySha256": "2efd36245dd2bf201d46e158ed533a5e4e1f873b14af6671b5e572af90c69152"
+        },
+        "agree.png": {
+          "bytes": 46105,
+          "sha256": "d224ca1d6c9f00f5570b0e7e933669f6fea91b913a62318b64609866d2c17910",
+          "legacyBytes": 46988,
+          "legacySha256": "3b49e4ac75bfbcc6337ac8b6a9bdeabb16871b08b7229e29efdb1c55fee94f9d"
+        },
+        "love.png": {
+          "bytes": 45533,
+          "sha256": "184e32be4d580940c45993aca17356bdd7608b76699257519ae54fb92356f726",
+          "legacyBytes": 46359,
+          "legacySha256": "5ada5f925f74636b9c7792001489029e127a0e4609371f87f0585a6199048bac"
+        },
+        "think.png": {
+          "bytes": 43480,
+          "sha256": "e559900a6c3b31b6ce66c06a4db15401e3a510601f68b0661618609d14dfdb67",
+          "legacyBytes": 44514,
+          "legacySha256": "c52f62b8a04cf189fc7c4eeabf1aef05769083d1cba44c02c6ca6019b43422ef"
+        },
+        "inspect.png": {
+          "bytes": 47105,
+          "sha256": "065287075bd15864792392b8c586ff18c7769d72445b12dc2844bedec4ca3085",
+          "legacyBytes": 48055,
+          "legacySha256": "5eabe6a699db98b52ca2bb649bdbe14cc9cf355379c824dc630e78708f513dde"
+        },
+        "working.png": {
+          "bytes": 45429,
+          "sha256": "111cd9783b4c02e17190aefa46403e7fa602284b36901837d66fdf9c4eb8e604",
+          "legacyBytes": 46385,
+          "legacySha256": "58ffe29458c9f914b27ddecf29ce7145c1edde395d5f5658c4dc1763887c93e3"
+        },
+        "done.png": {
+          "bytes": 46120,
+          "sha256": "4c7025b246d26a94225f3542bbe4ecae27f3d668e3f233b95dda78e27afba076",
+          "legacyBytes": 46978,
+          "legacySha256": "f396416cd5b94f5e68d158715de5dbf3b1a911886dbca776cc220a02b635538e"
+        },
+        "surprise.png": {
+          "bytes": 46381,
+          "sha256": "7e9a7f5e583cde7ddce4676f65f41fe5434d5a7f2466b8aba4fa917c4fba3b9d",
+          "legacyBytes": 47240,
+          "legacySha256": "fd37d5b0a8ebd977fd9aa0fb709d51aa89b837bef53f1c4d41fac4a158f7d879"
+        },
+        "laugh.png": {
+          "bytes": 46836,
+          "sha256": "1dfb1068f993a53ba42e730bcda73bf35accd6539563c4ea901aa8249302a0f4",
+          "legacyBytes": 47590,
+          "legacySha256": "f11676adf94284ae4537e7d73da9ff08fb6776bd2df74e7d1f8da9a08927f24b"
+        },
+        "cheer.png": {
+          "bytes": 49495,
+          "sha256": "cc95cf99207c18d52769e59d486be9670e29dcef42dffe5c615dff13d0f3298b",
+          "legacyBytes": 50607,
+          "legacySha256": "89ef2cea967941c2a82e8603a5ed06c82383574b2f2598e1116e78f5d744862e"
+        },
+        "worry.png": {
+          "bytes": 45250,
+          "sha256": "ad1c1dbed69cf2ee01041db7880e68b231c8f6d9379091bd74b55f9f96deb581",
+          "legacyBytes": 46005,
+          "legacySha256": "a68ac020f30a131e276fbf5b64c50e54dac70d7cbf1afbf9769720d1c24d8eec"
+        },
+        "no.png": {
+          "bytes": 43736,
+          "sha256": "2be6d933c0950c24985240b91a04c8385a076e7c25aef67dc7b3c87cbbe2b342",
+          "legacyBytes": 44508,
+          "legacySha256": "27ff265cbc626a44eb1108a94953e9e115763cd53e5014b17e2bb8eb7f098985"
+        },
+        "error.png": {
+          "bytes": 50785,
+          "sha256": "52d935f1a9824877dab507eb7bdbf409a19a688ed4eed34f064bf4686e8baf78",
+          "legacyBytes": 51904,
+          "legacySha256": "5803ff259e32249c3db1490ef31d40ec5c76cf4ccb2809b5bab885b280d55e8d"
+        },
+        "sad.png": {
+          "bytes": 42130,
+          "sha256": "fa901d6b7c0cdab1addf88f639e53e9835e61a236b15bac3c7e12ced743504c7",
+          "legacyBytes": 42886,
+          "legacySha256": "eb3acfa86af25260d2b01cc4252f86ba506eba80fcb21b60a96ddcbe5c65bc4f"
+        },
+        "sorry.png": {
+          "bytes": 38881,
+          "sha256": "f094cb6c5b81ffae068d9c793a8580280b8a0ad847bb7e2424b8eb0e0dfb7a0a",
+          "legacyBytes": 39648,
+          "legacySha256": "5e4c0051da86ba1c5aef2cca021440ae2a75c82c7e34847734bb9f872e69fcd0"
+        },
+        "sleep.png": {
+          "bytes": 49958,
+          "sha256": "196c3dcefef564d0cacdcd1166c5acabedc0c62d09b18d286ea1ae441359443c",
+          "legacyBytes": 51096,
+          "legacySha256": "6dc1c2078cc55af71a4a18d1a2d3885a9a9b7f06642fa87807d3ae61552abe2a"
+        },
+        "idea.png": {
+          "bytes": 53943,
+          "sha256": "362613057697a1fa94c3993377d8b9952ea796a7a4e4ceb0d04d55e7c086467b",
+          "legacyBytes": 54901,
+          "legacySha256": "ba35dd07caa6bd16590720c3e7fff6905bfd0b27b5a2a4f790cee7fa2042c126"
+        },
+        "wait.png": {
+          "bytes": 45550,
+          "sha256": "ed20511ce400aff341e96f0bc83448a40597cfdafb9a402c432be6a01e066ce5",
+          "legacyBytes": 46382,
+          "legacySha256": "c7cd36d961d23563833231d9b892a9910b3637f1a09c66844ddc01caa628db2b"
+        },
+        "avatar.png": {
+          "bytes": 384011,
+          "sha256": "20b1373fea8a113ea2c2707429d67033459c09478088579188164d68bf572ed5",
+          "legacyBytes": 440209,
+          "legacySha256": "5ae2bb69a15ef378ff1839de99c916721acc411629b8aa4089c2470919888640"
+        }
+      }
+    }
+  }
+}

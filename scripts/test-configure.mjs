@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const packArgs=process.env.ANIME_BOT_EMOTES_TEST_PACK_DIR?['--pack-dir',process.env.ANIME_BOT_EMOTES_TEST_PACK_DIR]:[];
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cute-emotes-test-'));
 // Exercise the actual installed-bundle pointer with an isolated profile.
 const profile=path.join(temp,'profile');
@@ -24,7 +25,7 @@ const f=path.join(bot,'SOUL.md');
 const original='# Test bot\r\n\r\nExisting instructions.\r\n';
 fs.writeFileSync(f,original);
 function run(...args){
- const r=spawnSync(process.execPath,[path.join(root,'scripts','configure-bot.mjs'),'--bots-root',temp,'--bot','test-bot',...args],{encoding:'utf8'});
+ const r=spawnSync(process.execPath,[path.join(root,'scripts','configure-bot.mjs'),'--bots-root',temp,'--bot','test-bot',...packArgs,...args],{encoding:'utf8'});
  assert.equal(r.status,0,r.stderr);
 }
 run('--theme','anime-mint','--dry-run');
@@ -56,7 +57,7 @@ const peerOriginal='# Peer bot\n\nIndependent reviewer role.\n';
 fs.writeFileSync(pf,peerOriginal);
 const catalog=JSON.parse(fs.readFileSync(path.join(root,'emotes.json'),'utf8'));
 const invoke=(id,...args)=>{
- const r=spawnSync(process.execPath,[path.join(root,'scripts','configure-bot.mjs'),'--bots-root',temp,'--bot',id,...args],{encoding:'utf8'});
+ const r=spawnSync(process.execPath,[path.join(root,'scripts','configure-bot.mjs'),'--bots-root',temp,'--bot',id,...packArgs,...args],{encoding:'utf8'});
  assert.equal(r.status,0,r.stderr);
 };
 invoke('test-bot','--character','anime-brown');
