@@ -16,7 +16,13 @@ Give your Orca bots a little personality with anime-style avatars, expressive ch
 
 ## Screenshots
 
-The following screenshots are rendered from the shipping English plugin panel, using a fictional bot and bundled character assets.
+The live Orca group chat below uses three different bot avatars and matching emotion stickers (Cheer, Surprised, and Idea). It was captured in a dedicated fictional English demo; unrelated conversations and workspaces are excluded. The character picker is also captured from the live Orca plugin panel. The setup and expression previews are rendered from the shipping English panel.
+
+### Live group chat in Orca
+
+<img src="docs/screenshots/live-demo-chat.jpg" alt="Real Orca group chat: Sol encourages, Claude reacts with surprise, and Astra shares an idea, each with a distinct anime avatar and emotion sticker" width="700">
+
+### Character selection and emotion preview
 
 <table>
 <tr>
