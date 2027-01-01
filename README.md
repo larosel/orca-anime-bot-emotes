@@ -2,7 +2,7 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-2.0.0-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-2.0.1-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
@@ -92,6 +92,10 @@ orca plugin test .
 
 Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Android group-chat sticker rendering was verified in the live demo shown above; other mobile platforms have not been verified.
 
-## Notes
+## License
 
-The plugin is distributed through this repository. Catalog listing is separate from repository publication.
+[MIT](LICENSE). The original plugin code, character artwork and stickers in this repository may be used, modified and redistributed under the MIT License. Orca and other third-party product names and marks remain the property of their respective owners; the screenshots depict the actual Orca interface.
+
+## Distribution
+
+Install directly from this repository or via the Orca Community catalog once the listing is available. This is an independent community plugin, not an official Orca release.

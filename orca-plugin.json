@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "anime-bot-emotes",
   "name": "Anime Bot Emotes",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "32 anime characters, 576 emotion stickers, dedicated avatars and personalities. English/Korean UI.",
   "engines": {
     "orca": ">=1.4.248"
@@ -19,5 +19,24 @@
       }
     ]
   },
-  "repository": "https://github.com/larosel/orca-anime-bot-emotes"
+  "repository": "https://github.com/larosel/orca-anime-bot-emotes",
+  "license": "MIT",
+  "author": {
+    "name": "larosel"
+  },
+  "icon": "docs/catalog/icon.webp",
+  "cover": {
+    "path": "docs/catalog/cover.jpg",
+    "alt": "Four bundled anime bot portraits paired with their emotion stickers, with the Anime Bot Emotes title and features."
+  },
+  "screenshots": [
+    {
+      "path": "docs/catalog/desktop.jpg",
+      "alt": "Actual English Orca desktop conversation with three bots and the 32-character picker."
+    },
+    {
+      "path": "docs/catalog/mobile.jpg",
+      "alt": "Actual desktop and Android mobile screenshots of the same demo group chat."
+    }
+  ]
 }
