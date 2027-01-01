@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
-  "id": "cute-emotes",
+  "id": "anime-bot-emotes",
   "name": "Anime Bot Emotes",
-  "version": "1.9.2",
+  "version": "2.0.0",
   "description": "32 anime characters, 576 emotion stickers, dedicated avatars and personalities. English/Korean UI.",
   "engines": {
     "orca": ">=1.4.248"
@@ -12,7 +12,7 @@
   "contributes": {
     "panels": [
       {
-        "id": "cute-emotes",
+        "id": "anime-bot-emotes",
         "title": "Anime Bot Emotes",
         "icon": "blocks",
         "entry": "panel/index.html"

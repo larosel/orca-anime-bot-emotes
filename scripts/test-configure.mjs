@@ -8,7 +8,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cute-emotes-test-'));
 // Exercise the actual installed-bundle pointer with an isolated profile.
 const profile=path.join(temp,'profile');
-const guideRoot=path.join(profile,'plugins','local.cute-emotes');
+const guideRoot=path.join(profile,'plugins','local.anime-bot-emotes');
 const guidePath=path.join(guideRoot,'current');
 const firstHash='a'.repeat(64), secondHash='b'.repeat(64);
 const guide=fs.readFileSync(path.join(root,'GUIDELINES.md'),'utf8');
@@ -141,7 +141,7 @@ for(const added of catalog.themes.slice(20)){
 console.log('PASS: twelve added characters configure independently with shared personalities.');
 
 // Verify the public Git install key using a realistic isolated installation.
-const publicRoot=path.join(profile,'plugins','larosel.cute-emotes');
+const publicRoot=path.join(profile,'plugins','larosel.anime-bot-emotes');
 fs.mkdirSync(path.join(publicRoot,firstHash),{recursive:true});
 fs.writeFileSync(path.join(publicRoot,firstHash,'GUIDELINES.md'),guide);
 fs.writeFileSync(path.join(publicRoot,'current'),firstHash);
@@ -159,3 +159,16 @@ invoke('test-bot','--character','rose-princess');
 assert.ok(fs.readFileSync(f,'utf8').includes('.cute-emotes-assets-v4/assets/rose-princess/happy.png'));
 assert.deepEqual(fs.readFileSync(historic),prior);
 console.log('PASS: v4 artwork uses its own stable path, v3 chat history preserved.');
+
+// Migration from old plugin ID: preserve original role and character; replace only managed block.
+const legacyGuide=path.join(profile,'plugins','local.cute-emotes').replaceAll('\\','/');
+const legacyBlock=['<!-- cute-emotes:begin -->','Old pointer: '+legacyGuide+'/current','- Done: ![Done](<'+temp.replaceAll('\\','/')+'/.cute-emotes-assets-v3/assets/anime-plum/done.png>)','<!-- cute-emotes:end -->'].join('\n');
+fs.writeFileSync(pf,peerOriginal+'\n'+legacyBlock+'\n');
+invoke('peer-bot');
+const migrated=fs.readFileSync(pf,'utf8');
+assert.ok(migrated.startsWith(peerOriginal));
+assert.ok(migrated.includes(publicRoot.replaceAll('\\','/')+'/current'));
+assert.ok(migrated.includes('Selected character ID: anime-plum'));
+assert.equal((migrated.match(/cute-emotes:begin/g)||[]).length,1);
+assert.ok(!migrated.includes(legacyGuide+'/current'));
+console.log('PASS: old plugin identity migrates without changing role or character.');

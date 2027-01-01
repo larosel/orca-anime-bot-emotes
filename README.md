@@ -2,7 +2,7 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-1.9.2-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-2.0.0-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
@@ -75,7 +75,7 @@ The shared English `GUIDELINES.md` defines style, debate, collaboration and indi
 
 The panel is sandboxed UI only. The copied setup request explicitly invokes a local script under the agent's ordinary approval process; profile upload uses the authenticated local Orca runtime. The plugin neither needs Trusted Worker nor grants extra capabilities.
 
-Git installs use the plugin key `larosel.cute-emotes`; folder installs use `local.cute-emotes`. The configuration script detects the installed bundle and uses the matching data directory. The public version preserves the original internal ID for compatibility. Direct commands in the panel are currently written for PowerShell; other platforms have not been fully verified.
+Git installs use the plugin key `larosel.anime-bot-emotes`; folder installs use `local.anime-bot-emotes`. The configuration script detects the installed bundle and uses the matching data directory. Starting with v2.0.0, the plugin ID is `anime-bot-emotes`. If upgrading from the old `cute-emotes` plugin, install the new plugin, reapply each existing bot (omit the character selection in the CLI to keep its assigned character), then disable the old plugin. Do not delete its old data directory while you need historical chat images. Existing managed instruction markers are intentionally recognized for migration. Direct commands in the panel are currently written for PowerShell; other platforms have not been fully verified.
 
 ## Development
 
