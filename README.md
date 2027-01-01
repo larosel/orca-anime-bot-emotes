@@ -2,7 +2,7 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-2.0.2-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-2.0.3-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
