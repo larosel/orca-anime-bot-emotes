@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 2,
+  "id": "cute-emotes",
+  "name": "Anime Bot Emotes",
+  "version": "1.8.1",
+  "description": "30 anime characters, 540 emotion stickers, dedicated avatars and personalities. English/Korean UI.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "cute-emotes",
+        "title": "Anime Bot Emotes",
+        "icon": "blocks",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "repository": "https://github.com/larosel/anime-bot-emotes"
+}

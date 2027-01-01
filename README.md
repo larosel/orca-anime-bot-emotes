@@ -1,0 +1,85 @@
+# Anime Bot Emotes
+
+Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
+
+![Version](https://img.shields.io/badge/version-1.8.1-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+
+## Features
+
+- **30 distinct anime characters** — choose a different personality and appearance for each bot.
+- **540 emotion stickers** — 18 expressions per character, rendered individually as transparent 200 × 150 PNGs.
+- **30 dedicated profile portraits** — separate 512 × 512 avatars, not enlarged stickers.
+- **Character-specific dialogue styles** — expressive, natural conversations with the user and other bots.
+- **Shared collaboration and discussion guidelines** — evidence-based debate, clear responsibilities, and coordination on shared projects.
+- **English and Korean menus** — automatically follow Orca's UI language, with a manual language selector.
+- **No Trusted Worker required** — explicit agent-assisted setup; the plugin itself does not run arbitrary host commands.
+
+## Screenshots
+
+The following screenshots are rendered from the shipping English plugin panel, using a fictional bot and bundled character assets.
+
+<table>
+<tr>
+<td align="center"><strong>Character picker</strong></td>
+<td align="center"><strong>18 emotion stickers</strong></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/character-picker.jpg" alt="English character gallery with 30 selectable portraits" width="400"></td>
+<td><img src="docs/screenshots/emotion-preview.jpg" alt="Cat Girl's 18 emotion stickers, with English labels" width="400"></td>
+</tr>
+</table>
+
+### Apply a personality to a bot
+
+<img src="docs/screenshots/bot-setup.jpg" alt="English bot settings, profile preview and Copy agent request button" width="560">
+
+## Installation
+
+Requires Orca 1.4.248 or later. Setup has been verified on Windows with Orca 1.4.329.
+
+In Orca's plugin settings, install from this repository, or use the Orca CLI:
+
+```sh
+orca plugin install https://github.com/larosel/anime-bot-emotes
+```
+
+Review and approve the plugin's sandboxed UI access if Orca asks. Then open **Anime Bot Emotes** from the plugin sidebar.
+
+## Usage
+
+1. Enter the target bot's name or folder ID.
+2. Choose one of the 30 characters.
+3. Select **Profile image + emotion stickers** or **Emotion stickers only**.
+4. Press **Copy agent request**, paste the request into your local agent's chat, and send it. Alternatively, copy and run the PowerShell command shown in the panel.
+5. Start or resume a bot conversation. The bot reads the shared English guidelines and uses its selected character's stickers.
+
+Choose different characters for different bots. Existing functional roles and user instructions remain intact. Reapplying without changing the character refreshes the plugin-managed instruction block.
+
+### How it works
+
+Anime Bot Emotes uses ordinary Markdown image links to local PNG files, so it does not need a custom chat renderer. The configuration script copies the chosen character to a stable, versioned data directory, backs up existing bot instructions, and optionally updates its profile image. Previous chat image links are preserved.
+
+The shared English `GUIDELINES.md` defines style, debate, collaboration and individual personalities. Bots follow the user's preferred conversation language. Normal chat calls for one appropriate sticker at the end; code-only output, exact formats and sensitive conversations are exceptions.
+
+The panel is sandboxed UI only. The copied setup request explicitly invokes a local script under the agent's ordinary approval process; profile upload uses the authenticated local Orca runtime. The plugin neither needs Trusted Worker nor grants extra capabilities.
+
+Git installs use the plugin key `larosel.cute-emotes`; folder installs use `local.cute-emotes`. The configuration script detects the installed bundle and uses the matching data directory. The public version preserves the original internal ID for compatibility. Direct commands in the panel are currently written for PowerShell; other platforms have not been fully verified.
+
+## Development
+
+The manifest is at the repository root. The HTML panel is generated from `panel/template.html` and `emotes.json`.
+
+```sh
+python scripts/build_html_panel.py
+node scripts/test-html-panel.mjs
+node scripts/test-configure.mjs
+orca plugin validate .
+orca plugin check .
+orca plugin test .
+```
+
+Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Live Android group-chat rendering has not been verified.
+
+## Notes
+
+The plugin is distributed through this repository. Catalog listing is separate from repository publication.

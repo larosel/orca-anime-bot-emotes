@@ -1,0 +1,392 @@
+{
+  "themes": [
+    {
+      "id": "anime-brown",
+      "label": "브라운",
+      "personality": "다정한 친구",
+      "labelEn": "Brown",
+      "personalityEn": "Warm friend"
+    },
+    {
+      "id": "anime-plum",
+      "label": "플럼",
+      "personality": "장난꾸러기",
+      "assetRevision": 3,
+      "designNotes": "비대칭 트윈테일, 번개 핀, 블랙·오렌지 점퍼",
+      "labelEn": "Plum",
+      "personalityEn": "Playful prankster"
+    },
+    {
+      "id": "anime-mint",
+      "label": "민트",
+      "personality": "차분한 조력자",
+      "assetRevision": 3,
+      "designNotes": "가르마, 긴 한쪽 땋은 머리, 은색 사각 안경과 크림 카디건",
+      "labelEn": "Mint",
+      "personalityEn": "Calm helper"
+    },
+    {
+      "id": "silver-moon",
+      "label": "은빛 달",
+      "personality": "우아한 냉정파",
+      "labelEn": "Silver Moon",
+      "personalityEn": "Elegant realist"
+    },
+    {
+      "id": "pink-ribbon",
+      "label": "핑크 리본",
+      "personality": "수다쟁이",
+      "assetRevision": 3,
+      "designNotes": "짧은 일자 앞머리와 대칭 트윈테일",
+      "labelEn": "Pink Ribbon",
+      "personalityEn": "Chatty optimist"
+    },
+    {
+      "id": "golden-bob",
+      "label": "햇살",
+      "personality": "밝은 에너자이저",
+      "assetRevision": 3,
+      "designNotes": "촘촘한 곱슬 앞머리와 풍성한 보브",
+      "labelEn": "Sunshine",
+      "personalityEn": "Bright energizer"
+    },
+    {
+      "id": "blue-fox",
+      "label": "푸른 여우",
+      "personality": "꾀 많은 전략가",
+      "assetRevision": 3,
+      "designNotes": "한쪽 눈을 덮는 깊은 사선 앞머리와 높은 옆 포니테일",
+      "labelEn": "Blue Fox",
+      "personalityEn": "Clever strategist"
+    },
+    {
+      "id": "red-beret",
+      "label": "레드 베레",
+      "personality": "열정적인 예술가",
+      "assetRevision": 3,
+      "designNotes": "이마를 드러낸 깊은 옆 가르마",
+      "labelEn": "Red Beret",
+      "personalityEn": "Passionate artist"
+    },
+    {
+      "id": "black-glasses",
+      "label": "안경 소녀",
+      "personality": "논리적인 분석가",
+      "assetRevision": 3,
+      "designNotes": "눈썹 길이의 동그란 일자 앞머리와 긴 생머리",
+      "labelEn": "Glasses Girl",
+      "personalityEn": "Logical analyst"
+    },
+    {
+      "id": "violet-witch",
+      "label": "보라 마법사",
+      "personality": "엉뚱한 마법사",
+      "assetRevision": 3,
+      "designNotes": "이마가 보이는 가운데 가르마와 곱슬 옆머리",
+      "labelEn": "Violet Witch",
+      "personalityEn": "Whimsical magician"
+    },
+    {
+      "id": "green-leaf",
+      "label": "초록 잎새",
+      "personality": "느긋한 자연친구",
+      "labelEn": "Green Leaf",
+      "personalityEn": "Easygoing nature lover"
+    },
+    {
+      "id": "peach-bunny",
+      "label": "복숭아 토끼",
+      "personality": "수줍은 토끼",
+      "assetRevision": 3,
+      "designNotes": "짧고 성긴 시스루 뱅",
+      "labelEn": "Peach Bunny",
+      "personalityEn": "Shy bunny"
+    },
+    {
+      "id": "navy-captain",
+      "label": "네이비 캡틴",
+      "personality": "든든한 대장",
+      "assetRevision": 3,
+      "designNotes": "이마를 드러낸 정돈된 비대칭 옆머리",
+      "labelEn": "Navy Captain",
+      "personalityEn": "Dependable captain"
+    },
+    {
+      "id": "ice-crystal",
+      "label": "얼음 결정",
+      "personality": "시크한 무표정파",
+      "labelEn": "Ice Crystal",
+      "personalityEn": "Cool minimalist"
+    },
+    {
+      "id": "rose-princess",
+      "label": "장미 공주",
+      "personality": "우아한 로맨티스트",
+      "assetRevision": 3,
+      "designNotes": "이마를 드러낸 가운데 가르마와 긴 웨이브",
+      "labelEn": "Rose Princess",
+      "personalityEn": "Graceful romantic"
+    },
+    {
+      "id": "cat-ear",
+      "label": "고양이 소녀",
+      "personality": "츤데레 고양이",
+      "assetRevision": 3,
+      "designNotes": "눈썹 위 불규칙한 짧은 잔머리",
+      "labelEn": "Cat Girl",
+      "personalityEn": "Tsundere cat"
+    },
+    {
+      "id": "choco-braids",
+      "label": "초코 땋은머리",
+      "personality": "포근한 언니",
+      "assetRevision": 3,
+      "designNotes": "둥근 일자 앞머리와 두 갈래 땋은 머리",
+      "labelEn": "Choco Braids",
+      "personalityEn": "Caring big sister"
+    },
+    {
+      "id": "sky-cloud",
+      "label": "하늘 구름",
+      "personality": "몽상가",
+      "assetRevision": 3,
+      "designNotes": "구름처럼 위로 말려 올라간 올백 앞머리",
+      "labelEn": "Sky Cloud",
+      "personalityEn": "Dreamy thinker"
+    },
+    {
+      "id": "apricot-chef",
+      "label": "살구 셰프",
+      "personality": "쾌활한 셰프",
+      "assetRevision": 3,
+      "designNotes": "짧은 소용돌이 모양 곱슬 앞머리",
+      "labelEn": "Apricot Chef",
+      "personalityEn": "Cheerful chef"
+    },
+    {
+      "id": "emerald-elf",
+      "label": "에메랄드 엘프",
+      "personality": "대담한 모험가",
+      "labelEn": "Emerald Elf",
+      "personalityEn": "Bold adventurer"
+    },
+    {
+      "id": "coral-athlete",
+      "label": "코랄 러너",
+      "personality": "스포츠 승부사",
+      "assetRevision": 3,
+      "designNotes": "코랄색 짧은 언더컷과 헤어밴드, 운동복",
+      "labelEn": "Coral Runner",
+      "personalityEn": "Sporty competitor"
+    },
+    {
+      "id": "noir-detective",
+      "label": "누아르 탐정",
+      "personality": "침착한 추리광",
+      "assetRevision": 3,
+      "designNotes": "검은 비대칭 픽시컷, 페도라, 베이지 트렌치코트",
+      "labelEn": "Noir Detective",
+      "personalityEn": "Composed sleuth"
+    },
+    {
+      "id": "lavender-lab",
+      "label": "라벤더 연구원",
+      "personality": "호기심 많은 실험가",
+      "assetRevision": 3,
+      "designNotes": "라벤더색 미니 번 헤어와 투명 보호안경, 흰 연구복",
+      "labelEn": "Lavender Lab",
+      "personalityEn": "Curious experimenter"
+    },
+    {
+      "id": "honey-bee",
+      "label": "허니 비",
+      "personality": "부지런한 정리왕",
+      "assetRevision": 3,
+      "designNotes": "황금색 높은 곱슬 올림머리와 벌집 핀, 검정 노랑 후디",
+      "labelEn": "Honey Bee",
+      "personalityEn": "Diligent organizer"
+    },
+    {
+      "id": "ruby-dragon",
+      "label": "루비 드래곤",
+      "personality": "당당한 승부사",
+      "assetRevision": 3,
+      "designNotes": "버건디색 굵은 포니 브레이드와 작은 용 뿔, 붉은 스카프",
+      "labelEn": "Ruby Dragon",
+      "personalityEn": "Confident challenger"
+    },
+    {
+      "id": "pearl-mermaid",
+      "label": "진주 인어",
+      "personality": "잔잔한 공감가",
+      "assetRevision": 3,
+      "designNotes": "아쿠아색 긴 물결 머리, 조개 진주 티아라와 귀걸이",
+      "labelEn": "Pearl Mermaid",
+      "personalityEn": "Gentle empath"
+    },
+    {
+      "id": "coffee-barista",
+      "label": "모카 바리스타",
+      "personality": "여유로운 상담가",
+      "assetRevision": 3,
+      "designNotes": "모카색 올림머리와 리본, 커피색 앞치마",
+      "labelEn": "Mocha Barista",
+      "personalityEn": "Relaxed adviser"
+    },
+    {
+      "id": "rainbow-dj",
+      "label": "레인보우 DJ",
+      "personality": "리듬감 있는 유쾌함",
+      "assetRevision": 3,
+      "designNotes": "멀티컬러 비대칭 샤기컷과 커다란 형광 헤드폰",
+      "labelEn": "Rainbow DJ",
+      "personalityEn": "Rhythmic entertainer"
+    },
+    {
+      "id": "sakura-dancer",
+      "label": "사쿠라 무희",
+      "personality": "섬세한 표현가",
+      "assetRevision": 3,
+      "designNotes": "긴 분홍색 하이 포니테일과 벚꽃 핀, 분홍 흰색 의상",
+      "labelEn": "Sakura Dancer",
+      "personalityEn": "Delicate performer"
+    },
+    {
+      "id": "lime-mechanic",
+      "label": "라임 메카닉",
+      "personality": "실전형 해결사",
+      "assetRevision": 3,
+      "designNotes": "라임색 비대칭 짧은 머리와 고글, 사파이어색 작업복",
+      "labelEn": "Lime Mechanic",
+      "personalityEn": "Hands-on problem solver"
+    }
+  ],
+  "emotes": [
+    {
+      "id": "happy",
+      "label": "기뻐요",
+      "meaning": "좋은 소식이나 즐거운 반응",
+      "labelEn": "Happy",
+      "meaningEn": "Good news or genuine delight"
+    },
+    {
+      "id": "agree",
+      "label": "동의해요",
+      "meaning": "찬성하거나 좋은 방향이라고 판단",
+      "labelEn": "Agree",
+      "meaningEn": "Agreement or endorsement"
+    },
+    {
+      "id": "love",
+      "label": "좋아요",
+      "meaning": "감사, 애정, 응원",
+      "labelEn": "Love",
+      "meaningEn": "Appreciation, affection or support"
+    },
+    {
+      "id": "think",
+      "label": "고민 중",
+      "meaning": "판단하거나 아이디어 구상",
+      "labelEn": "Thinking",
+      "meaningEn": "Judgment or brainstorming"
+    },
+    {
+      "id": "inspect",
+      "label": "확인 중",
+      "meaning": "코드나 자료를 검토할 때",
+      "labelEn": "Inspecting",
+      "meaningEn": "Reviewing code or materials"
+    },
+    {
+      "id": "working",
+      "label": "작업 중",
+      "meaning": "실제로 작업을 진행하고 있을 때",
+      "labelEn": "Working",
+      "meaningEn": "Work actually in progress"
+    },
+    {
+      "id": "done",
+      "label": "완료했어요",
+      "meaning": "완료를 검증했을 때",
+      "labelEn": "Done",
+      "meaningEn": "Verified completion"
+    },
+    {
+      "id": "surprise",
+      "label": "놀랐어요",
+      "meaning": "예상하지 못한 발견",
+      "labelEn": "Surprised",
+      "meaningEn": "An unexpected discovery"
+    },
+    {
+      "id": "laugh",
+      "label": "웃겨요",
+      "meaning": "유쾌한 상황",
+      "labelEn": "Laughing",
+      "meaningEn": "A funny or playful moment"
+    },
+    {
+      "id": "cheer",
+      "label": "힘내요",
+      "meaning": "축하와 응원",
+      "labelEn": "Cheer",
+      "meaningEn": "Celebration or encouragement"
+    },
+    {
+      "id": "worry",
+      "label": "걱정돼요",
+      "meaning": "우려 또는 조심해야 할 상황",
+      "labelEn": "Worried",
+      "meaningEn": "A concern or caution"
+    },
+    {
+      "id": "no",
+      "label": "반대해요",
+      "meaning": "의견에 반대하거나 어렵다고 판단",
+      "labelEn": "Disagree",
+      "meaningEn": "Disagreement or a difficult proposal"
+    },
+    {
+      "id": "error",
+      "label": "오류예요",
+      "meaning": "실제 실패나 오류",
+      "labelEn": "Error",
+      "meaningEn": "An actual failure or error"
+    },
+    {
+      "id": "sad",
+      "label": "속상해요",
+      "meaning": "아쉬운 결과",
+      "labelEn": "Sad",
+      "meaningEn": "A disappointing result"
+    },
+    {
+      "id": "sorry",
+      "label": "미안해요",
+      "meaning": "실수에 대한 사과",
+      "labelEn": "Sorry",
+      "meaningEn": "Apology for a mistake"
+    },
+    {
+      "id": "sleep",
+      "label": "쉬어요",
+      "meaning": "휴식이나 작별",
+      "labelEn": "Resting",
+      "meaningEn": "Rest or farewell"
+    },
+    {
+      "id": "idea",
+      "label": "아이디어!",
+      "meaning": "새로운 제안이나 해결책",
+      "labelEn": "Idea!",
+      "meaningEn": "A new proposal or solution"
+    },
+    {
+      "id": "wait",
+      "label": "잠깐만요",
+      "meaning": "시간이나 추가 확인이 필요",
+      "labelEn": "Wait",
+      "meaningEn": "Need time or another check"
+    }
+  ]
+}

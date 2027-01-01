@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:14px;font:13px system-ui,sans-serif;color:var(--orca-foreground,#222);background:var(--orca-background,#fff)}
+h1{font-size:19px;margin:0}h2{font-size:14px;margin:0 0 12px}p{margin:5px 0;line-height:1.5}.muted{opacity:.72;font-size:12px}.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.badge{border:1px solid var(--orca-border,#a1a1aa);padding:4px 8px;border-radius:999px}.card{border:1px solid var(--orca-border,#a1a1aa);border-radius:12px;padding:12px;margin:12px 0}.label{display:block;font-weight:600;margin:12px 0 6px}
+input,select,textarea,button{font:inherit;color:inherit}input,select,textarea{width:100%;border:1px solid var(--orca-border,#a1a1aa);border-radius:7px;background:var(--orca-background,#fff);padding:9px}textarea{resize:vertical;line-height:1.5;min-height:74px;white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,monospace;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.character{border:1px solid transparent;border-radius:8px;background:transparent;min-width:0;padding:5px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;line-height:1.25}
+.character:hover,.character[aria-pressed=true]{background:var(--orca-muted,#e9edf4);color:var(--orca-foreground,#222);border-color:var(--orca-border,#71717a)}.character img{width:100%;max-width:80px;aspect-ratio:1;object-fit:contain;display:block}.character span{max-width:100%;word-break:keep-all;text-align:center}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--orca-border,#a1a1aa);padding:9px 12px;border-radius:8px;font-weight:600;background:var(--orca-background,#fff);cursor:pointer}.primary{background:var(--orca-primary,#2463df);color:var(--orca-primary-foreground,#fff);border:none;width:100%;margin:7px 0}.btn:disabled{opacity:.5;cursor:not-allowed}.preview{display:block;width:130px;height:130px;margin:4px auto;object-fit:contain}.sheet{width:100%;height:auto;display:block;border-radius:8px}.status{min-height:20px;font-weight:600;margin:5px 0}.center{text-align:center}
+ .language{display:flex;align-items:center;gap:6px;margin:5px 0 10px}.language select{width:auto;padding:5px 8px}.sheet-wrap{position:relative}.sheet-labels{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));pointer-events:none}.sheet-labels span{display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:0 3px 5.5%;font-size:clamp(9px,2.7vw,13px);line-height:1.1;color:#28384b;font-weight:600;overflow:hidden}.character span{word-break:normal;overflow-wrap:anywhere}
+</style></head>
+<body>
+<header class="header"><h1>Anime Bot Emotes</h1><span class="badge" id="countBadge">30 × 18</span></header>
+<div class="language"><label for="language" id="languageLabel">Language</label><select id="language"><option value="auto">Auto (Orca)</option><option value="en">English</option><option value="ko">한국어</option></select></div>
+<p class="muted" id="subtitle"></p>
+<label class="label" for="bot" id="botLabel"></label><input id="bot" autocomplete="off" maxlength="80">
+<label class="label" for="character" id="characterLabel"></label><select id="character"></select>
+<section class="card"><h2 id="galleryLabel"></h2><div id="gallery" class="grid"></div></section>
+<section class="card"><h2 id="avatarLabel"></h2><img id="avatar" class="preview" alt=""><p class="center" id="name"></p></section>
+<label class="label" for="mode" id="modeLabel"></label><select id="mode"><option value="both"></option><option value="stickers"></option></select>
+<section class="card"><h2 id="requestLabel"></h2><textarea id="request" rows="5" readonly></textarea>
+<button id="copyRequest" type="button" class="btn primary"></button><p class="muted" id="copyHelp"></p><p class="status" id="status" role="status" aria-live="polite"></p></section>
+<section class="card"><h2 id="commandLabel"></h2><textarea id="command" rows="3" readonly></textarea><button id="copyCommand" type="button" class="btn"></button></section>
+<section class="card"><h2 id="assignmentsLabel"></h2><textarea id="assignments" rows="3" readonly></textarea><button id="copyList" type="button" class="btn"></button></section>
+<section class="card"><h2 id="sheetLabel"></h2><div class="sheet-wrap"><img id="sheet" class="sheet" alt=""><div id="sheetLabels" class="sheet-labels" aria-hidden="true"></div></div><p class="muted" id="sheetHelp"></p></section>
+<script>
+const catalog={"themes": [{"id": "anime-brown", "label": "브라운", "personality": "다정한 친구", "labelEn": "Brown", "personalityEn": "Warm friend"}, {"id": "anime-plum", "label": "플럼", "personality": "장난꾸러기", "assetRevision": 3, "designNotes": "비대칭 트윈테일, 번개 핀, 블랙·오렌지 점퍼", "labelEn": "Plum", "personalityEn": "Playful prankster"}, {"id": "anime-mint", "label": "민트", "personality": "차분한 조력자", "assetRevision": 3, "designNotes": "가르마, 긴 한쪽 땋은 머리, 은색 사각 안경과 크림 카디건", "labelEn": "Mint", "personalityEn": "Calm helper"}, {"id": "silver-moon", "label": "은빛 달", "personality": "우아한 냉정파", "labelEn": "Silver Moon", "personalityEn": "Elegant realist"}, {"id": "pink-ribbon", "label": "핑크 리본", "personality": "수다쟁이", "assetRevision": 3, "designNotes": "짧은 일자 앞머리와 대칭 트윈테일", "labelEn": "Pink Ribbon", "personalityEn": "Chatty optimist"}, {"id": "golden-bob", "label": "햇살", "personality": "밝은 에너자이저", "assetRevision": 3, "designNotes": "촘촘한 곱슬 앞머리와 풍성한 보브", "labelEn": "Sunshine", "personalityEn": "Bright energizer"}, {"id": "blue-fox", "label": "푸른 여우", "personality": "꾀 많은 전략가", "assetRevision": 3, "designNotes": "한쪽 눈을 덮는 깊은 사선 앞머리와 높은 옆 포니테일", "labelEn": "Blue Fox", "personalityEn": "Clever strategist"}, {"id": "red-beret", "label": "레드 베레", "personality": "열정적인 예술가", "assetRevision": 3, "designNotes": "이마를 드러낸 깊은 옆 가르마", "labelEn": "Red Beret", "personalityEn": "Passionate artist"}, {"id": "black-glasses", "label": "안경 소녀", "personality": "논리적인 분석가", "assetRevision": 3, "designNotes": "눈썹 길이의 동그란 일자 앞머리와 긴 생머리", "labelEn": "Glasses Girl", "personalityEn": "Logical analyst"}, {"id": "violet-witch", "label": "보라 마법사", "personality": "엉뚱한 마법사", "assetRevision": 3, "designNotes": "이마가 보이는 가운데 가르마와 곱슬 옆머리", "labelEn": "Violet Witch", "personalityEn": "Whimsical magician"}, {"id": "green-leaf", "label": "초록 잎새", "personality": "느긋한 자연친구", "labelEn": "Green Leaf", "personalityEn": "Easygoing nature lover"}, {"id": "peach-bunny", "label": "복숭아 토끼", "personality": "수줍은 토끼", "assetRevision": 3, "designNotes": "짧고 성긴 시스루 뱅", "labelEn": "Peach Bunny", "personalityEn": "Shy bunny"}, {"id": "navy-captain", "label": "네이비 캡틴", "personality": "든든한 대장", "assetRevision": 3, "designNotes": "이마를 드러낸 정돈된 비대칭 옆머리", "labelEn": "Navy Captain", "personalityEn": "Dependable captain"}, {"id": "ice-crystal", "label": "얼음 결정", "personality": "시크한 무표정파", "labelEn": "Ice Crystal", "personalityEn": "Cool minimalist"}, {"id": "rose-princess", "label": "장미 공주", "personality": "우아한 로맨티스트", "assetRevision": 3, "designNotes": "이마를 드러낸 가운데 가르마와 긴 웨이브", "labelEn": "Rose Princess", "personalityEn": "Graceful romantic"}, {"id": "cat-ear", "label": "고양이 소녀", "personality": "츤데레 고양이", "assetRevision": 3, "designNotes": "눈썹 위 불규칙한 짧은 잔머리", "labelEn": "Cat Girl", "personalityEn": "Tsundere cat"}, {"id": "choco-braids", "label": "초코 땋은머리", "personality": "포근한 언니", "assetRevision": 3, "designNotes": "둥근 일자 앞머리와 두 갈래 땋은 머리", "labelEn": "Choco Braids", "personalityEn": "Caring big sister"}, {"id": "sky-cloud", "label": "하늘 구름", "personality": "몽상가", "assetRevision": 3, "designNotes": "구름처럼 위로 말려 올라간 올백 앞머리", "labelEn": "Sky Cloud", "personalityEn": "Dreamy thinker"}, {"id": "apricot-chef", "label": "살구 셰프", "personality": "쾌활한 셰프", "assetRevision": 3, "designNotes": "짧은 소용돌이 모양 곱슬 앞머리", "labelEn": "Apricot Chef", "personalityEn": "Cheerful chef"}, {"id": "emerald-elf", "label": "에메랄드 엘프", "personality": "대담한 모험가", "labelEn": "Emerald Elf", "personalityEn": "Bold adventurer"}, {"id": "coral-athlete", "label": "코랄 러너", "personality": "스포츠 승부사", "assetRevision": 3, "designNotes": "코랄색 짧은 언더컷과 헤어밴드, 운동복", "labelEn": "Coral Runner", "personalityEn": "Sporty competitor"}, {"id": "noir-detective", "label": "누아르 탐정", "personality": "침착한 추리광", "assetRevision": 3, "designNotes": "검은 비대칭 픽시컷, 페도라, 베이지 트렌치코트", "labelEn": "Noir Detective", "personalityEn": "Composed sleuth"}, {"id": "lavender-lab", "label": "라벤더 연구원", "personality": "호기심 많은 실험가", "assetRevision": 3, "designNotes": "라벤더색 미니 번 헤어와 투명 보호안경, 흰 연구복", "labelEn": "Lavender Lab", "personalityEn": "Curious experimenter"}, {"id": "honey-bee", "label": "허니 비", "personality": "부지런한 정리왕", "assetRevision": 3, "designNotes": "황금색 높은 곱슬 올림머리와 벌집 핀, 검정 노랑 후디", "labelEn": "Honey Bee", "personalityEn": "Diligent organizer"}, {"id": "ruby-dragon", "label": "루비 드래곤", "personality": "당당한 승부사", "assetRevision": 3, "designNotes": "버건디색 굵은 포니 브레이드와 작은 용 뿔, 붉은 스카프", "labelEn": "Ruby Dragon", "personalityEn": "Confident challenger"}, {"id": "pearl-mermaid", "label": "진주 인어", "personality": "잔잔한 공감가", "assetRevision": 3, "designNotes": "아쿠아색 긴 물결 머리, 조개 진주 티아라와 귀걸이", "labelEn": "Pearl Mermaid", "personalityEn": "Gentle empath"}, {"id": "coffee-barista", "label": "모카 바리스타", "personality": "여유로운 상담가", "assetRevision": 3, "designNotes": "모카색 올림머리와 리본, 커피색 앞치마", "labelEn": "Mocha Barista", "personalityEn": "Relaxed adviser"}, {"id": "rainbow-dj", "label": "레인보우 DJ", "personality": "리듬감 있는 유쾌함", "assetRevision": 3, "designNotes": "멀티컬러 비대칭 샤기컷과 커다란 형광 헤드폰", "labelEn": "Rainbow DJ", "personalityEn": "Rhythmic entertainer"}, {"id": "sakura-dancer", "label": "사쿠라 무희", "personality": "섬세한 표현가", "assetRevision": 3, "designNotes": "긴 분홍색 하이 포니테일과 벚꽃 핀, 분홍 흰색 의상", "labelEn": "Sakura Dancer", "personalityEn": "Delicate performer"}, {"id": "lime-mechanic", "label": "라임 메카닉", "personality": "실전형 해결사", "assetRevision": 3, "designNotes": "라임색 비대칭 짧은 머리와 고글, 사파이어색 작업복", "labelEn": "Lime Mechanic", "personalityEn": "Hands-on problem solver"}], "emotes": [{"id": "happy", "label": "기뻐요", "meaning": "좋은 소식이나 즐거운 반응", "labelEn": "Happy", "meaningEn": "Good news or genuine delight"}, {"id": "agree", "label": "동의해요", "meaning": "찬성하거나 좋은 방향이라고 판단", "labelEn": "Agree", "meaningEn": "Agreement or endorsement"}, {"id": "love", "label": "좋아요", "meaning": "감사, 애정, 응원", "labelEn": "Love", "meaningEn": "Appreciation, affection or support"}, {"id": "think", "label": "고민 중", "meaning": "판단하거나 아이디어 구상", "labelEn": "Thinking", "meaningEn": "Judgment or brainstorming"}, {"id": "inspect", "label": "확인 중", "meaning": "코드나 자료를 검토할 때", "labelEn": "Inspecting", "meaningEn": "Reviewing code or materials"}, {"id": "working", "label": "작업 중", "meaning": "실제로 작업을 진행하고 있을 때", "labelEn": "Working", "meaningEn": "Work actually in progress"}, {"id": "done", "label": "완료했어요", "meaning": "완료를 검증했을 때", "labelEn": "Done", "meaningEn": "Verified completion"}, {"id": "surprise", "label": "놀랐어요", "meaning": "예상하지 못한 발견", "labelEn": "Surprised", "meaningEn": "An unexpected discovery"}, {"id": "laugh", "label": "웃겨요", "meaning": "유쾌한 상황", "labelEn": "Laughing", "meaningEn": "A funny or playful moment"}, {"id": "cheer", "label": "힘내요", "meaning": "축하와 응원", "labelEn": "Cheer", "meaningEn": "Celebration or encouragement"}, {"id": "worry", "label": "걱정돼요", "meaning": "우려 또는 조심해야 할 상황", "labelEn": "Worried", "meaningEn": "A concern or caution"}, {"id": "no", "label": "반대해요", "meaning": "의견에 반대하거나 어렵다고 판단", "labelEn": "Disagree", "meaningEn": "Disagreement or a difficult proposal"}, {"id": "error", "label": "오류예요", "meaning": "실제 실패나 오류", "labelEn": "Error", "meaningEn": "An actual failure or error"}, {"id": "sad", "label": "속상해요", "meaning": "아쉬운 결과", "labelEn": "Sad", "meaningEn": "A disappointing result"}, {"id": "sorry", "label": "미안해요", "meaning": "실수에 대한 사과", "labelEn": "Sorry", "meaningEn": "Apology for a mistake"}, {"id": "sleep", "label": "쉬어요", "meaning": "휴식이나 작별", "labelEn": "Resting", "meaningEn": "Rest or farewell"}, {"id": "idea", "label": "아이디어!", "meaning": "새로운 제안이나 해결책", "labelEn": "Idea!", "meaningEn": "A new proposal or solution"}, {"id": "wait", "label": "잠깐만요", "meaning": "시간이나 추가 확인이 필요", "labelEn": "Wait", "meaningEn": "Need time or another check"}]};
+const $=id=>document.getElementById(id);
+const translations={
+ en:{
+ languageLabel:'Language',auto:'Auto (Orca)',subtitle:'200×150 chat stickers · 512px avatars · Agent-assisted setup, no extra execution access',
+ botLabel:'Bot name or folder ID',botPlaceholder:'e.g. astra, claude, sol',characterLabel:'Character',galleryLabel:'Choose a character',avatarLabel:'Profile image',
+ modeLabel:'Apply to',both:'Profile image + emotion stickers',stickers:'Emotion stickers only',
+ requestLabel:'Request for your agent',copyRequest:'📋 Copy agent request',copyHelp:'Paste the copied request into your agent’s chat and send it.',
+ commandLabel:'Apply directly (PowerShell)',copyCommand:'📋 Copy command',assignmentsLabel:'Bot list and assigned characters',copyList:'📋 Copy lookup command',
+ sheetLabel:'Preview all 18 emotions',sheetHelp:'Each sticker appears individually in chat as a 200×150 PNG.',
+ invalid:'Enter a bot name or folder ID first.',copied:'Copied. Press Ctrl+V to paste.',copyFailed:'Automatic copy unavailable. Press Ctrl+C to copy the selected text.',
+ requestHead:(id,c)=>'Apply the '+c.labelEn+' ('+c.id+') character from the installed Orca Anime Bot Emotes plugin to bot '+id+'.',
+ requestBoth:'Apply its profile image, 200×150 emotion stickers, and conversation/discussion/collaboration guidelines.',
+ requestStickers:'Apply only the 200×150 emotion stickers and guidelines; preserve the existing profile image.',
+ requestScope:'Do not change other bots. Confirm the bot name or folder ID and back up its existing instructions and profile.',
+ requestRun:'Use only the installed plugin bundle. Run the PowerShell command below and verify the result. Follow normal approval procedures if execution requires approval.'
+ },
+ ko:{
+ languageLabel:'언어',auto:'자동 (Orca)',subtitle:'200×150px 채팅 표정 · 512px 프로필 · 추가 실행 권한 없이 에이전트에게 요청',
+ botLabel:'적용할 봇 이름 또는 폴더 ID',botPlaceholder:'예: astra, claude, sol',characterLabel:'캐릭터',galleryLabel:'캐릭터 선택',avatarLabel:'프로필 이미지',
+ modeLabel:'적용 범위',both:'프로필 이미지 + 감정 스티커',stickers:'감정 스티커만',
+ requestLabel:'에이전트에게 보낼 요청',copyRequest:'📋 에이전트 요청 복사',copyHelp:'복사 후 원하는 에이전트 채팅에 붙여넣어 보내세요.',
+ commandLabel:'직접 적용 명령 (PowerShell)',copyCommand:'📋 명령 복사',assignmentsLabel:'봇 목록 및 지정 캐릭터',copyList:'📋 확인 명령 복사',
+ sheetLabel:'채팅 표정 18종 미리보기',sheetHelp:'채팅에선 각각 독립적인 200×150 PNG로 표시됩니다.',
+ invalid:'먼저 봇 이름 또는 폴더 ID를 입력하세요.',copied:'클립보드에 복사했습니다. Ctrl+V로 붙여넣으세요.',copyFailed:'자동 복사가 안 되었습니다. 선택된 텍스트를 Ctrl+C로 복사하세요.',
+ requestHead:(id,c)=>'이 PC의 Orca Anime Bot Emotes 플러그인에서 봇 '+id+'에 '+c.label+' ('+c.id+') 캐릭터를 적용해 주세요.',
+ requestBoth:'프로필 이미지와 200×150px 감정 스티커, 대화/토론/공동작업 지침을 함께 적용하세요.',
+ requestStickers:'200×150px 감정 스티커와 지침만 적용하고 기존 프로필 이미지는 유지하세요.',
+ requestScope:'다른 봇의 설정은 건드리지 말고, 봇 이름 또는 폴더 ID를 확인하세요. 기존 지침 및 프로필은 백업해야 합니다.',
+ requestRun:'이미 설치된 플러그인 번들만 사용하세요. 아래 PowerShell 명령을 실행하고 결과를 검증하세요. 실행 승인이 필요한 경우 정상 승인 절차를 따르세요.'
+ }
+};
+const staticIds=['languageLabel','subtitle','botLabel','characterLabel','galleryLabel','avatarLabel','modeLabel','requestLabel','copyRequest','copyHelp','commandLabel','copyCommand','assignmentsLabel','copyList','sheetLabel','sheetHelp'];
+let languageChoice='auto',language='en',statusKey=null;
+try{const saved=localStorage.getItem('anime-bot-emotes-language');if(['auto','en','ko'].includes(saved))languageChoice=saved;}catch{}
+$('language').value=languageChoice;
+const init="$orcaProfile = if ($env:ORCA_USER_DATA_PATH) { $env:ORCA_USER_DATA_PATH } else { Join-Path $env:APPDATA 'orca' }; $p = @('plugins/larosel.cute-emotes','plugins/local.cute-emotes') | ForEach-Object { Join-Path $orcaProfile $_ } | Where-Object { Test-Path -LiteralPath (Join-Path $_ 'current') } | Select-Object -First 1; if (!$p) { throw 'Anime Bot Emotes is not installed' }; $v = (Get-Content -LiteralPath (Join-Path $p 'current') -Raw).Trim(); if ($v -notmatch '^[a-f0-9]{64}$') { throw 'Invalid installed plugin version pointer' }; $s = Join-Path (Join-Path $p $v) 'scripts/configure-bot.mjs'; ";
+const ui=()=>translations[language];
+const localized=(c,k)=>language==='ko'?c[k]:c[k+'En'];
+function hostLanguage(){let loc='';try{loc=globalThis.orca?.locale||globalThis.navigator?.language||''}catch{}return /^ko(?:-|$)/i.test(loc)?'ko':'en'}
+const entries=[];
+for(const c of catalog.themes){
+ const opt=document.createElement('option');opt.value=c.id;$('character').append(opt);
+ const b=document.createElement('button');b.className='character';b.type='button';b.dataset.id=c.id;b.setAttribute('aria-pressed','false');
+ const pic=document.createElement('img');pic.src='../assets/'+c.id+'/avatar.png';pic.alt='';
+ const label=document.createElement('span');b.append(pic,label);
+ b.addEventListener('click',()=>{$('character').value=c.id;update()});$('gallery').append(b);
+ entries.push({c,opt,b,label});
+}
+const emotionLabels=catalog.emotes.map(e=>{const label=document.createElement('span');$('sheetLabels').append(label);return {e,label}});
+$('countBadge').textContent=catalog.themes.length+' × '+catalog.emotes.length;
+function setLanguage(){
+ language=languageChoice==='auto'?hostLanguage():languageChoice;
+ document.documentElement.lang=language;
+ const t=ui();
+ for(const id of staticIds)$(id).textContent=t[id];
+ $('language').options[0].textContent=t.auto;
+ $('bot').placeholder=t.botPlaceholder;
+ $('mode').options[0].textContent=t.both;$('mode').options[1].textContent=t.stickers;
+ $('request').setAttribute('aria-label',t.requestLabel);$('command').setAttribute('aria-label',t.commandLabel);$('assignments').setAttribute('aria-label',t.assignmentsLabel);
+ $('avatar').alt=t.avatarLabel;$('sheet').alt=t.sheetLabel;
+ for(const {c,opt,b,label} of entries){const name=localized(c,'label');opt.textContent=name;label.textContent=name;b.setAttribute('aria-label',name)}
+ for(const {e,label} of emotionLabels)label.textContent=localized(e,'label');
+ if(statusKey)$('status').textContent=t[statusKey];
+ update();
+}
+function update(){
+ const c=catalog.themes.find(x=>x.id===$('character').value)||catalog.themes[0];
+ const id=$('bot').value.trim();
+ const both=$('mode').value==='both';
+ const valid=/^[A-Za-z0-9_][A-Za-z0-9_-]*$/.test(id),t=ui();
+ $('name').textContent=localized(c,'label')+' · '+localized(c,'personality');
+ $('avatar').src='../assets/'+c.id+'/avatar.png';
+ $('sheet').src='../assets/'+c.id+'/sheet.jpg';
+ for(const {b} of entries)b.setAttribute('aria-pressed',String(b.dataset.id===c.id));
+ const command=valid?init+'node $s --bot '+id+' --character '+c.id+(both?' --avatar':''):t.invalid;
+ $('command').value=command;
+ $('request').value=valid?[t.requestHead(id,c),both?t.requestBoth:t.requestStickers,t.requestScope,t.requestRun,command].join('\n'):t.invalid;
+ $('copyRequest').disabled=!valid;$('copyCommand').disabled=!valid;
+}
+function copy(id){
+ const text=$(id);text.focus();text.select();text.setSelectionRange(0,text.value.length);
+ let ok=false;try{ok=document.execCommand('copy')}catch{}
+ statusKey=ok?'copied':'copyFailed';$('status').textContent=ui()[statusKey];
+ $('status').style.color=ok?'var(--orca-foreground,#222)':'var(--orca-destructive,#aa3333)';
+}
+$('assignments').value=init+'node $s --assignments';
+$('bot').addEventListener('input',update);$('character').addEventListener('change',update);$('mode').addEventListener('change',update);
+$('copyRequest').addEventListener('click',()=>copy('request'));$('copyCommand').addEventListener('click',()=>copy('command'));$('copyList').addEventListener('click',()=>copy('assignments'));
+$('language').addEventListener('change',()=>{languageChoice=$('language').value;try{localStorage.setItem('anime-bot-emotes-language',languageChoice)}catch{}setLanguage()});
+setLanguage();
+// Orca exposes its current UI locale through the frame API. Keep Auto in sync if it changes.
+if(typeof setInterval==='function')setInterval(()=>{if(languageChoice==='auto'&&hostLanguage()!==language)setLanguage()},1000);
+</script>
+</body></html>

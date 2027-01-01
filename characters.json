@@ -1,0 +1,87 @@
+[
+  {
+    "id": "silver-moon",
+    "label": "\uc740\ube5b \ub2ec",
+    "description": "silvery white long straight hair, lavender eyes, crescent moon hairpin and lilac blouse"
+  },
+  {
+    "id": "pink-ribbon",
+    "label": "\ud551\ud06c \ub9ac\ubcf8",
+    "description": "pastel pink short twin-tails tied with dark red bows, pink eyes and cream hoodie"
+  },
+  {
+    "id": "golden-bob",
+    "label": "\ud587\uc0b4",
+    "description": "golden blonde wavy chin-length hair, bright blue eyes, sunflower clip, yellow cardigan"
+  },
+  {
+    "id": "blue-fox",
+    "label": "\ud478\ub978 \uc5ec\uc6b0",
+    "description": "deep indigo blue hair in short side ponytail, fox-ear hairband, amber eyes, cobalt collar"
+  },
+  {
+    "id": "red-beret",
+    "label": "\ub808\ub4dc \ubca0\ub808",
+    "description": "bright copper red layered short bob, emerald eyes, tiny red artist beret and white scarf"
+  },
+  {
+    "id": "black-glasses",
+    "label": "\uc548\uacbd \uc18c\ub140",
+    "description": "sleek black straight shoulder-length hair, round glasses, violet eyes, teal sweater"
+  },
+  {
+    "id": "violet-witch",
+    "label": "\ubcf4\ub77c \ub9c8\ubc95\uc0ac",
+    "description": "dark violet curly twin buns, little pointed purple witch hat tilted, violet eyes, small gold brooch"
+  },
+  {
+    "id": "green-leaf",
+    "label": "\ucd08\ub85d \uc78e\uc0c8",
+    "description": "sage green fluffy pixie hair, leaf-shaped clips, honey eyes, moss green sweater"
+  },
+  {
+    "id": "peach-bunny",
+    "label": "\ubcf5\uc22d\uc544 \ud1a0\ub07c",
+    "description": "peach orange low pigtails, white bunny-ear hood, brown eyes, pastel coral hoodie"
+  },
+  {
+    "id": "navy-captain",
+    "label": "\ub124\uc774\ube44 \ucea1\ud2f4",
+    "description": "navy dark blue short bob, small white captain cap, ocean-blue eyes, sailor collar"
+  },
+  {
+    "id": "ice-crystal",
+    "label": "\uc5bc\uc74c \uacb0\uc815",
+    "description": "light icy blue asymmetrical short hair, snowflake hairpin, blue eyes, cool blue scarf"
+  },
+  {
+    "id": "rose-princess",
+    "label": "\uc7a5\ubbf8 \uacf5\uc8fc",
+    "description": "dusty rose long curls framing face, small red rose clip, dark rose eyes, pink lace collar"
+  },
+  {
+    "id": "cat-ear",
+    "label": "\uace0\uc591\uc774 \uc18c\ub140",
+    "description": "charcoal gray fluffy short hair, small black cat ears, yellow-green eyes, orange neck ribbon"
+  },
+  {
+    "id": "choco-braids",
+    "label": "\ucd08\ucf54 \ub54b\uc740\uba38\ub9ac",
+    "description": "dark chocolate-brown two braids framing face, soft tan skin, green eyes, cream knit hat"
+  },
+  {
+    "id": "sky-cloud",
+    "label": "\ud558\ub298 \uad6c\ub984",
+    "description": "sky blue fluffy side-swept bob, cloud-shaped hair ornament, gray blue eyes, white hoodie"
+  },
+  {
+    "id": "apricot-chef",
+    "label": "\uc0b4\uad6c \uc170\ud504",
+    "description": "apricot blonde curly bob, miniature white chef hat, warm brown eyes, mint apron top"
+  },
+  {
+    "id": "emerald-elf",
+    "label": "\uc5d0\uba54\ub784\ub4dc \uc5d8\ud504",
+    "description": "bright emerald green swept-back hair, pointy elf ears, gold eyes, cream scarf and tiny ear jewelry"
+  }
+]
