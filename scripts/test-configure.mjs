@@ -138,7 +138,7 @@ for(const added of catalog.themes.slice(20)){
  assert.ok(guide.includes('### '+added.id+' —'));
  assert.equal(fs.readFileSync(pf,'utf8'),beforeExpansion);
 }
-console.log('PASS: ten new characters configure independently with shared personalities.');
+console.log('PASS: twelve added characters configure independently with shared personalities.');
 
 // Verify the public Git install key using a realistic isolated installation.
 const publicRoot=path.join(profile,'plugins','larosel.cute-emotes');

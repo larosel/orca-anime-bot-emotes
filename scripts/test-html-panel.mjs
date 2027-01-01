@@ -14,8 +14,8 @@ for(const id of ['language','mode']){const el=document.getElementById(id);el.opt
 document.getElementById('mode').value='both';
 vm.runInNewContext(code,{document,orca:host,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},setInterval:f=>{tick=f}})
 const $=id=>document.getElementById(id)
-assert.equal($('gallery').children.length,30)
-assert.equal($('countBadge').textContent,'30 × 18')
+assert.equal($('gallery').children.length,32)
+assert.equal($('countBadge').textContent,'32 × 18')
 assert.equal($('copyRequest').disabled,true)
 assert.equal(copied,'')
 $('mode').value='both';$('bot').value='astra';$('bot').events.input()
@@ -30,12 +30,12 @@ $('mode').value='stickers';$('mode').events.change();$('copyCommand').events.cli
 assert.ok(copied.endsWith('--character cat-ear'));assert.ok(!copied.includes('--avatar'))
 allowCopy=false;$('copyList').events.click()
 assert.match($('status').textContent,/Ctrl\+C/)
-console.log('PASS: 30 characters, bot alias, copy request, direct command and copy fallback.')
+console.log('PASS: 32 characters, bot alias, copy request, direct command and copy fallback.')
 
 
 for(const b of $('gallery').children){ $('character').value=b.dataset.id;$('character').events.change();assert.equal($('avatar').src,'../assets/'+b.dataset.id+'/avatar.png');assert.equal($('sheet').src,'../assets/'+b.dataset.id+'/sheet.jpg'); }
-assert.equal($('gallery').children.length*2,60);
-console.log('PASS: all 30 preview selections stay within 64-image path budget.');
+assert.equal($('gallery').children.length*2,64);
+console.log('PASS: all 32 preview selections stay within 64-image path budget.');
 
 // Locale switching must preserve the selected character and command.
 $('bot').value='astra';$('bot').events.input();$('character').value='cat-ear';$('character').events.change();

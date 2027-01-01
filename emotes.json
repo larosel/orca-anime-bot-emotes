@@ -259,6 +259,24 @@
       "designNotes": "라임색 비대칭 짧은 머리와 고글, 사파이어색 작업복",
       "labelEn": "Lime Mechanic",
       "personalityEn": "Hands-on problem solver"
+    },
+    {
+      "id": "crimson-jester",
+      "label": "크림슨 제스터",
+      "labelEn": "Crimson Jester",
+      "personality": "재치 있는 광대",
+      "personalityEn": "Witty performer",
+      "assetRevision": 3,
+      "designNotes": "검은 올백과 붉은 비대칭 곱슬머리, 방울 모자"
+    },
+    {
+      "id": "cyan-android",
+      "label": "시안 안드로이드",
+      "labelEn": "Cyan Android",
+      "personality": "호기심 많은 로봇",
+      "personalityEn": "Curious android",
+      "assetRevision": 3,
+      "designNotes": "흰색 기하학적 비대칭 단발, 청록색 회로 문양과 이어 모듈"
     }
   ],
   "emotes": [

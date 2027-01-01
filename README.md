@@ -2,13 +2,13 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-1.8.1-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-1.9.0-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
-- **30 distinct anime characters** — choose a different personality and appearance for each bot.
-- **540 emotion stickers** — 18 expressions per character, rendered individually as transparent 200 × 150 PNGs.
-- **30 dedicated profile portraits** — separate 512 × 512 avatars, not enlarged stickers.
+- **32 distinct anime characters** — choose a different personality and appearance for each bot.
+- **576 emotion stickers** — 18 expressions per character, rendered individually as transparent 200 × 150 PNGs.
+- **32 dedicated profile portraits** — separate 512 × 512 avatars, not enlarged stickers.
 - **Character-specific dialogue styles** — expressive, natural conversations with the user and other bots.
 - **Shared collaboration and discussion guidelines** — evidence-based debate, clear responsibilities, and coordination on shared projects.
 - **English and Korean menus** — automatically follow Orca's UI language, with a manual language selector.
@@ -24,7 +24,7 @@ The following screenshots are rendered from the shipping English plugin panel, u
 <td align="center"><strong>18 emotion stickers</strong></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/character-picker.jpg" alt="English character gallery with 30 selectable portraits" width="400"></td>
+<td><img src="docs/screenshots/character-picker.jpg" alt="English character gallery with 32 selectable portraits" width="400"></td>
 <td><img src="docs/screenshots/emotion-preview.jpg" alt="Cat Girl's 18 emotion stickers, with English labels" width="400"></td>
 </tr>
 </table>
@@ -48,7 +48,7 @@ Review and approve the plugin's sandboxed UI access if Orca asks. Then open **An
 ## Usage
 
 1. Enter the target bot's name or folder ID.
-2. Choose one of the 30 characters.
+2. Choose one of the 32 characters.
 3. Select **Profile image + emotion stickers** or **Emotion stickers only**.
 4. Press **Copy agent request**, paste the request into your local agent's chat, and send it. Alternatively, copy and run the PowerShell command shown in the panel.
 5. Start or resume a bot conversation. The bot reads the shared English guidelines and uses its selected character's stickers.
