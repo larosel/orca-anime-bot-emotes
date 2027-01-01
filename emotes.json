@@ -81,7 +81,7 @@
       "id": "violet-witch",
       "label": "보라 마법사",
       "personality": "엉뚱한 마법사",
-      "assetRevision": 3,
+      "assetRevision": 4,
       "designNotes": "이마가 보이는 가운데 가르마와 곱슬 옆머리",
       "labelEn": "Violet Witch",
       "personalityEn": "Whimsical magician"
@@ -122,7 +122,7 @@
       "id": "rose-princess",
       "label": "장미 공주",
       "personality": "우아한 로맨티스트",
-      "assetRevision": 3,
+      "assetRevision": 4,
       "designNotes": "이마를 드러낸 가운데 가르마와 긴 웨이브",
       "labelEn": "Rose Princess",
       "personalityEn": "Graceful romantic"
@@ -149,7 +149,7 @@
       "id": "sky-cloud",
       "label": "하늘 구름",
       "personality": "몽상가",
-      "assetRevision": 3,
+      "assetRevision": 4,
       "designNotes": "구름처럼 위로 말려 올라간 올백 앞머리",
       "labelEn": "Sky Cloud",
       "personalityEn": "Dreamy thinker"
@@ -158,7 +158,7 @@
       "id": "apricot-chef",
       "label": "살구 셰프",
       "personality": "쾌활한 셰프",
-      "assetRevision": 3,
+      "assetRevision": 4,
       "designNotes": "짧은 소용돌이 모양 곱슬 앞머리",
       "labelEn": "Apricot Chef",
       "personalityEn": "Cheerful chef"
@@ -219,7 +219,7 @@
       "id": "pearl-mermaid",
       "label": "진주 인어",
       "personality": "잔잔한 공감가",
-      "assetRevision": 3,
+      "assetRevision": 4,
       "designNotes": "아쿠아색 긴 물결 머리, 조개 진주 티아라와 귀걸이",
       "labelEn": "Pearl Mermaid",
       "personalityEn": "Gentle empath"

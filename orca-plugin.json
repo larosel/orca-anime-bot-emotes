@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "cute-emotes",
   "name": "Anime Bot Emotes",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "32 anime characters, 576 emotion stickers, dedicated avatars and personalities. English/Korean UI.",
   "engines": {
     "orca": ">=1.4.248"

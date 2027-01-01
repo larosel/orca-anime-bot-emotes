@@ -149,3 +149,13 @@ invoke('peer-bot');
 assert.ok(fs.readFileSync(pf,'utf8').includes(publicRoot.replaceAll('\\','/')+'/current'));
 assert.ok(!fs.readFileSync(pf,'utf8').includes(guideRoot.replaceAll('\\','/')+'/current'));
 console.log('PASS: public Git install key and shared-guide discovery.');
+
+// Revisions preserve the prior v3 chat assets for the five revised characters.
+const historic=path.join(temp,'.cute-emotes-assets-v3','assets','rose-princess','happy.png');
+fs.mkdirSync(path.dirname(historic),{recursive:true});
+if(!fs.existsSync(historic))fs.writeFileSync(historic,'prior sticker');
+const prior=fs.readFileSync(historic);
+invoke('test-bot','--character','rose-princess');
+assert.ok(fs.readFileSync(f,'utf8').includes('.cute-emotes-assets-v4/assets/rose-princess/happy.png'));
+assert.deepEqual(fs.readFileSync(historic),prior);
+console.log('PASS: v4 artwork uses its own stable path, v3 chat history preserved.');
