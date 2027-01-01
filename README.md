@@ -22,6 +22,12 @@ The live Orca group chat below uses three different bot avatars and matching emo
 
 <img src="docs/screenshots/live-demo-chat.jpg" alt="Real Orca group chat: Sol encourages, Claude reacts with surprise, and Astra shares an idea, each with a distinct anime avatar and emotion sticker" width="700">
 
+### Orca Mobile (Android)
+
+<img src="docs/screenshots/mobile-demo-chat.jpg" alt="Actual Orca Mobile dark-mode group chat showing Claude and Astra with their individual anime emotion stickers" width="340">
+
+This is a real Android screenshot of the same demo conversation, confirming the stickers render in Orca Mobile.
+
 ### Character selection and emotion preview
 
 <table>
@@ -84,7 +90,7 @@ orca plugin check .
 orca plugin test .
 ```
 
-Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Live Android group-chat rendering has not been verified.
+Tests cover character selection, language switching, per-bot configuration, existing-role preservation, versioned sticker storage and local/Git installation-key discovery. Android group-chat sticker rendering was verified in the live demo shown above; other mobile platforms have not been verified.
 
 ## Notes
 
