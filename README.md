@@ -2,7 +2,7 @@
 
 Give your Orca bots a little personality with anime-style avatars, expressive chat stickers, and character-specific conversation styles.
 
-![Version](https://img.shields.io/badge/version-1.9.1-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
+![Version](https://img.shields.io/badge/version-1.9.2-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
 ## Features
 
@@ -52,7 +52,7 @@ Requires Orca 1.4.248 or later. Setup has been verified on Windows with Orca 1.4
 In Orca's plugin settings, install from this repository, or use the Orca CLI:
 
 ```sh
-orca plugin install https://github.com/larosel/anime-bot-emotes
+orca plugin install https://github.com/larosel/orca-anime-bot-emotes
 ```
 
 Review and approve the plugin's sandboxed UI access if Orca asks. Then open **Anime Bot Emotes** from the plugin sidebar.
