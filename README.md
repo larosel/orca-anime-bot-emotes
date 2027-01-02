@@ -4,6 +4,8 @@ Give your Orca bots a little personality with anime-style avatars, expressive ch
 
 ![Version](https://img.shields.io/badge/version-2.0.3-7357e8) ![Orca](https://img.shields.io/badge/Orca-%E2%89%A51.4.248-2868df) ![Execution](https://img.shields.io/badge/execution-sandboxed%20UI-28a363)
 
+**[View Anime Bot Emotes in the Orca plugin catalog](https://orca.dev/plugins/larosel/orca-anime-bot-emotes)**
+
 ## Features
 
 - **32 distinct anime characters** — choose a different personality and appearance for each bot.
@@ -49,7 +51,7 @@ This is a real Android screenshot of the same demo conversation, confirming the 
 
 Requires Orca 1.4.248 or later. Setup has been verified on Windows with Orca 1.4.329.
 
-In Orca's plugin settings, install from this repository, or use the Orca CLI:
+Open the [Orca Community catalog listing](https://orca.dev/plugins/larosel/orca-anime-bot-emotes) and select **Open in Orca**. Alternatively, install from this repository in Orca's plugin settings or use the Orca CLI:
 
 ```sh
 orca plugin install https://github.com/larosel/orca-anime-bot-emotes
@@ -98,4 +100,4 @@ For offline tests, point ANIME_BOT_EMOTES_TEST_PACK_DIR at a directory containin
 
 ## Distribution
 
-Install directly from this repository or via the Orca Community catalog once the listing is available. This is an independent community plugin, not an official Orca release.
+Available in the [Orca Community plugin catalog](https://orca.dev/plugins/larosel/orca-anime-bot-emotes) and directly from this repository. This is an independent community plugin, not an official Orca release.
